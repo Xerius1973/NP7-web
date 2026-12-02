@@ -28,29 +28,44 @@ Deno.serve(async (req) => {
   const userId = session.metadata?.user_id || session.client_reference_id;
   const plan = session.metadata?.plan;
   if (!userId || !["month", "year", "lifetime"].includes(plan || "")) {
-    console.error("Paid session missing valid NP7 metadata", session.id);
-    return new Response("Missing NP7 purchase metadata", { status: 400 });
+    console.error("Paid session missing valid Olympien metadata", session.id);
+    return new Response("Missing Olympien purchase metadata", { status: 400 });
   }
   const supabase = createClient(supabaseUrl, serviceKey, { auth: { persistSession: false, autoRefreshToken: false } });
   const paidAt = new Date((session.created || Math.floor(Date.now() / 1000)) * 1000);
-  let expiresAt: string | null = null;
-  if (plan === "month") expiresAt = new Date(paidAt.getTime() + 30 * 24 * 60 * 60 * 1000).toISOString();
-  if (plan === "year") expiresAt = new Date(paidAt.getTime() + 365 * 24 * 60 * 60 * 1000).toISOString();
+  // Durée achetée
+  const days = plan === "month" ? 30 : plan === "year" ? 365 : 0;
+  let expiresAt: string | null = plan === "lifetime" ? null : new Date(paidAt.getTime() + days * 24 * 60 * 60 * 1000).toISOString();
+  let finalPlan: string = plan as string;
+  // Un nouvel achat ne doit jamais retirer des droits déjà payés :
+  //  - « à vie » reste « à vie » ;
+  //  - 30 jours / 1 an se prolongent à partir de la fin de l'accès en cours.
+  const { data: current } = await supabase.from("np7_entitlements").select("plan,expires_at,active").eq("user_id", userId).maybeSingle();
+  if (current && current.active) {
+    if (current.plan === "lifetime" || plan === "lifetime") {
+      finalPlan = "lifetime"; expiresAt = null;
+    } else {
+      const currentEnd = current.expires_at ? new Date(current.expires_at).getTime() : 0;
+      const base = currentEnd > paidAt.getTime() ? currentEnd : paidAt.getTime();
+      expiresAt = new Date(base + days * 24 * 60 * 60 * 1000).toISOString();
+      if (current.plan === "year") finalPlan = "year";
+    }
+  }
   const { error: purchaseError } = await supabase.from("np7_purchases").upsert({
     stripe_checkout_session_id: session.id, user_id: userId, plan,
     amount_total: session.amount_total || 0, currency: session.currency || "eur",
     payment_status: "paid", paid_at: paidAt.toISOString(),
   }, { onConflict: "stripe_checkout_session_id" });
   if (purchaseError) {
-    console.error("Could not save NP7 purchase", purchaseError.message);
+    console.error("Could not save Olympien purchase", purchaseError.message);
     return new Response("Could not record purchase", { status: 500 });
   }
   const { error: entitlementError } = await supabase.from("np7_entitlements").upsert({
-    user_id: userId, plan, expires_at: expiresAt, active: true,
+    user_id: userId, plan: finalPlan, expires_at: expiresAt, active: true,
     last_checkout_session_id: session.id, updated_at: new Date().toISOString(),
   }, { onConflict: "user_id" });
   if (entitlementError) {
-    console.error("Could not activate NP7 entitlement", entitlementError.message);
+    console.error("Could not activate Olympien entitlement", entitlementError.message);
     return new Response("Could not activate entitlement", { status: 500 });
   }
   return new Response(JSON.stringify({ received: true }), { status: 200, headers: { "Content-Type": "application/json" } });
