@@ -1,4 +1,4 @@
-/* NP7 — contrôleur d'interface v2. Ne contient aucune donnée nutritionnelle :
+/* Olympien — contrôleur d'interface v2. Ne contient aucune donnée nutritionnelle :
    il s'appuie sur la logique existante (S, foods(), save(), parse(), analyze(), workout()…). */
 (function(){
 'use strict';
@@ -14,7 +14,7 @@ const mq=window.matchMedia?matchMedia('(prefers-color-scheme: dark)'):null;
 function applyTheme(){
   const t=settings.theme==='system'?(mq&&mq.matches?'dark':'light'):settings.theme;
   document.documentElement.dataset.theme=t;
-  const m=$('meta[name=theme-color]');if(m)m.content=t==='dark'?'#07142b':'#0a2457';
+  const m=$('meta[name=theme-color]');if(m)m.content=t==='dark'?'#0b1118':'#e6e7e3';
   $$('#themeOpts .opt').forEach(b=>b.classList.toggle('on',b.dataset.theme===settings.theme));
 }
 if(mq&&mq.addEventListener)mq.addEventListener('change',applyTheme);
@@ -152,7 +152,7 @@ $('#scanBtn').onclick=()=>openBarcodeScanner();
 window.goAIWithNutrition=function(){go('meals');setMode('text');setTimeout(()=>$('#aii').focus(),50)};
 
 /* résultat détaillé après analyse : poids modifiables ingrédient par ingrédient */
-const DOTS=['#e5484d','#f5a524','#1fa968','#4a93ff','#9b6bff','#14b8a6'];
+const DOTS=['#b23a3f','#d8b45c','#5a443b','#3e5468','#7b94a9','#a07a5f'];
 function paintResult(){
   const res=$('#mealResult'),before=+res.dataset.before,count=+res.dataset.count;
   const added=foods().slice(before,before+count);

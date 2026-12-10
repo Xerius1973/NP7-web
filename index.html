@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>NP7 — Ton coach nutrition & sport</title>
+<title>Olympien — Ton coach nutrition & sport</title>
 <meta name="description" content="Suivi des repas, du sport et de l’hydratation. Fonctionne hors ligne.">
-<meta name="theme-color" content="#0a2457">
+<meta name="theme-color" content="#0b1118">
 <meta name="color-scheme" content="light dark">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icons/favicon.svg" type="image/svg+xml">
@@ -13,7 +13,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="apple-mobile-web-app-title" content="NP7">
+<meta name="apple-mobile-web-app-title" content="Olympien">
 <link rel="stylesheet" href="np7.css">
 <script>try{var s=JSON.parse(localStorage.getItem('np7SettingsV16')||'{}'),t=s.theme||'system';if(t==='system')t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.dataset.theme=t}catch(e){}</script>
 <script src="https://unpkg.com/@zxing/browser@0.2.1"></script>
@@ -21,7 +21,8 @@
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
 <defs>
-<linearGradient id="np7grad" gradientUnits="userSpaceOnUse" x1="110" y1="60" x2="10" y2="60"><stop offset="0" stop-color="#1666e8"/><stop offset=".6" stop-color="#3b8cff"/><stop offset="1" stop-color="#ffc72c"/></linearGradient>
+<linearGradient id="np7grad" gradientUnits="userSpaceOnUse" x1="110" y1="60" x2="10" y2="60"><stop offset="0" stop-color="#3e5468"/><stop offset=".6" stop-color="#7b94a9"/><stop offset="1" stop-color="#d8b45c"/></linearGradient>
+<symbol id="i-olympien" viewBox="0 0 210 180"><path d="M105 8 201 176H9Z" fill="none" stroke="currentColor" stroke-width="9"/><rect x="37" y="117" width="136" height="5" fill="currentColor"/><path fill="currentColor" fill-rule="evenodd" stroke="none" d="M33 127H177L206 178H4ZM52 134h6v38h-6ZM64 134h6v38h-6ZM76 134h6v38h-6ZM88 134h6v38h-6ZM100 134h6v38h-6ZM112 134h6v38h-6ZM124 134h6v38h-6ZM136 134h6v38h-6ZM148 134h6v38h-6Z"/></symbol>
 <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 11.5 12 4l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></symbol>
 <symbol id="i-meal" viewBox="0 0 24 24"><path d="M6 3v7a2 2 0 0 0 4 0V3M8 3v18M17 21V3c-2.5 1.5-3.5 4.5-3.5 8H17"/></symbol>
 <symbol id="i-run" viewBox="0 0 24 24"><circle cx="15.5" cy="4.5" r="2"/><path d="m4 21 3.5-6.5L12 17l2.5-5.5-4-3-3.5 2.5M12 17l1.5 4.5M14.5 11.5 18 13l2.5-2.5"/></symbol>
@@ -60,10 +61,10 @@
 
 <!-- Écran d'accueil (première ouverture) -->
 <div id="welcome" class="welcome" hidden>
-  <svg class="mt" viewBox="0 0 400 420" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><path d="M0 250 120 150l70 70 80-110 130 150v160H0z" fill="#10335f" opacity=".85"/><path d="M0 310 90 240l80 70 110-90 120 110v90H0z" fill="#0b2447"/><path d="M0 370c60-20 120-10 190 0s140 10 210-10v60H0z" fill="#081a33"/></svg>
+  <svg class="mt" viewBox="0 0 400 420" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><path d="M0 250 120 150l70 70 80-110 130 150v160H0z" fill="#3e5468" opacity=".85"/><path d="M0 310 90 240l80 70 110-90 120 110v90H0z" fill="#1c2a38"/><path d="M0 370c60-20 120-10 190 0s140 10 210-10v60H0z" fill="#0b1118"/></svg>
   <div id="obIntro">
-  <div class="big-logo">NP<b>7</b></div>
-  <p class="tag">Ton objectif. Notre priorité.</p>
+  <div class="big-logo"><svg aria-hidden="true"><use href="#i-olympien"/></svg><span>OLYMPIEN</span></div>
+  <p class="tag">Atteins ton Olympe.</p>
   <ul>
     <li><svg class="i"><use href="#i-meal"/></svg>Manger mieux</li>
     <li><svg class="i"><use href="#i-run"/></svg>Bouger plus</li>
@@ -73,7 +74,7 @@
   <button class="btn yellow" id="startBtn" type="button">Commencer</button>
   </div>
   <div id="obLogin" hidden>
-    <div class="big-logo" style="font-size:48px">NP<b>7</b></div>
+    <div class="big-logo sm"><svg aria-hidden="true"><use href="#i-olympien"/></svg><span>OLYMPIEN</span></div>
     <h2 style="text-align:center;margin:12px 0 4px">Crée ton compte</h2>
     <p class="tag" style="margin-bottom:16px">Sauvegarde tes repas et ton sport, et retrouve-les sur tous tes appareils.</p>
     <div class="namefield"><input id="obEmail" type="email" autocomplete="email" placeholder="Ton e-mail" aria-label="E-mail"></div>
@@ -111,7 +112,7 @@
 <!-- ============ ACCUEIL ============ -->
 <section id="home" class="view active">
   <div class="top">
-    <div class="logo">NP<b>7</b></div>
+    <div class="logo"><svg aria-hidden="true"><use href="#i-olympien"/></svg><span>OLYMPIEN</span></div>
     <div class="tools">
       <button class="ghost-ico" type="button" data-go="settings" aria-label="Paramètres"><svg class="i"><use href="#i-gear"/></svg></button>
       <button class="avatar" type="button" data-go="weight" id="avatar" aria-label="Mon profil">N</button>
@@ -180,7 +181,7 @@
     <div id="panePhoto" hidden>
       <div class="card">
         <div class="row"><b>Reconnaissance de plat</b><span class="pill est">Premium</span></div>
-        <p class="small">Photographie ton assiette pour identifier les aliments. Cette fonction arrive avec NP7 Premium : l’analyse d’image demande un service en ligne qui n’est pas encore ouvert.</p>
+        <p class="small">Photographie ton assiette pour identifier les aliments. Cette fonction arrive avec Olympien Premium : l’analyse d’image demande un service en ligne qui n’est pas encore ouvert.</p>
         <div class="drop" id="photoDrop"><svg class="i" style="width:34px;height:34px"><use href="#i-image"/></svg><p class="small" style="margin:8px 0 0">Aucune photo choisie</p></div>
         <div class="row" style="margin-top:12px;gap:10px"><label class="btn block" style="margin:0;cursor:pointer"><svg class="i"><use href="#i-image"/></svg>Galerie<input type="file" accept="image/*" id="photoFile" hidden></label><label class="btn primary block" style="margin:0;cursor:pointer"><svg class="i"><use href="#i-cam"/></svg>Photo<input type="file" accept="image/*" capture="environment" id="photoCam" hidden></label></div>
       </div>
@@ -190,17 +191,17 @@
 
     <div class="card localai">
       <div class="sh"><svg class="i" style="width:28px;height:28px"><use href="#i-shield"/></svg></div>
-      <div><b>IA locale NP7</b><ul><li>Fonctionne hors ligne</li><li>100 % privée</li><li>100 % gratuite</li></ul></div>
+      <div><b>IA locale Olympien</b><ul><li>Fonctionne hors ligne</li><li>100 % privée</li><li>100 % gratuite</li></ul></div>
     </div>
 
     <details class="card" id="portionGuide">
       <summary>Je ne sais pas combien il y a dans mon assiette</summary>
-      <p class="small" style="margin-top:10px"><b>1. Pèse tes ingrédients crus (le plus précis).</b> Écris « 80 g de riz cru » ou « 150 g de poulet cru » : NP7 convertit tout seul en poids cuit.</p>
-      <p class="small"><b>2. Utilise les mesures du quotidien.</b> Dis « un bol de riz », « deux cuillères à soupe d’huile », « un verre de lait » : NP7 sait les convertir.</p>
+      <p class="small" style="margin-top:10px"><b>1. Pèse tes ingrédients crus (le plus précis).</b> Écris « 80 g de riz cru » ou « 150 g de poulet cru » : Olympien convertit tout seul en poids cuit.</p>
+      <p class="small"><b>2. Utilise les mesures du quotidien.</b> Dis « un bol de riz », « deux cuillères à soupe d’huile », « un verre de lait » : Olympien sait les convertir.</p>
       <p class="small"><b>3. Utilise ta main.</b> Les repères ci-dessous sont ajustés à ta morphologie. Tu peux même les dire : « une paume de poulet et un poing de riz ».</p>
       <p class="small" id="handIntro"></p>
       <div id="handGuide" class="handgrid"></div>
-      <p class="small"><b>4. Plat fait maison :</b> utilise « Recette maison » plus bas, NP7 calcule une portion à partir de tes ingrédients.</p>
+      <p class="small"><b>4. Plat fait maison :</b> utilise « Recette maison » plus bas, Olympien calcule une portion à partir de tes ingrédients.</p>
       <p class="small">Dans l’assiette, vise environ ½ légumes, ¼ viande ou poisson, ¼ féculents. Ces repères restent approximatifs : la balance reste la méthode la plus précise.</p>
     </details>
 
@@ -218,7 +219,7 @@
 
     <div class="card">
       <h3>Ajouter sans peser</h3>
-      <p class="small">Choisis un aliment et une portion habituelle : NP7 estime le poids et les nutriments.</p>
+      <p class="small">Choisis un aliment et une portion habituelle : Olympien estime le poids et les nutriments.</p>
       <div class="form">
         <div class="field wide"><label for="np7FoodSearch">Aliment</label><input id="np7FoodSearch" list="np7FoodSuggestions" placeholder="Ex. avocat, pâtes, tomate, poulet…" autocomplete="off" oninput="updateFoodSearch()" onchange="updateFoodSearch()"><datalist id="np7FoodSuggestions"></datalist><select id="np7PortionFood" onchange="updatePortionOptions()" aria-label="Aliment correspondant" style="margin-top:8px"></select><p class="small" id="np7FoodSearchHint" style="margin:6px 0 0"></p></div>
         <div class="field wide"><label for="np7PortionSize">Portion</label><select id="np7PortionSize"></select></div>
@@ -228,7 +229,7 @@
 
     <details class="card" id="recipeCard">
       <summary>Recette maison (plat cuisiné)</summary>
-      <p class="small" style="margin-top:10px">Liste ce que tu as mis dans la casserole, idéalement pesé cru. NP7 calcule une portion, et tu peux l’enregistrer pour la réutiliser.</p>
+      <p class="small" style="margin-top:10px">Liste ce que tu as mis dans la casserole, idéalement pesé cru. Olympien calcule une portion, et tu peux l’enregistrer pour la réutiliser.</p>
       <div class="form">
         <div class="field wide"><label for="rName">Nom du plat</label><input id="rName" placeholder="Ex. Lasagnes maison"></div>
         <div class="field wide"><label for="rIng">Ingrédients</label><textarea id="rIng" placeholder="Ex : 300 g de pâtes crues, 200 g de steak haché cru, 400 g de sauce tomate, 100 g de fromage râpé, 2 cuillères à soupe d’huile"></textarea></div>
@@ -296,7 +297,7 @@
 
     <div class="card">
       <h3>Décrire ma séance</h3>
-      <p class="small">Écris ou dicte ta séance : NP7 reconnaît plus de 80 activités.</p>
+      <p class="small">Écris ou dicte ta séance : Olympien reconnaît plus de 80 activités.</p>
       <div class="mealinput"><textarea id="sportAi" placeholder="Ex : j’ai couru 30 minutes, 1 h de muscu intense…" style="min-height:64px"></textarea><button class="mic" type="button" id="micSport" aria-label="Dicter ma séance"><svg class="i"><use href="#i-mic"/></svg></button></div>
       <button class="btn primary block" type="button" onclick="analyzeSportAI()" style="margin-top:10px">Analyser ma séance</button>
       <div id="sportAiResult" style="margin-top:10px"></div>
@@ -324,7 +325,7 @@
   <div class="pagehead"><h2 style="font-size:24px">Plus</h2><button class="pill-premium" type="button" data-go="premium"><svg class="i" style="width:18px;height:18px"><use href="#i-crown"/></svg>Premium</button></div>
   <div class="body tall">
     <div class="card list">
-      <button class="item" type="button" data-go="weight"><span class="ic" style="background:var(--navy);color:#fff;font-weight:900;font-size:13px">NP7</span><span class="tx"><b>Mon profil</b><span>Objectifs · Poids · Préférences</span></span><svg class="i"><use href="#i-next"/></svg></button>
+      <button class="item" type="button" data-go="weight"><span class="ic" style="background:var(--navy);color:#fff"><svg style="width:24px;height:21px" aria-hidden="true"><use href="#i-olympien"/></svg></span><span class="tx"><b>Mon profil</b><span>Objectifs · Poids · Préférences</span></span><svg class="i"><use href="#i-next"/></svg></button>
       <button class="item" type="button" data-go="database"><span class="ic g"><svg class="i"><use href="#i-db"/></svg></span><span class="tx"><b>Base nutritionnelle</b><span>Ciqual · Locale et en cache</span> <span class="pill ok" id="dbPill">Disponible</span></span><svg class="i"><use href="#i-next"/></svg></button>
       <button class="item" type="button" data-go="restaurants"><span class="ic y"><svg class="i"><use href="#i-meal"/></svg></span><span class="tx"><b>Restaurants</b><span>Estimation · Fourchette de calories</span></span><svg class="i"><use href="#i-next"/></svg></button>
       <button class="item" type="button" data-go="reference"><span class="ic"><svg class="i"><use href="#i-book"/></svg></span><span class="tx"><b>Base de référence</b><span>Apports recommandés</span></span><svg class="i"><use href="#i-next"/></svg></button>
@@ -370,8 +371,8 @@
   <div class="pagehead"><button class="back" type="button" data-go="weight" aria-label="Retour"><svg class="i"><use href="#i-back"/></svg></button><h2>Compte &amp; synchronisation</h2></div>
   <div class="body tall">
     <div class="card">
-      <h3>Mon compte NP7</h3>
-      <p class="small">Tu peux utiliser NP7 sans compte. Connecte-toi pour sauvegarder tes données en ligne et les retrouver sur tous tes appareils.</p>
+      <h3>Mon compte Olympien</h3>
+      <p class="small">Tu peux utiliser Olympien sans compte. Connecte-toi pour sauvegarder tes données en ligne et les retrouver sur tous tes appareils.</p>
       <div class="form">
         <div class="field wide"><label for="accountEmail">E-mail</label><input id="accountEmail" type="email" autocomplete="email" placeholder="ton@email.com"></div>
         <div class="field wide"><label for="accountPassword">Mot de passe</label><input id="accountPassword" type="password" autocomplete="current-password" minlength="8" placeholder="8 caractères minimum"></div>
@@ -386,7 +387,7 @@
 
 <!-- ============ PREMIUM ============ -->
 <section id="premium" class="view">
-  <div class="pagehead"><button class="back" type="button" data-go="np7MoreView" aria-label="Retour"><svg class="i"><use href="#i-back"/></svg></button><h2>NP7 Premium</h2></div>
+  <div class="pagehead"><button class="back" type="button" data-go="np7MoreView" aria-label="Retour"><svg class="i"><use href="#i-back"/></svg></button><h2>Olympien Premium</h2></div>
   <div class="body tall">
     <div class="note"><svg class="i"><use href="#i-info"/></svg><div>Les achats ne sont pas encore ouverts. Paiement unique, sans renouvellement automatique, quand ils le seront.</div></div>
     <div id="np7PremiumStatus" class="small" role="status" aria-live="polite"></div>
@@ -400,13 +401,13 @@
 <!-- ============ RESTAURANTS / BASE / RÉFÉRENCE ============ -->
 <section id="restaurants" class="view">
   <div class="pagehead"><button class="back" type="button" data-go="np7MoreView" aria-label="Retour"><svg class="i"><use href="#i-back"/></svg></button><h2>Restaurants</h2></div>
-  <div class="body tall"><div class="card"><h2>🍔 Restaurants de France</h2><p class="small">Recherche un restaurant en France via OpenStreetMap. Les petits établissements peuvent être trouvés s’ils sont référencés. Les données peuvent être incomplètes.</p><div class="form"><div class="field wide"><label>Restaurant / ville</label><input id="restQuery" placeholder="ex : GOMU Amiens, O'Tacos Lille..."></div><div class="field wide"><label>Ce que tu as mangé</label><input id="restFood" placeholder="ex : burger + frites, tacos 3 viandes, pizza 4 fromages"></div></div><div class="row wrap" style="margin-top:10px"><button class="btn primary" onclick="searchRestaurants()">🔎 Rechercher</button><button class="btn ghost" onclick="useRestaurantFood()">➕ Ajouter le repas estimé</button></div><div id="restaurantResults" style="margin-top:12px"></div><div id="restaurantEstimate" style="margin-top:12px"></div></div><div class="section card"><h2>ℹ️ Estimation</h2><p class="small">Pour les restaurants indépendants, NP7 estime les plats selon leur type et une portion standard. Ce n’est pas une valeur nutritionnelle officielle.</p></div></div>
+  <div class="body tall"><div class="card"><h2>🍔 Restaurants de France</h2><p class="small">Recherche un restaurant en France via OpenStreetMap. Les petits établissements peuvent être trouvés s’ils sont référencés. Les données peuvent être incomplètes.</p><div class="form"><div class="field wide"><label>Restaurant / ville</label><input id="restQuery" placeholder="ex : GOMU Amiens, O'Tacos Lille..."></div><div class="field wide"><label>Ce que tu as mangé</label><input id="restFood" placeholder="ex : burger + frites, tacos 3 viandes, pizza 4 fromages"></div></div><div class="row wrap" style="margin-top:10px"><button class="btn primary" onclick="searchRestaurants()">🔎 Rechercher</button><button class="btn ghost" onclick="useRestaurantFood()">➕ Ajouter le repas estimé</button></div><div id="restaurantResults" style="margin-top:12px"></div><div id="restaurantEstimate" style="margin-top:12px"></div></div><div class="section card"><h2>ℹ️ Estimation</h2><p class="small">Pour les restaurants indépendants, Olympien estime les plats selon leur type et une portion standard. Ce n’est pas une valeur nutritionnelle officielle.</p></div></div>
 </section>
 <section id="database" class="view">
   <div class="pagehead"><button class="back" type="button" data-go="np7MoreView" aria-label="Retour"><svg class="i"><use href="#i-back"/></svg></button><h2>Base nutritionnelle</h2></div>
   <div class="body tall"><div class="card">
     <h2>🥗 Grande base nutritionnelle</h2>
-    <p class="small">Recherche des produits alimentaires par nom ou marque. NP7 peut utiliser une base locale enrichie et Open Food Facts pour les produits référencés.</p>
+    <p class="small">Recherche des produits alimentaires par nom ou marque. Olympien peut utiliser une base locale enrichie et Open Food Facts pour les produits référencés.</p>
     <div class="form">
       <div class="field wide"><label>Aliment / produit / marque</label><input id="dbQuery" placeholder="ex : fromage blanc, Nutella, Coca-Cola, céréales..."></div>
       <div class="field"><label>Quantité (g)</label><input id="dbQty" type="number" value="100"></div>
@@ -427,7 +428,7 @@
     <div class="card"><h3>Sources des données</h3>
       <div class="cards"><div class="macro"><b>3 484</b><br><span class="small">aliments Ciqual 2025</span></div><div class="macro"><b>74</b><br><span class="small">constituants</span></div><div class="macro"><b>∞</b><br><span class="small">produits Open Food Facts</span></div></div>
       <p class="small" style="margin-top:10px">Plus de 400 aliments courants sont reconnus directement, et tout le reste est cherché dans Ciqual. Ciqual donne des valeurs moyennes françaises. Open Food Facts est collaboratif : certaines fiches peuvent être incomplètes.</p></div>
-    <div class="card"><h3>Estimations</h3><p class="small">Pour les restaurants indépendants, NP7 estime les plats selon leur type et une portion standard, avec une fourchette. Ce ne sont pas des valeurs nutritionnelles officielles. Les calories du sport sont estimées avec la méthode MET, ne remplacent pas une montre connectée, et sont ajoutées à ton budget calorique du jour.</p></div>
+    <div class="card"><h3>Estimations</h3><p class="small">Pour les restaurants indépendants, Olympien estime les plats selon leur type et une portion standard, avec une fourchette. Ce ne sont pas des valeurs nutritionnelles officielles. Les calories du sport sont estimées avec la méthode MET, ne remplacent pas une montre connectée, et sont ajoutées à ton budget calorique du jour.</p></div>
   </div>
 </section>
 
@@ -451,8 +452,8 @@
     <details><summary>L’« IA » envoie-t-elle mes repas quelque part ?</summary><p>Non. L’analyse se fait dans ton appareil, à partir d’une base d’aliments embarquée. Elle fonctionne hors ligne.</p></details>
     <details><summary>Les calories sont-elles exactes ?</summary><p>Ce sont des estimations basées sur des valeurs moyennes (Ciqual 2025) et, pour les restaurants, sur des fourchettes. Vérifie l’étiquette pour un produit précis.</p></details>
     <details><summary>Comment sont comptées les calories du sport ?</summary><p>Elles sont estimées avec la méthode MET (MET × 3,5 × poids ÷ 200 × durée, ajustée selon l’intensité) puis ajoutées à ton budget : les calories restantes = objectif − repas + sport.</p></details>
-    <details><summary>Je ne sais pas combien je mange, que faire ?</summary><p>Pèse les ingrédients crus et écris par exemple « 80 g de riz cru » (NP7 convertit en cuit). Sinon utilise les mesures (bol, cuillère, verre), les repères de la main (Repas › « Je ne sais pas combien… »), ou crée une Recette maison pour un plat cuisiné.</p></details>
-    <details><summary>Comment les repères de la main sont-ils adaptés à moi ?</summary><p>NP7 part de ta taille et de ton sexe (profil) : une main plus grande donne des portions plus grosses. C’est une estimation. Pour l’affiner, pèse une fois ta portion réelle (par exemple la viande qui couvre ta paume) et saisis le poids dans la carte correspondante.</p></details>
+    <details><summary>Je ne sais pas combien je mange, que faire ?</summary><p>Pèse les ingrédients crus et écris par exemple « 80 g de riz cru » (Olympien convertit en cuit). Sinon utilise les mesures (bol, cuillère, verre), les repères de la main (Repas › « Je ne sais pas combien… »), ou crée une Recette maison pour un plat cuisiné.</p></details>
+    <details><summary>Comment les repères de la main sont-ils adaptés à moi ?</summary><p>Olympien part de ta taille et de ton sexe (profil) : une main plus grande donne des portions plus grosses. C’est une estimation. Pour l’affiner, pèse une fois ta portion réelle (par exemple la viande qui couvre ta paume) et saisis le poids dans la carte correspondante.</p></details>
     <details><summary>Que puis-je dire à la voix ?</summary><p>Des phrases naturelles, avec les nombres en toutes lettres : « deux œufs, cent cinquante grammes de riz et une pomme ». Tu peux aussi parler en mesures : « une paume de poulet, un poing de riz ». Pour le sport : « j’ai fait quarante-cinq minutes de natation ».</p></details>
     <details><summary>Comment retrouver mes données sur un autre appareil ?</summary><p>Crée un compte (Plus › Mon profil › Compte) ou exporte une sauvegarde depuis Paramètres.</p></details>
   </div></div>
@@ -460,7 +461,7 @@
 
 <section id="about" class="view">
   <div class="pagehead"><button class="back" type="button" data-go="np7MoreView" aria-label="Retour"><svg class="i"><use href="#i-back"/></svg></button><h2>À propos</h2></div>
-  <div class="body tall"><div class="card"><div class="logo" style="font-size:34px">NP<b>7</b></div><p>Nutrition · Sport · Progression.</p><p class="small">Données nutritionnelles : Ciqual 2025 (Anses), Open Food Facts, OpenStreetMap pour la recherche de restaurants.</p><p class="small">NP7 est un outil de suivi personnel. Il ne remplace pas l’avis d’un professionnel de santé.</p></div></div>
+  <div class="body tall"><div class="card"><div class="logo"><svg aria-hidden="true"><use href="#i-olympien"/></svg><span>OLYMPIEN</span></div><p>Nutrition · Sport · Progression.</p><p class="small">Données nutritionnelles : Ciqual 2025 (Anses), Open Food Facts, OpenStreetMap pour la recherche de restaurants.</p><p class="small">Olympien est un outil de suivi personnel. Il ne remplace pas l’avis d’un professionnel de santé.</p></div></div>
 </section>
 
 <nav id="tabbar" aria-label="Navigation principale">
@@ -561,9 +562,9 @@ function sportCalories(met,min,intensity=1){return met*intensity*3.5*S.p.w/200*m
 function findSportAI(text){const s=norm(text);return SPORT_AI_DB.slice().sort((a,b)=>b.aliases.reduce((n,x)=>n+(s.includes(norm(x))?x.length:0),0)-a.aliases.reduce((n,x)=>n+(s.includes(norm(x))?x.length:0),0)).find(x=>x.aliases.some(a=>s.includes(norm(a))))}
 function parseSportDuration(text){const s=norm(text);let m=s.match(/(\d+(?:[.,]\d+)?)\s*(?:h|heure|heures|hr)/);if(m)return Math.round(parseFloat(m[1].replace(',','.'))*60);m=s.match(/(\d+)\s*(?:min|minute|minutes)/);if(m)return parseInt(m[1]);m=s.match(/\b(\d+)\b/);return m?parseInt(m[1]):0}
 function parseSportIntensity(text){const s=norm(text);if(/intense|intensif|intensivement|difficile|fort/.test(s))return 1.15;if(/leger|legere|tranquille|facile|doucement/.test(s))return .85;return 1}
-function analyzeSportAI(){const input=document.getElementById('sportAi'),result=document.getElementById('sportAiResult');const text=input.value.trim();if(!text)return;const sp=findSportAI(text),min=parseSportDuration(text),intensity=parseSportIntensity(text);if(!sp){result.innerHTML='<div class="bubble bot">❓ Je ne reconnais pas encore ce sport. Essaie par exemple : natation, musculation, course, vélo, football, JJB, tennis, boxe, CrossFit…</div>';return}if(!min){result.innerHTML='<div class="bubble bot">⏱️ J’ai reconnu <b>'+sp.name+'</b>, mais il me manque la durée. Exemple : « 45 minutes » ou « 1 heure ».</div>';return}const k=Math.round(sportCalories(sp.met,min,intensity));S.wo.unshift({date:today(),type:sp.key,min,k,source:'IA sport NP7',intensity});save();result.innerHTML='<div class="bubble bot">✅ <b>'+sp.name+'</b> reconnu<br>⏱️ '+min+' min • 🔥 <b>'+k+' kcal estimées</b><br><span class="small">Poids utilisé : '+S.p.w+' kg • Intensité : '+(intensity===1.15?'intense':intensity===.85?'légère':'modérée')+'</span></div>';input.value=''}
+function analyzeSportAI(){const input=document.getElementById('sportAi'),result=document.getElementById('sportAiResult');const text=input.value.trim();if(!text)return;const sp=findSportAI(text),min=parseSportDuration(text),intensity=parseSportIntensity(text);if(!sp){result.innerHTML='<div class="bubble bot">❓ Je ne reconnais pas encore ce sport. Essaie par exemple : natation, musculation, course, vélo, football, JJB, tennis, boxe, CrossFit…</div>';return}if(!min){result.innerHTML='<div class="bubble bot">⏱️ J’ai reconnu <b>'+sp.name+'</b>, mais il me manque la durée. Exemple : « 45 minutes » ou « 1 heure ».</div>';return}const k=Math.round(sportCalories(sp.met,min,intensity));S.wo.unshift({date:today(),type:sp.key,min,k,source:'IA sport Olympien',intensity});save();result.innerHTML='<div class="bubble bot">✅ <b>'+sp.name+'</b> reconnu<br>⏱️ '+min+' min • 🔥 <b>'+k+' kcal estimées</b><br><span class="small">Poids utilisé : '+S.p.w+' kg • Intensité : '+(intensity===1.15?'intense':intensity===.85?'légère':'modérée')+'</span></div>';input.value=''}
 function workout(){let min=n('sm');if(min<=0)return;let met=(MET[st.value]||5)*n('si'),k=met*3.5*S.p.w/200*min;S.wo.unshift({date:today(),type:st.value,min,k:Math.round(k)});save();toast('Séance ajoutée')}
-function renderWorks(){const names={muscu:'Musculation',running:'Course',walking:'Marche',cycling:'Vélo',football:'Football',combat:'JJB / combat',swimming:'Natation',basketball:'Basketball',tennis:'Tennis',badminton:'Badminton',rugby:'Rugby',boxing:'Boxe',kickboxing:'Kick-boxing',judo:'Judo',mma:'MMA',crossfit:'CrossFit',hiit:'HIIT',hiking:'Randonnée',dance:'Danse',yoga:'Yoga',jump_rope:'Corde à sauter'};works.innerHTML=S.wo.length?S.wo.slice(0,20).map((x,i)=>`<div class="food"><div><b>${names[x.type]||x.type}</b><div class="meta">${x.date} • ${x.min} min • ${x.k} kcal estimées${x.source?' • IA NP7':''}</div></div><button class="icon" onclick="S.wo.splice(${i},1);save()">✕</button></div>`).join(''):'<div class="empty">Aucune séance.</div>'}
+function renderWorks(){const names={muscu:'Musculation',running:'Course',walking:'Marche',cycling:'Vélo',football:'Football',combat:'JJB / combat',swimming:'Natation',basketball:'Basketball',tennis:'Tennis',badminton:'Badminton',rugby:'Rugby',boxing:'Boxe',kickboxing:'Kick-boxing',judo:'Judo',mma:'MMA',crossfit:'CrossFit',hiit:'HIIT',hiking:'Randonnée',dance:'Danse',yoga:'Yoga',jump_rope:'Corde à sauter'};works.innerHTML=S.wo.length?S.wo.slice(0,20).map((x,i)=>`<div class="food"><div><b>${names[x.type]||x.type}</b><div class="meta">${x.date} • ${x.min} min • ${x.k} kcal estimées${x.source?' • IA Olympien':''}</div></div><button class="icon" onclick="S.wo.splice(${i},1);save()">✕</button></div>`).join(''):'<div class="empty">Aucune séance.</div>'}
 function targets(){let p=S.p;p.w=n('w');p.h=n('h');p.a=n('a');p.sex=sex.value;p.act=n('act');p.goal=goal.value;let b=p.sex==='male'?10*p.w+6.25*p.h-5*p.a+5:10*p.w+6.25*p.h-5*p.a-161,t=b*p.act;p.k=Math.round(p.goal==='cut'?t-300:p.goal==='bulk'?t+250:t);p.pr=Math.round(p.w*2);p.f=Math.round(p.w*.9);p.ca=Math.round(Math.max(0,(p.k-p.pr*4-p.f*9)/4));save();toast('Objectifs recalculés')}
 function addWeight(){let x=n('we');if(x<=0)return;S.wh.unshift({date:today(),w:x});S.p.w=x;save();toast('Poids enregistré')}function renderWeights(){wh.innerHTML=S.wh.length?S.wh.slice(0,15).map(x=>`<div class="food"><div><b>${x.w} kg</b><div class="meta">${x.date}</div></div></div>`).join(''):'<div class="empty">Aucune pesée.</div>'}function renderHist(){let ds=[...new Set([...Object.keys(S.d),...S.wo.map(x=>x.date),...S.wh.map(x=>x.date)])].sort().reverse().slice(0,14);hist.innerHTML=ds.length?ds.map(d=>{let k=(S.d[d]||[]).reduce((a,x)=>a+x.k,0),s=S.wo.filter(x=>x.date===d).reduce((a,x)=>a+x.k,0),w=S.wh.find(x=>x.date===d);return `<div class="food"><div><b>${d}</b><div class="meta">${Math.round(k)} kcal mangées • ${Math.round(s)} kcal sport${w?' • '+w.w+' kg':''}</div></div></div>`}).join(''):'<div class="empty">Ton historique apparaîtra ici.</div>'}function toast(s){let e=document.getElementById('toast');e.textContent=s;e.style.display='block';setTimeout(()=>e.style.display='none',1800)}
 let selectedRestaurant=null, selectedRestaurantFood=null;
@@ -586,7 +587,7 @@ function estimateRestaurantMeal(){
  if(!text)return; let total={kcal:0,prot:0,carbs:0,fat:0},labels=[]; for(const [rx,v] of rules)if(rx.test(text)){Object.keys(total).forEach(k=>total[k]+=v[k]);labels.push(v.name)}
  if(!labels.length){document.getElementById('restaurantEstimate').innerHTML='<div class="empty">Plat non reconnu. Essaie « burger + frites », « tacos 3 viandes » ou « pizza ».</div>';selectedRestaurantFood=null;return}
  const rn=selectedRestaurant?.name||document.getElementById('restQuery').value||'Restaurant'; selectedRestaurantFood={name:`${rn} — ${labels.join(' + ')}`,q:1,...total};
- document.getElementById('restaurantEstimate').innerHTML=`<div class="card" style="background:#f8fbff"><b>Estimation</b><div class="small">${esc(rn)} — ${esc(labels.join(' + '))}</div><div class="big">${Math.round(total.kcal)} kcal</div><div class="small">P ${fmt(total.prot)} g • G ${fmt(total.carbs)} g • L ${fmt(total.fat)} g</div><div class="small">⚠️ Portion standard estimée.</div></div>`;
+ document.getElementById('restaurantEstimate').innerHTML=`<div class="card" style="background:var(--surface-2)"><b>Estimation</b><div class="small">${esc(rn)} — ${esc(labels.join(' + '))}</div><div class="big">${Math.round(total.kcal)} kcal</div><div class="small">P ${fmt(total.prot)} g • G ${fmt(total.carbs)} g • L ${fmt(total.fat)} g</div><div class="small">⚠️ Portion standard estimée.</div></div>`;
 }
 function useRestaurantFood(){if(!selectedRestaurantFood)estimateRestaurantMeal();if(!selectedRestaurantFood){toast('Décris ce que tu as mangé.');return}day().push(selectedRestaurantFood);save();toast('Repas restaurant ajouté.');document.getElementById('restFood').value='';selectedRestaurantFood=null}
 document.getElementById('restFood')?.addEventListener('input',estimateRestaurantMeal);
@@ -617,7 +618,7 @@ function goAIWithNutrition(){showView("ai");document.getElementById("aiInput").f
 
 render();
 
-/* NP7 Barcode scanner + Open Food Facts */
+/* Olympien Barcode scanner + Open Food Facts */
 let np7BarcodeReader=null, np7BarcodeControls=null, np7BarcodeBusy=false;
 function np7EscAttr(v){return String(v).replace(/&/g,'&amp;').replace(/\"/g,'&quot;').replace(/'/g,'&#39;').replace(/</g,'&lt;').replace(/>/g,'&gt;')}
 function openBarcodeScanner(){
@@ -935,7 +936,7 @@ loadRestaurantDB();
 </script>
 <script>
 window.np7ImportAppleWorkoutsFromHealthKit=function(base64){
- try{const raw=atob(base64),bytes=Uint8Array.from(raw,c=>c.charCodeAt(0)),data=JSON.parse(new TextDecoder().decode(bytes));if(!Array.isArray(data))return;let added=0;S.wo=Array.isArray(S.wo)?S.wo:[];data.forEach(w=>{const id='healthkit:'+w.id;if(S.wo.some(x=>x.id===id))return;S.wo.unshift({id,date:(w.start||'').slice(0,10)||today(),type:String(w.type||'Sport').toLowerCase(),label:w.type||'Sport',min:Math.round((Number(w.duration)||0)/60),k:Math.max(0,Math.round(Number(w.calories)||0)),source:'Apple Santé / Apple Watch',intensity:1,distance:Number(w.distance)||0,start:w.start,end:w.end,importedAt:new Date().toISOString()});added++;});if(added)save();else render();if(added)toast('⌚ '+added+' séance'+(added>1?'s':'')+' importée'+(added>1?'s':'')+' depuis Apple Santé');}catch(e){console.error('NP7 HealthKit import',e)}
+ try{const raw=atob(base64),bytes=Uint8Array.from(raw,c=>c.charCodeAt(0)),data=JSON.parse(new TextDecoder().decode(bytes));if(!Array.isArray(data))return;let added=0;S.wo=Array.isArray(S.wo)?S.wo:[];data.forEach(w=>{const id='healthkit:'+w.id;if(S.wo.some(x=>x.id===id))return;S.wo.unshift({id,date:(w.start||'').slice(0,10)||today(),type:String(w.type||'Sport').toLowerCase(),label:w.type||'Sport',min:Math.round((Number(w.duration)||0)/60),k:Math.max(0,Math.round(Number(w.calories)||0)),source:'Apple Santé / Apple Watch',intensity:1,distance:Number(w.distance)||0,start:w.start,end:w.end,importedAt:new Date().toISOString()});added++;});if(added)save();else render();if(added)toast('⌚ '+added+' séance'+(added>1?'s':'')+' importée'+(added>1?'s':'')+' depuis Apple Santé');}catch(e){console.error('Olympien HealthKit import',e)}
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
@@ -990,7 +991,7 @@ window.np7ImportAppleWorkoutsFromHealthKit=function(base64){
    if(out)out.style.display=user?'inline-flex':'none';
    if(who)who.textContent=user?'Connecté : '+user.email:'';
    if(user){status('Compte connecté.',false);syncStatus('Chargement de tes données…')}
-   else{status('Tu peux utiliser NP7 sans compte. Connecte-toi pour synchroniser tes données.',false);syncStatus('Non connecté : données conservées sur cet appareil.')}
+   else{status('Tu peux utiliser Olympien sans compte. Connecte-toi pour synchroniser tes données.',false);syncStatus('Non connecté : données conservées sur cet appareil.')}
  }
  async function loadCloud(u){
    if(!client||!u)return;
@@ -1077,7 +1078,7 @@ window.np7ImportAppleWorkoutsFromHealthKit=function(base64){
  window.np7BuyPremium=async function(plan){
    const out=document.getElementById('np7CheckoutStatus');
    const labels={month:'30 jours',year:'1 an',lifetime:'à vie'};
-   if(!client||!user){if(out)out.textContent='Connecte-toi à ton compte NP7 avant d’acheter Premium.';return}
+   if(!client||!user){if(out)out.textContent='Connecte-toi à ton compte Olympien avant d’acheter Premium.';return}
    if(!labels[plan])return;
    if(out)out.textContent='Préparation du paiement sécurisé…';
    try{

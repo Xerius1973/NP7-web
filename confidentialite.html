@@ -3,18 +3,19 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Politique de confidentialité et mentions légales — NP7</title>
-<meta name="theme-color" content="#0a2457">
+<title>Politique de confidentialité et mentions légales — Olympien</title>
+<meta name="theme-color" content="#0b1118">
 <meta name="color-scheme" content="light dark">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src 'self'; base-uri 'none'; form-action 'none'">
 <link rel="icon" href="icons/favicon.svg" type="image/svg+xml">
 <style>
-:root{--bg:#edf3fb;--surface:#fff;--ink:#0b1f44;--muted:#5c6f8f;--line:#dce6f3;--blue:#1666e8;--hl:#fff0c2;--hl-ink:#6b4a00}
-@media(prefers-color-scheme:dark){:root{--bg:#07142b;--surface:#0f2243;--ink:#eaf1ff;--muted:#9db1d1;--line:#1f3a64;--blue:#4a93ff;--hl:#3d3414;--hl-ink:#ffd76a}}
+:root{--bg:#e6e7e3;--surface:#f7f7f4;--ink:#3b2c26;--title:#5a443b;--muted:#655d57;--line:#d6d6cf;--blue:#3e5468;--hl:#f1e6c6;--hl-ink:#7a5a12}
+@media(prefers-color-scheme:dark){:root{--bg:#0b1118;--surface:#151d27;--ink:#eef0f2;--title:#ffffff;--muted:#a7b2be;--line:#26313d;--blue:#9fb3c6;--hl:#2e2716;--hl-ink:#e6c77a}}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:ui-rounded,"SF Pro Rounded","Segoe UI",system-ui,-apple-system,Roboto,sans-serif;line-height:1.55}
-header{background:linear-gradient(160deg,#0a2457,#0d3270);color:#fff;padding:calc(18px + env(safe-area-inset-top)) 20px 26px}
-header .logo{font-weight:900;font-size:26px}header .logo b{color:#ffc72c;font-style:italic}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.55}
+header{background:linear-gradient(160deg,#0b1118,#2c3d4d);color:#fff;padding:calc(18px + env(safe-area-inset-top)) 20px 26px}
+header .logo{font-family:Georgia,"Times New Roman",serif;font-weight:600;font-size:22px;letter-spacing:.16em;color:#d8b45c}
+h1,h2{font-family:Georgia,"Times New Roman",serif;color:var(--title)}header h1{color:#fff}
 header h1{margin:8px 0 2px;font-size:22px}header p{margin:0;opacity:.85;font-size:14px}
 main{max-width:760px;margin:0 auto;padding:16px}
 section{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:18px 20px;margin:0 0 14px}
@@ -31,7 +32,7 @@ a{color:var(--blue);font-weight:700}
 </head>
 <body>
 <header>
-  <div class="logo">NP<b>7</b></div>
+  <div class="logo">OLYMPIEN</div>
   <h1>Politique de confidentialité et mentions légales</h1>
   <p>Dernière mise à jour : 9 novembre 2026</p>
 </header>
@@ -66,7 +67,7 @@ a{color:var(--blue);font-weight:700}
     <tr><td><b>Achats Premium</b> : offre, montant, date, statut de paiement, droits actifs</td><td>Activer tes droits Premium et respecter les obligations comptables</td><td>Contrat (6.1.b) et obligation légale (6.1.c)</td></tr>
     <tr><td><b>Sécurité</b> : journaux techniques de connexion tenus par nos prestataires (adresse IP, date)</td><td>Protéger le service contre les abus</td><td>Intérêt légitime (6.1.f)</td></tr>
   </table>
-  <p class="small">Les informations de carte bancaire sont saisies uniquement sur la page de paiement de Stripe. NP7 ne les voit ni ne les conserve.</p>
+  <p class="small">Les informations de carte bancaire sont saisies uniquement sur la page de paiement de Stripe. Olympien ne les voit ni ne les conserve.</p>
 </section>
 
 <section>
@@ -78,7 +79,7 @@ a{color:var(--blue);font-weight:700}
     <tr><td>OpenStreetMap (Nominatim)</td><td>Recherche d’un restaurant</td><td>Ton texte de recherche</td></tr>
     <tr><td>Reconnaissance vocale de ton navigateur (Google Chrome, Apple Safari…)</td><td>Dictée vocale</td><td>L’enregistrement de ta voix, traité par l’éditeur de ton navigateur selon sa propre politique</td></tr>
     <tr><td>Supabase</td><td>Compte et synchronisation</td><td>E-mail, mot de passe chiffré, données synchronisées</td></tr>
-    <tr><td>Stripe</td><td>Paiement Premium</td><td>Informations de paiement saisies chez Stripe ; NP7 reçoit la confirmation de paiement</td></tr>
+    <tr><td>Stripe</td><td>Paiement Premium</td><td>Informations de paiement saisies chez Stripe ; Olympien reçoit la confirmation de paiement</td></tr>
     <tr><td>GitHub Pages</td><td>Chargement de l’application</td><td>Journaux techniques d’accès (adresse IP)</td></tr>
   </table>
   <p class="small">Les bibliothèques techniques de l’application (connexion, lecture de code-barres) sont hébergées avec l’application : aucun réseau de distribution de scripts externe n’est contacté.</p>
@@ -114,7 +115,7 @@ a{color:var(--blue);font-weight:700}
   <ul>
     <li>Connexion chiffrée (HTTPS) sur toute l’application.</li>
     <li>Chaque personne ne peut lire et modifier que ses propres données en ligne (règles d’accès au niveau de la base de données).</li>
-    <li>Les paiements sont vérifiés côté serveur avec signature Stripe ; aucune donnée de carte ne transite par NP7.</li>
+    <li>Les paiements sont vérifiés côté serveur avec signature Stripe ; aucune donnée de carte ne transite par Olympien.</li>
     <li>L’application limite les sites avec lesquels elle peut communiquer (politique de sécurité du contenu).</li>
   </ul>
   <p class="small">Aucun système n’est infaillible. Sur un appareil partagé, pense à te déconnecter et à utiliser « Effacer les données de cet appareil ».</p>
@@ -122,13 +123,13 @@ a{color:var(--blue);font-weight:700}
 
 <section>
   <h2>8. Stockage dans ton navigateur (cookies et équivalents)</h2>
-  <p>NP7 utilise uniquement le stockage local de ton navigateur, strictement nécessaire au fonctionnement : tes données, tes préférences (thème), ta session de connexion et le mode hors ligne. Il n’y a aucun cookie publicitaire ni de mesure d’audience, donc aucun bandeau de consentement aux cookies n’est nécessaire.</p>
+  <p>Olympien utilise uniquement le stockage local de ton navigateur, strictement nécessaire au fonctionnement : tes données, tes préférences (thème), ta session de connexion et le mode hors ligne. Il n’y a aucun cookie publicitaire ni de mesure d’audience, donc aucun bandeau de consentement aux cookies n’est nécessaire.</p>
 </section>
 
 <section>
   <h2>9. Santé, âge et limites du service</h2>
   <ul>
-    <li>NP7 est un outil de suivi personnel. Il ne donne pas d’avis médical et ne remplace pas un professionnel de santé. Les calories et nutriments sont des estimations.</li>
+    <li>Olympien est un outil de suivi personnel. Il ne donne pas d’avis médical et ne remplace pas un professionnel de santé. Les calories et nutriments sont des estimations.</li>
     <li>Si le suivi des calories te cause de l’anxiété ou si tu as des troubles du comportement alimentaire, parles-en à un professionnel de santé.</li>
     <li>L’application est destinée aux personnes de 15 ans et plus. En dessous, l’accord d’un parent est nécessaire pour créer un compte.</li>
   </ul>

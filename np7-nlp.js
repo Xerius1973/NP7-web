@@ -1,4 +1,4 @@
-/* NP7 — langage naturel : aliments, nombres dits à l'oral, mesures usuelles, sports.
+/* Olympien — langage naturel : aliments, nombres dits à l'oral, mesures usuelles, sports.
    Dépend de la logique existante (DB, PORTIONS, MET, S). Doit être chargé avant np7-ui.js. */
 (function(){
 'use strict';
