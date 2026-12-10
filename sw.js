@@ -1,8 +1,9 @@
-/* Olympien — service worker v19 : fonctionnement hors ligne */
-const CACHE = 'olympien-v19';
+/* Olympien — service worker v20 : fonctionnement hors ligne */
+const CACHE = 'olympien-v20';
 const CORE = ['./', './index.html', './np7.css', './np7-nlp.js', './np7-ui.js', './manifest.webmanifest',
   './icons/icon-192.png', './icons/icon-512.png', './icons/favicon.svg',
   './vendor/fonts/cinzel-latin.woff2', './vendor/fonts/inter-latin.woff2',
+  './public/img/olympe-clair.jpg', './public/img/olympe-sombre.jpg',
   './public/data/ciqual2025.json', './public/data/restaurants_france.json'];
 
 self.addEventListener('install', e => {

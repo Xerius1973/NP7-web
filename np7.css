@@ -48,6 +48,15 @@ h1,h2,h3,.section-title{font-family:var(--font-title);color:var(--title);letter-
 .top .tools{display:flex;gap:10px;align-items:center}
 .ghost-ico{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;color:var(--muted)}
 .avatar{width:40px;height:40px;border-radius:50%;background:var(--navy);color:#fff;font-weight:800;display:grid;place-items:center;border:2px solid var(--surface);box-shadow:var(--shadow)}
+/* fond d'accueil : le mont Olympe (clair) ou Zeus et la foudre (sombre) */
+#home{position:relative}
+#home>*:not(.homebg){position:relative;z-index:1}
+.homebg{position:absolute;top:0;left:0;right:0;height:330px;z-index:0;background:#7b94a9 url("public/img/olympe-clair.jpg") center 30%/cover no-repeat;pointer-events:none}
+.homebg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(230,231,227,.35) 0%,rgba(230,231,227,.55) 45%,var(--bg) 100%)}
+html[data-theme=dark] .homebg{background:#0b1118 url("public/img/olympe-sombre.jpg") center 25%/cover no-repeat}
+html[data-theme=dark] .homebg::after{background:linear-gradient(180deg,rgba(11,17,24,.25) 0%,rgba(11,17,24,.45) 50%,var(--bg) 100%)}
+#home .hello{padding-top:34px}
+#home .hello p{color:var(--ink)}
 .hello{padding:6px 18px 2px}
 .hello h1{margin:0;font-size:25px;font-weight:600}
 #np7Greeting::after{content:" 👋"}
@@ -296,3 +305,4 @@ details.card>summary{font-weight:800;font-size:15px}
 .hcard .cal button{white-space:nowrap;padding:0 10px;min-height:36px;border-radius:10px;background:var(--navy);color:#fff;font-weight:700;font-size:12px}
 
 .hcard .reset{font-size:12px;color:var(--muted);text-decoration:underline;background:none;padding:0;text-align:left}
+html[data-theme=dark] #home .hello,html[data-theme=dark] #home .top{text-shadow:0 1px 10px rgba(0,0,0,.85)}
