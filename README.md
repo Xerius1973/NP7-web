@@ -1,4 +1,4 @@
-# NP7 V4 — sans dépendance OpenAI
+# Olympien (ex-NP7) — sans dépendance OpenAI
 
 Cette version supprime la dépendance obligatoire à l'API OpenAI. Aucun `OPENAI_API_KEY` n'est nécessaire.
 
@@ -62,3 +62,8 @@ Interface refaite d'après la maquette « Ton objectif. Notre priorité. ».
 
 Les données se chargent depuis `public/data/` (GitHub Pages) ou `/data/` (serveur Node).
 Les anciens workflows qui réécrivaient `index.html` à chaque push ont été supprimés.
+
+
+## Olympien — nouvelle direction artistique
+NP7 devient **Olympien**. Palette tirée du logo (triangle et temple) : marbre `#E6E7E3`, ardoise `#7B94A9`, ardoise profonde `#3E5468`, bronze `#5A443B`, nuit de l'Olympe `#0B1118` (mode sombre) et or de la foudre `#D8B45C` (accents).
+Typographies hébergées localement dans `vendor/fonts/` (Cinzel pour les titres et le logo, Inter pour l'interface, licence SIL OFL). Nouveau logo vectoriel (`#i-olympien` dans `index.html`) et nouvelles icônes d'appli. Les clés de stockage internes (`NP7V4`…) et le format d'export (`app:'NP7'`) sont conservés pour ne perdre aucune donnée.
