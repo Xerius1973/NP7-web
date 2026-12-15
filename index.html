@@ -898,6 +898,7 @@ loadRestaurantDB();
     for(const r of db){
       const ra=aliasesForRestaurant(r);
       const restaurantHit=ra.some(a=>tokenIncludes(s,a));
+      if(r.requireRestaurant&&!restaurantHit)continue; // enseignes ajoutées : jamais déclenchées par un simple nom de plat générique
       for(const p of (r.products||[])){
         const pa=[p.name,...(p.aliases||[])].map(window.normalizeRestaurantText).filter(Boolean);
         const productHit=pa.some(a=>tokenIncludes(s,a));
