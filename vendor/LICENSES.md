@@ -11,3 +11,5 @@ Pour mettre à jour : télécharger le nouveau paquet avec `npm pack`, remplacer
 
 ## Polices
 - **Cinzel** (Natan Rosenberg) et **Inter** (Rasmus Andersson), fichiers `vendor/fonts/*.woff2` (sous-ensemble latin) — licence SIL Open Font License 1.1, https://openfontlicense.org
+
+- web-llm 0.2.89 (@mlc-ai/web-llm) — Apache-2.0 — vendor/web-llm-0.2.89.js (IA locale avancée, chargée uniquement si l'utilisateur l'active). Le modèle Qwen2.5-0.5B-Instruct (Apache-2.0) est téléchargé par l'appareil depuis huggingface.co, et sa bibliothèque WebAssembly depuis raw.githubusercontent.com.
