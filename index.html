@@ -163,8 +163,10 @@
 
 <!-- ============ REPAS ============ -->
 <section id="meals" class="view">
-  <div class="pagehead"><button class="back" type="button" data-go="home" aria-label="Retour"><svg class="i"><use href="#i-back"/></svg></button><h2>Décrire mon repas</h2></div>
+  <div class="pagehead"><button class="back" type="button" data-go="home" aria-label="Retour"><svg class="i"><use href="#i-back"/></svg></button><h2>Mes repas</h2></div>
   <div class="body tall">
+    <div class="seg" id="mealSeg" role="tablist" style="margin-bottom:14px"><button type="button" class="on" data-ms="meal">🍽️ Repas</button><button type="button" data-ms="resto">🏛️ Restaurant</button></div>
+    <div id="mealMain">
     <div class="modes" role="tablist">
       <button type="button" class="on" data-mode="text"><svg class="i"><use href="#i-text"/></svg>Texte</button>
       <button type="button" data-mode="voice"><svg class="i"><use href="#i-mic"/></svg>Voix</button>
@@ -260,6 +262,8 @@
       <div id="foods"></div>
     </div>
   </div>
+    <div id="mealResto" hidden><div class="card"><h2>🍔 Restaurants de France</h2><p class="small">Recherche un restaurant en France via OpenStreetMap. Les petits établissements peuvent être trouvés s’ils sont référencés. Les données peuvent être incomplètes.</p><div class="form"><div class="field wide"><label>Restaurant / ville</label><input id="restQuery" placeholder="ex : GOMU Amiens, O'Tacos Lille..."></div><div class="field wide"><label>Ce que tu as mangé</label><input id="restFood" placeholder="ex : burger + frites, tacos 3 viandes, pizza 4 fromages"></div></div><div class="row wrap" style="margin-top:10px"><button class="btn primary" onclick="searchRestaurants()">🔎 Rechercher</button><button class="btn ghost" onclick="useRestaurantFood()">➕ Ajouter le repas estimé</button></div><div id="restaurantResults" style="margin-top:12px"></div><div id="restaurantEstimate" style="margin-top:12px"></div></div><div class="section card"><h2>ℹ️ Estimation</h2><p class="small">Pour les restaurants indépendants, Olympien estime les plats selon leur type et une portion standard. Ce n’est pas une valeur nutritionnelle officielle.</p></div></div>
+  </div>
 </section>
 
 <!-- ============ SPORT ============ -->
@@ -328,7 +332,7 @@
     <div class="card list">
       <button class="item" type="button" data-go="weight"><span class="ic" style="background:var(--navy);color:#fff"><svg style="width:24px;height:21px" aria-hidden="true"><use href="#i-olympien"/></svg></span><span class="tx"><b>Mon profil</b><span>Objectifs · Poids · Préférences</span></span><svg class="i"><use href="#i-next"/></svg></button>
       <button class="item" type="button" data-go="database"><span class="ic g"><svg class="i"><use href="#i-db"/></svg></span><span class="tx"><b>Base nutritionnelle</b><span>Ciqual · Locale et en cache</span> <span class="pill ok" id="dbPill">Disponible</span></span><svg class="i"><use href="#i-next"/></svg></button>
-      <button class="item" type="button" data-go="restaurants"><span class="ic y"><svg class="i"><use href="#i-meal"/></svg></span><span class="tx"><b>Restaurants</b><span>Estimation · Fourchette de calories</span></span><svg class="i"><use href="#i-next"/></svg></button>
+      <button class="item" type="button" data-act="resto"><span class="ic y"><svg class="i"><use href="#i-meal"/></svg></span><span class="tx"><b>Restaurants</b><span>Estimation · Fourchette de calories</span></span><svg class="i"><use href="#i-next"/></svg></button>
       <button class="item" type="button" data-go="reference"><span class="ic"><svg class="i"><use href="#i-book"/></svg></span><span class="tx"><b>Base de référence</b><span>Apports recommandés</span></span><svg class="i"><use href="#i-next"/></svg></button>
       <button class="item" type="button" data-go="settings"><span class="ic v"><svg class="i"><use href="#i-sliders"/></svg></span><span class="tx"><b>Paramètres</b><span>Thème · Langue · Unités</span></span><svg class="i"><use href="#i-next"/></svg></button>
       <button class="item" type="button" data-go="premium"><span class="ic y"><svg class="i"><use href="#i-crown"/></svg></span><span class="tx"><b>Premium</b><span>Bientôt disponible</span></span><svg class="i"><use href="#i-next"/></svg></button>
@@ -400,10 +404,6 @@
 </section>
 
 <!-- ============ RESTAURANTS / BASE / RÉFÉRENCE ============ -->
-<section id="restaurants" class="view">
-  <div class="pagehead"><button class="back" type="button" data-go="np7MoreView" aria-label="Retour"><svg class="i"><use href="#i-back"/></svg></button><h2>Restaurants</h2></div>
-  <div class="body tall"><div class="card"><h2>🍔 Restaurants de France</h2><p class="small">Recherche un restaurant en France via OpenStreetMap. Les petits établissements peuvent être trouvés s’ils sont référencés. Les données peuvent être incomplètes.</p><div class="form"><div class="field wide"><label>Restaurant / ville</label><input id="restQuery" placeholder="ex : GOMU Amiens, O'Tacos Lille..."></div><div class="field wide"><label>Ce que tu as mangé</label><input id="restFood" placeholder="ex : burger + frites, tacos 3 viandes, pizza 4 fromages"></div></div><div class="row wrap" style="margin-top:10px"><button class="btn primary" onclick="searchRestaurants()">🔎 Rechercher</button><button class="btn ghost" onclick="useRestaurantFood()">➕ Ajouter le repas estimé</button></div><div id="restaurantResults" style="margin-top:12px"></div><div id="restaurantEstimate" style="margin-top:12px"></div></div><div class="section card"><h2>ℹ️ Estimation</h2><p class="small">Pour les restaurants indépendants, Olympien estime les plats selon leur type et une portion standard. Ce n’est pas une valeur nutritionnelle officielle.</p></div></div>
-</section>
 <section id="database" class="view">
   <div class="pagehead"><button class="back" type="button" data-go="np7MoreView" aria-label="Retour"><svg class="i"><use href="#i-back"/></svg></button><h2>Base nutritionnelle</h2></div>
   <div class="body tall"><div class="card">
@@ -441,6 +441,12 @@
     <div class="card"><h3>Langue</h3><div class="opts"><button class="opt on" type="button">Français</button><button class="opt" type="button" disabled>English</button><button class="opt" type="button" disabled>Español</button></div><p class="small" style="margin:8px 0 0">Autres langues : bientôt disponibles.</p></div>
     <div class="card"><h3>Unités</h3><div class="opts"><button class="opt on" type="button">kg (métrique)</button><button class="opt" type="button" disabled>lb (impérial)</button></div><p class="small" style="margin:8px 0 0">Unités impériales : bientôt disponibles.</p></div>
     <div class="card"><h3>Hors ligne</h3><div class="row" style="justify-content:flex-start;gap:12px"><span class="ic" id="offIc" style="width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:var(--surface-2)"><svg class="i"><use href="#i-check"/></svg></span><div><b id="offTitle">Vérification…</b><div class="small" id="np7CiqualCacheStatus"></div></div></div></div>
+    <div class="card" id="llmCard"><h3>IA locale avancée <span class="pill est">Expérimental</span></h3>
+      <p class="small">Un petit modèle d’IA tourne <b>sur ton appareil</b> pour comprendre tes phrases libres. Gratuit, privé (rien n’est envoyé), utilisable hors ligne. Il se télécharge une seule fois (environ 400 Mo, utilise le Wi-Fi) et demande un téléphone ou navigateur récent (WebGPU).</p>
+      <div class="row wrap" style="margin-top:10px"><button class="btn primary" type="button" id="llmOn">Activer</button><button class="btn ghost" type="button" id="llmOff" hidden>Désactiver et libérer l’espace</button></div>
+      <div id="llmBar" hidden style="margin-top:10px;height:8px;border-radius:6px;background:var(--surface-2);overflow:hidden"><div id="llmFill" style="height:100%;width:0;background:var(--gold,#c9a227);transition:width .2s"></div></div>
+      <p class="small" id="llmStatus" role="status" aria-live="polite" style="margin-top:8px"></p>
+    </div>
     <div class="card"><h3>Mes données</h3><p class="small">Sans compte, tes données vivent dans ce navigateur. Exporte une sauvegarde pour ne rien perdre.</p>
       <div class="row wrap"><button class="btn" type="button" id="exportBtn">Exporter</button><label class="btn" style="margin:0;cursor:pointer">Importer<input type="file" accept="application/json" id="importFile" hidden></label></div></div>
   </div>
@@ -587,7 +593,7 @@ function estimateRestaurantMeal(){
  const text=normalize(document.getElementById('restFood').value), rules=[[/tacos/,{name:'Tacos garni',kcal:850,prot:35,carbs:80,fat:42}],[/kebab|doner/,{name:'Kebab',kcal:700,prot:30,carbs:75,fat:30}],[/burger|hamburger/,{name:'Burger',kcal:650,prot:30,carbs:55,fat:32}],[/pizza/,{name:'Pizza',kcal:900,prot:35,carbs:100,fat:38}],[/frites?|fries/,{name:'Frites',kcal:330,prot:4,carbs:43,fat:15}],[/nugget/,{name:'Nuggets (6)',kcal:270,prot:15,carbs:16,fat:16}],[/wrap|sandwich/,{name:'Wrap / sandwich',kcal:550,prot:25,carbs:55,fat:25}],[/salade/,{name:'Salade composée',kcal:450,prot:20,carbs:30,fat:25}]];
  if(!text)return; let total={kcal:0,prot:0,carbs:0,fat:0},labels=[]; for(const [rx,v] of rules)if(rx.test(text)){Object.keys(total).forEach(k=>total[k]+=v[k]);labels.push(v.name)}
  if(!labels.length){document.getElementById('restaurantEstimate').innerHTML='<div class="empty">Plat non reconnu. Essaie « burger + frites », « tacos 3 viandes » ou « pizza ».</div>';selectedRestaurantFood=null;return}
- const rn=selectedRestaurant?.name||document.getElementById('restQuery').value||'Restaurant'; selectedRestaurantFood={name:`${rn} — ${labels.join(' + ')}`,q:1,...total};
+ const rn=selectedRestaurant?.name||document.getElementById('restQuery').value||'Restaurant'; selectedRestaurantFood={name:`${rn} — ${labels.join(' + ')}`,q:1,k:total.kcal,pr:total.prot,ca:total.carbs,f:total.fat,resto:true};
  document.getElementById('restaurantEstimate').innerHTML=`<div class="card" style="background:var(--surface-2)"><b>Estimation</b><div class="small">${esc(rn)} — ${esc(labels.join(' + '))}</div><div class="big">${Math.round(total.kcal)} kcal</div><div class="small">P ${fmt(total.prot)} g • G ${fmt(total.carbs)} g • L ${fmt(total.fat)} g</div><div class="small">⚠️ Portion standard estimée.</div></div>`;
 }
 function useRestaurantFood(){if(!selectedRestaurantFood)estimateRestaurantMeal();if(!selectedRestaurantFood){toast('Décris ce que tu as mangé.');return}day().push(selectedRestaurantFood);save();toast('Repas restaurant ajouté.');document.getElementById('restFood').value='';selectedRestaurantFood=null}
@@ -949,6 +955,7 @@ window.np7ImportAppleWorkoutsFromHealthKit=function(base64){
  const statusEl=()=>document.getElementById('accountStatus');
  const syncEl=()=>document.getElementById('np7SyncStatus');
  let client=null,user=null,syncTimer=null,loadingCloud=false,lastCloudWrite=0;
+ window.np7Supabase={get client(){return client},get user(){return user}};
  function status(message,isError){const e=statusEl();if(e){e.textContent=message;e.style.color=isError?'#ff8b8b':''}}
  function syncStatus(message,isError){const e=syncEl();if(e){e.textContent=message;e.style.color=isError?'#ff8b8b':''}}
  function email(){return (document.getElementById('accountEmail')?.value||'').trim()}

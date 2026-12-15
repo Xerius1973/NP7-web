@@ -12,6 +12,10 @@ function prep(t){
   return s;
 }
 window.np7Prep=prep;
+// utilisée par la recherche Ciqual et l'estimation de restaurants (n'était définie nulle part)
+window.day=function(){return foods()};
+window.fmt=function(n){return (Math.round((+n||0)*10)/10).toLocaleString('fr-FR')};
+window.normalize=function(s){return String(s==null?'':s).toLowerCase().replace(/œ/g,'oe').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,' ').trim()};
 
 /* ---- nombres écrits en toutes lettres (dictée vocale) : « cent cinquante » → 150 ---- */
 const NUM={zero:0,deux:2,trois:3,quatre:4,cinq:5,six:6,sept:7,huit:8,neuf:9,dix:10,onze:11,douze:12,treize:13,quatorze:14,quinze:15,seize:16,vingt:20,vingts:20,trente:30,quarante:40,cinquante:50,soixante:60};
@@ -51,6 +55,151 @@ const FILLER=/\b(?:je viens de|j ai|je vais|ajoute|ajouter|rajoute|rajouter|note
 /* ================= liste d'aliments courants (pour 100 g, tel que consommé) =================
    alias;alias | nom affiché | kcal | prot | gluc | lip | poids d'une pièce (g, facultatif)            */
 const COMMON=`
+couscous royal;couscous complet;couscous viande|Couscous complet (viande, légumes, semoule)|130|7|16|4|450
+tajine de poulet;tajine poulet;tajine|Tajine de poulet|110|10|7|5|400
+tajine d agneau|Tajine d'agneau|150|11|8|8|400
+pot au feu|Pot-au-feu|90|9|5|3.5|450
+blanquette de veau;blanquette|Blanquette de veau|130|11|5|7|350
+boeuf bourguignon;bourguignon|Bœuf bourguignon|140|14|4|7|350
+coq au vin|Coq au vin|140|13|3|8|350
+choucroute;choucroute garnie|Choucroute garnie|140|9|5|9|450
+raclette plat;raclette complete|Raclette (fromage, charcuterie, pommes de terre)|250|13|13|16|450
+tartiflette|Tartiflette|200|8|12|13|400
+fondue savoyarde;fondue au fromage|Fondue savoyarde|270|15|3|22|250
+gratin de pates;gratin de macaronis|Gratin de pâtes|170|7|20|7|350
+gratin de legumes|Gratin de légumes|90|3|8|5|300
+croque monsieur|Croque-monsieur|260|13|22|13|160
+steak frites;steak-frites|Steak frites|200|13|17|9|400
+moules frites;moules marinieres|Moules frites|160|9|17|6|500
+poulet frites|Poulet frites|190|14|16|8|450
+poulet curry;curry de poulet|Poulet au curry (sauce)|130|11|5|7|300
+poulet basquaise|Poulet basquaise|110|12|4|5|350
+poulet roti pommes de terre|Poulet rôti et pommes de terre|140|13|10|6|400
+chili sin carne|Chili sin carne|100|5|14|2.5|350
+dal;daal;dahl|Dal de lentilles|110|6|16|3|300
+poulet tikka masala;tikka masala|Poulet tikka masala|150|12|6|9|350
+butter chicken|Butter chicken|160|11|6|10|350
+naan;naans|Naan|290|9|50|5|90
+samoussa;samossa;samoussas|Samoussa|260|6|28|14|60
+bo bun|Bo bun|140|8|18|4|450
+pad thai|Pad thaï|170|8|24|5|400
+riz sauce soja;riz saute|Riz sauté|160|4|26|4|300
+nouilles sautees|Nouilles sautées|160|5|25|5|300
+ramen;ramens|Ramen|110|6|13|3.5|550
+pho;soupe pho|Pho (soupe vietnamienne)|60|5|8|1|550
+soupe miso;miso|Soupe miso|30|2|3|1|250
+gyoza;gyozas;raviolis japonais|Gyoza|200|8|24|8|25
+nems poulet;nem poulet;rouleau de printemps;rouleaux de printemps|Nem / rouleau de printemps|210|7|26|9|60
+beignets de crevettes|Beignets de crevettes|240|9|25|12|60
+poulet general tao;poulet aigre doux;porc aigre doux|Poulet aigre-doux|190|10|22|7|300
+canard laque|Canard laqué|240|18|8|15|150
+chawarma;shawarma|Shawarma|230|12|22|10|300
+falafel;falafels|Falafels|330|13|32|18|20
+assiette de falafels|Assiette de falafels (houmous, crudités)|220|8|22|11|350
+taboule;taboulé|Taboulé|140|3|20|5|200
+salade de pates|Salade de pâtes|150|4|19|6.5|250
+salade de riz|Salade de riz|140|4|20|5|250
+salade nicoise;nicoise|Salade niçoise|110|7|5|7|350
+salade caesar;caesar salad;salade cesar|Salade César|170|10|8|11|350
+salade chevre chaud|Salade de chèvre chaud|180|8|11|11|300
+salade de chevre chaud|Salade de chèvre chaud|180|8|11|11|300
+salade de tomates mozzarella;tomate mozzarella|Tomates mozzarella|140|7|3|11|200
+salade composee|Salade composée|120|6|8|7|350
+carpaccio de boeuf;carpaccio|Carpaccio de bœuf|120|18|1|5|120
+tartare de boeuf;tartare|Tartare de bœuf|190|18|2|12|180
+saucisse lentilles|Saucisse-lentilles|150|9|11|8|400
+petit sale aux lentilles|Petit salé aux lentilles|160|10|12|8|400
+pizza 4 fromages;pizza quatre fromages|Pizza 4 fromages|270|12|28|12|350
+pizza calzone;calzone|Calzone|240|11|27|9|350
+pizza pepperoni;pizza chorizo|Pizza pepperoni|280|12|28|13|350
+pizza napolitaine|Pizza napolitaine|240|10|30|9|350
+pizza orientale;pizza merguez|Pizza orientale|270|11|28|12|350
+pizza regina|Pizza reine|235|11|27|9|350
+pates a la carbonara;carbonara|Pâtes carbonara|190|8|22|8|350
+pates bolognaise;spaghetti bolognaise;spaghettis bolognaise;pates a la bolognaise|Pâtes bolognaise|150|7|19|5|400
+pates au pesto|Pâtes au pesto|190|6|24|8|300
+pates au saumon|Pâtes au saumon (crème)|180|8|20|8|350
+pates au thon;pates thon tomate|Pâtes au thon et tomate|140|8|20|3|350
+pates 4 fromages;pates quatre fromages|Pâtes 4 fromages|210|9|21|10|350
+mac and cheese;mac n cheese|Mac and cheese|200|8|22|9|300
+risotto|Risotto|150|4|23|4.5|350
+risotto aux champignons|Risotto aux champignons|150|4|22|5|350
+lasagnes bolognaise;lasagne bolognaise;lasagnes;lasagne|Lasagnes bolognaise|150|8|14|7|400
+cannelloni;cannellonis|Cannelloni|140|7|13|6|350
+ravioli;raviolis;ravioli en boite|Ravioli sauce tomate|95|4|14|2.5|300
+paella;paella valencienne|Paella|150|8|18|5|400
+burrito;burritos|Burrito|200|9|25|7|300
+quesadilla;quesadillas|Quesadilla|260|12|25|13|200
+fajitas;fajita|Fajitas|180|11|19|6|250
+nachos|Nachos (fromage, sauce)|330|7|35|18|150
+tacos mexicain;taco mexicain|Taco mexicain|210|9|20|10|90
+tacos francais;tacos 1 viande;tacos 2 viandes;tacos 3 viandes;french tacos|Tacos français|230|11|24|10|400
+double cheese;mcdo;big mac;bigmac|Burger fast-food (type Big Mac)|250|13|20|13|215
+cheeseburger fast food|Cheeseburger fast-food|260|13|28|10|120
+mcnuggets;nuggets mcdo|Nuggets (fast-food)|250|15|15|15|17
+wings;chicken wings;ailes de poulet|Wings de poulet|240|20|6|15|35
+poulet frit;poulet kfc;fried chicken|Poulet frit|260|18|11|16|120
+hot dog;hotdog;hot-dog|Hot-dog|250|10|21|14|150
+panini;paninis|Panini jambon fromage|270|13|28|12|250
+sandwich poulet crudites;sandwich poulet|Sandwich poulet crudités|210|11|24|7|230
+sandwich thon;sandwich au thon|Sandwich thon mayonnaise|230|10|24|10|220
+sandwich club;club sandwich|Club sandwich|230|11|22|11|250
+sandwich americain;americain|Sandwich américain (steak, frites)|250|10|27|11|350
+croissant jambon fromage|Croissant jambon fromage|280|12|22|16|140
+pain au chocolat;pains au chocolat|Pain au chocolat|420|8|45|23|70
+pain aux raisins|Pain aux raisins|330|6|50|12|100
+chausson aux pommes|Chausson aux pommes|330|4|40|17|100
+eclair;eclair au chocolat|Éclair au chocolat|260|6|30|13|100
+tarte tatin|Tarte Tatin|240|2|34|11|130
+tarte au citron;tarte citron meringuee|Tarte au citron|270|4|38|11|130
+paris brest|Paris-Brest|350|7|30|23|120
+tiramisu|Tiramisu|280|5|28|16|120
+cheesecake|Cheesecake|320|6|26|22|120
+fondant au chocolat;moelleux au chocolat|Fondant au chocolat|400|6|42|23|100
+creme brulee|Crème brûlée|290|4|22|21|120
+profiteroles|Profiteroles|300|5|27|19|130
+crepe sucre;crepe au sucre|Crêpe au sucre|230|6|36|7|80
+crepe nutella|Crêpe au Nutella|340|6|45|15|110
+crepe jambon fromage;galette complete|Galette complète (jambon, œuf, fromage)|190|11|17|8|250
+galette saucisse|Galette-saucisse|230|11|20|11|230
+omelette nature;omelette|Omelette nature|170|11|1|14|120
+omelette fromage|Omelette au fromage|220|14|1|18|140
+oeufs brouilles|Œufs brouillés|165|10|2|13|120
+oeufs au plat|Œufs au plat|190|13|1|15|100
+oeuf poche|Œuf poché|145|12|1|10|60
+avocado toast;tartine avocat|Toast à l'avocat|190|4|18|11|130
+porridge|Porridge (flocons d'avoine au lait)|90|3.5|14|2|300
+overnight oats|Overnight oats|120|5|17|3.5|250
+bowl de yaourt granola;yaourt granola|Yaourt et granola|140|5|20|4|200
+acai bowl|Açaï bowl|140|2|22|5|350
+poke bowl;pokebowl;poke|Poké bowl|140|8|19|4|450
+buddha bowl;bowl vegetarien|Buddha bowl|130|5|17|5|450
+soupe de poisson|Soupe de poisson|50|4|4|2|300
+soupe de poireaux pommes de terre|Soupe poireaux-pommes de terre|50|1.2|8|1.3|300
+soupe a l oignon;soupe oignon gratinee|Soupe à l'oignon gratinée|80|4|8|3.5|300
+gaspacho|Gaspacho|40|1|5|2|250
+salade de fruits|Salade de fruits|60|0.7|14|0.2|200
+fruits de mer;plateau de fruits de mer|Plateau de fruits de mer|85|13|3|2|400
+huitres;huitre|Huîtres|70|9|4|2|12
+sushi saumon;sushis saumon|Sushi saumon (nigiri)|150|7|27|1.5|30
+california rolls;california roll|California roll|150|4|27|3|30
+sashimi;sashimis;sashimi saumon|Sashimi de saumon|140|20|0|6.5|20
+plateau de sushis;plateau sushi;plateau de sushi;plateau sushis|Plateau de sushis (assortiment)|150|6|25|2.5|300
+donuts;donut|Donut|420|5|50|22|60
+barbe a papa|Barbe à papa|390|0|100|0|40
+churros|Churros|400|5|45|22|30
+glace boule;boule de glace|Glace (boule)|200|3.5|23|10|50
+cornet de glace;cornet glace|Cornet de glace (2 boules)|200|3.5|24|10|120
+milkshake|Milkshake|110|3|18|3|400
+chocolat chaud|Chocolat chaud|85|3|12|3|250
+cappuccino|Cappuccino|40|2.2|3.5|2|180
+latte;cafe au lait;cafe creme|Café au lait|40|2|3.5|2|250
+mojito|Mojito|90|0|11|0|250
+spritz|Spritz|90|0|9|0|200
+cocktail|Cocktail alcoolisé|130|0|12|0|200
+whisky;vodka;rhum;gin|Alcool fort|230|0|0|0|40
+aperitif;apero|Apéritif (chips, cacahuètes)|520|10|40|35|60
+planche apero;planche charcuterie fromage|Planche charcuterie-fromage|350|18|2|30|200
 riz complet;riz brun|Riz complet cuit|123|2.7|25.6|1
 riz basmati;riz thai;riz long;riz blanc|Riz cuit|130|2.7|28.2|0.3
 semoule;couscous;graines de couscous|Semoule cuite|112|3.8|23|0.2
@@ -256,6 +405,7 @@ mousse au chocolat|Mousse au chocolat|190|5|22|9
 riz au lait|Riz au lait|120|3.5|20|2.5
 creme dessert;danette|Crème dessert|110|3|19|2.5|125
 gratin dauphinois|Gratin dauphinois|140|3|13|8
+
 `.trim().split('\n');
 
 const UNIT={},PORT={};
@@ -407,10 +557,65 @@ const QTY=/(\d+(?:\.\d+)?)\s*(kg|g|ml|cl|dl|l)\b/;
 function toGrams(n,u){n=+n;return u==='kg'?n*1000:u==='cl'?n*10:u==='dl'?n*100:u==='l'?n*1000:n}
 const NUMW={un:1,une:1,deux:2,trois:3};
 
+
+/* ---------- tolérance aux fautes de frappe ---------- */
+function lev(a,b,max){
+  if(Math.abs(a.length-b.length)>max)return max+1;
+  let prev=Array.from({length:b.length+1},(_,i)=>i);
+  for(let i=1;i<=a.length;i++){
+    const cur=[i];let rowMin=i;
+    for(let j=1;j<=b.length;j++){
+      const c=Math.min(prev[j]+1,cur[j-1]+1,prev[j-1]+(a[i-1]===b[j-1]?0:1));
+      cur[j]=c;if(c<rowMin)rowMin=c;
+    }
+    if(rowMin>max)return max+1;prev=cur;
+  }
+  return prev[b.length];
+}
+function fuzzyReg(phrase){
+  const words=phrase.split(' ').filter(w=>w.length>=4);
+  let best=null,bestD=9;
+  const cands=[phrase].concat(words);
+  for(const w of cands){
+    const max=w.length>=9?2:1;
+    for(const r of REG){
+      if(Math.abs(r.key.length-w.length)>max)continue;
+      const sing=r.key.replace(/ /g,'');
+      if(r.key.indexOf(' ')>=0&&w!==phrase)continue;
+      const d=Math.min(lev(w,r.key,max),lev(w,r.key+'s',max));
+      if(d<=max&&d<bestD){best=r;bestD=d}
+    }
+    if(best&&bestD<=1)break;
+  }
+  return best;
+}
+/* ---------- tailles : « un peu de », « grosse portion de »… ---------- */
+const SIZE_SMALL=/\b(?:un peu d|une petite (?:portion|assiette|part|ration) d|petite (?:portion|assiette|part) d|demi portion d|mini portion d)e?\b/g;
+const SIZE_BIG=/\b(?:beaucoup d|une (?:grosse|grande|enorme|belle|double|copieuse) (?:portion|assiette|part|ration) d|(?:grosse|grande|enorme|belle|double|copieuse) (?:portion|assiette|part|ration) d|double portion d|gros plat d)e?\b/g;
+
+/* correction orthographique des mots inconnus (« poullet », « spagetti », « rizz »…) */
+let VOCAB=null;
+const NOFIX=new Set('avec sans dans pour plus puis aussi tranche tranches portion portions assiette assiettes verre verres bol bols tasse tasses cuillere cuilleres soupe cafe petit petite petits grand grande grosse gros demi demie crue cru crus cuit cuite cuits morceau morceaux boite boites part parts poing paume pouce main coupe litre litres gramme grammes grammes kilo kilos'.split(' '));
+function buildVocab(){VOCAB=new Set();REG.forEach(r=>r.key.split(' ').forEach(w=>{if(w.length>=3)VOCAB.add(w)}))}
+function fixTypos(str){
+  if(!VOCAB)buildVocab();
+  const list=[...VOCAB];
+  return str.split(' ').map(w=>{
+    if(w.length<4||VOCAB.has(w)||NOFIX.has(w)||/\d|@/.test(w))return w;
+    const base=w.replace(/(s|x)$/,'');if(VOCAB.has(base)||NOFIX.has(base))return w;
+    try{if(ciqualFind(w))return w}catch(e){}
+    const max=w.length>=9?2:1;let best=null,bd=9,tie=false;
+    for(const k of list){if(Math.abs(k.length-w.length)>max)continue;const d=lev(w,k,max);if(d<=max){if(d<bd){best=k;bd=d;tie=false}else if(d===bd&&k!==best)tie=true}}
+    return best&&!tie?best:w;
+  }).join(' ');
+}
+
 function parseText(text){
   if(!REG.length)addCommon();
   let s=normUnits(frNumbers(prep(text)));
+  s=s.replace(SIZE_SMALL,' zzpetit ').replace(SIZE_BIG,' zzgrand ');
   s=s.replace(FILLER,' ').replace(/\s+/g,' ').trim();
+  s=fixTypos(s);
   const custom=Object.values((typeof S!=='undefined'&&S.custom)||{}).map(c=>{const k=prep(c.name);return{key:k,v:[c.name,+c.k||0,+c.pr||0,+c.ca||0,+c.f||0],unit:+c.u||0,src:'custom',re:new RegExp('(^| )'+k.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+'(?:s|x)?(?= |$)')}}).filter(r=>r.key);
   const keys=custom.concat(REG).sort((a,b)=>b.key.length-a.key.length);
   const out=[],unmatched=[],est=[],rawConv=[];
@@ -420,6 +625,8 @@ function parseText(text){
     out.push({v,q:q==null?null:Math.round(q)});if(estimated&&q!=null)est.push(v[0]);
   };
   s.split(SEP).filter(Boolean).flatMap(splitByQty).forEach(seg=>{
+    let sizeF=1;if(/\bzzpetit\b/.test(seg))sizeF=.6;else if(/\bzzgrand\b/.test(seg))sizeF=1.5;
+    seg=seg.replace(/\bzz(?:petit|grand)\b/g,' ').replace(/\s+/g,' ').trim();
     let work=' '+seg+' ';
     let qty=null,meas=null;
     let m=work.match(QTY);if(m){qty=toGrams(m[1],m[2]);work=work.replace(m[0],' @ ')}
@@ -435,17 +642,18 @@ function parseText(text){
       found.forEach((f,i)=>{
         const r=f.r;let q=null,e=false;
         if(i===target&&qty!=null)q=qty;
-        else if(i===target&&meas){const g=measureGrams(meas.unit,r.key,r);if(g){q=g*meas.n;e=true}}
+        else if(i===target&&meas){const g=measureGrams(meas.unit,r.key,r);if(g){q=g*meas.n*sizeF;e=true}}
         if(q==null){
           const pw=pieceWeight(r);
           if(pw){
             const pre=work.slice(0,f.idx),cm=pre.match(/(\d+(?:\.\d+)?|un|une)((?: [a-z]+){0,2})\s*$/);
             let c=cm&&!/@/.test(cm[2])?(NUMW[cm[1]]||+cm[1]):1;
             if(/\bdemi\b/.test(pre.slice(-18)))c*=.5;
-            q=pw*c;e=true;
+            q=pw*c*sizeF;e=true;
           }
         }
         if(q!=null&&i===target&&qty!=null&&RAW_RE.test(seg)&&!RAW_RE.test(r.key)&&!/\bcru\b|\bsec\b/.test(prep(r.v[0]))){const rf=rawFactor(r.key);if(rf){q*=rf;rawConv.push(r.v[0])}}
+        if(q==null&&sizeF!==1){q=defaultServing(r.v[0])*sizeF;e=true}
         push(r.v,q,e);
       });
       return;
@@ -456,7 +664,14 @@ function parseText(text){
     if(hit){
       const q=qty!=null?qty:meas?(measureGrams(meas.unit,prep(phrase))*meas.n||null):null;
       push([shortName(hit.n),+hit.k||0,+hit.p||0,+hit.gld||0,+hit.l||0],q,!!meas&&q!=null);
-    }else if(phrase&&/[a-z]{3}/.test(phrase)){unmatched.push(phrase)}
+    }else if(phrase&&/[a-z]{3}/.test(phrase)){
+      const fz=fuzzyReg(phrase);
+      if(fz){
+        let q=qty!=null?qty:meas?(measureGrams(meas.unit,fz.key,fz)*meas.n||null):null,e=q!=null&&qty==null;
+        if(q==null){const pw=pieceWeight(fz);q=(pw||defaultServing(fz.v[0]))*sizeF;e=true}
+        push(fz.v,q,e);
+      }else unmatched.push(phrase)
+    }
   });
   out.forEach(o=>{if(o.q==null){o.q=defaultServing(o.v[0]);if(!est.includes(o.v[0]))est.push(o.v[0])}});
   window.__np7Unmatched=unmatched;window.__np7Est=est;window.__np7Raw=rawConv;
