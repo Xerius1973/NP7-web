@@ -141,7 +141,59 @@ $('#firstName').addEventListener('input',e=>{const p=profile();p.firstName=e.tar
 const CHIPS=[['Poulet + riz','150 g de poulet et 150 g de riz'],['Pâtes bolognaise','200 g de pâtes et 150 g de boeuf'],['Sandwich','80 g de pain et 60 g de jambon et 20 g de fromage'],['Salade','150 g de salade et 100 g de poulet et 10 g d’huile d’olive'],['Omelette','3 oeufs'],['Smoothie','200 g de banane et 150 g de yaourt']];
 $('#chips').innerHTML=CHIPS.map(c=>`<button class="chip" type="button" data-t="${esc2(c[1])}">${c[0]}</button>`).join('');
 $('#chips').addEventListener('click',e=>{const c=e.target.closest('.chip');if(!c)return;const a=$('#aii');a.value=c.dataset.t;a.focus()});
-function mealTab(t){$$('#mealSeg button').forEach(b=>b.classList.toggle('on',b.dataset.ms===t));$('#mealMain').hidden=t!=='meal';$('#mealResto').hidden=t!=='resto';if(t==='resto')stopScan()}
+
+/* ---------- Onglet Restaurant : carte des enseignes + plats perso ---------- */
+const MYK='np7_resto_custom';
+const myDishes=()=>{try{const a=JSON.parse(localStorage.getItem(MYK)||'[]');return Array.isArray(a)?a.slice(0,200):[]}catch(e){return[]}};
+const saveMy=a=>{try{localStorage.setItem(MYK,JSON.stringify(a.slice(0,200)))}catch(e){}};
+let menuChain='',menuView=[];
+const menuDB=()=>{const a=window.RESTAURANTS_JSON;return Array.isArray(a)?a:[]};
+function menuAll(){
+  const db=menuDB().map(r=>({name:r.restaurant,aliases:r.aliases||[],products:(r.products||[]).map(p=>({...p,_r:r.restaurant}))}));
+  const my=myDishes();
+  if(my.length)db.unshift({name:'⭐ Mes plats',aliases:['mes plats','perso'],mine:true,products:my.map((d,i)=>({name:d.n,_r:d.r||'Mes plats',portion:'1 portion',kcal:d.k,protein:d.p,carbs:d.c,fat:d.f,source:'saisi par toi',_my:i}))});
+  return db;
+}
+function paintMenu(){
+  const chains=$('#menuChains'),list=$('#menuList');if(!chains||!list)return;
+  const all=menuAll(),q=window.normalize($('#menuFilter').value||'');
+  const shown=all.filter(r=>!q||window.normalize(r.name+' '+r.aliases.join(' ')).includes(q));
+  chains.innerHTML=shown.map(r=>`<button type="button" class="chip${menuChain===r.name?' on':''}" data-ch="${esc2(r.name)}">${esc(r.name)}</button>`).join('')||'';
+  let items=[],head='';
+  const cur=all.find(r=>r.name===menuChain);
+  if(cur){head=cur.name;items=cur.products.filter(p=>!q||window.normalize(p.name+' '+(p.aliases||[]).join(' ')).includes(q)||window.normalize(cur.name).includes(q))}
+  else if(q){all.forEach(r=>r.products.forEach(p=>{if(window.normalize(p.name+' '+(p.aliases||[]).join(' ')).includes(q))items.push(p)}));items=items.slice(0,40);head='Résultats'}
+  menuView=items;
+  if(!all.length){list.innerHTML='<div class="empty">Chargement de la base des restaurants…</div>';return}
+  if(!cur&&!q){list.innerHTML='<div class="small">Touche une enseigne pour voir ses plats, ou tape le nom d’un plat (« big mac », « tacos »…).</div>';return}
+  list.innerHTML=(head?`<div class="label" style="margin:4px 0 8px">${esc(head)} · ${items.length} plat${items.length>1?'s':''}</div>`:'')+(items.length?items.map((p,i)=>`<div class="food" style="align-items:center"><div style="flex:1;min-width:0"><b>${esc(p.name)}</b>${cur?'':` <span class="small">· ${esc(p._r)}</span>`}<div class="meta">${esc(p.portion||'1 portion')} · ${Math.round(+p.kcal||0)} kcal · ${Math.round(+p.protein||0)} g P · ${Math.round(+p.carbs||0)} g G · ${Math.round(+p.fat||0)} g L</div><div class="small" style="opacity:.75">${esc(p.source||'estimation')}</div></div><button class="btn primary" type="button" data-add="${i}" aria-label="Ajouter ${esc2(p.name)}">＋</button>${p._my!=null?`<button class="icon" type="button" data-rm="${p._my}" aria-label="Retirer de mes plats">✕</button>`:''}</div>`).join(''):'<div class="empty">Aucun plat trouvé. Tu peux l’ajouter à la main juste en dessous.</div>');
+}
+function addMenuItem(p){
+  const q=1,n=p._r&&p._r!=='Mes plats'?p._r+' — '+p.name:p.name;
+  foods().push({name:n,q,k:+p.kcal||0,pr:+p.protein||0,ca:+p.carbs||0,f:+p.fat||0,source:p.source||'estimation',resto:true});
+  save();toast('Ajouté : '+p.name);
+}
+$('#menuFilter')&&$('#menuFilter').addEventListener('input',()=>{menuChain='';paintMenu()});
+$('#menuChains')&&$('#menuChains').addEventListener('click',e=>{const b=e.target.closest('[data-ch]');if(!b)return;menuChain=menuChain===b.dataset.ch?'':b.dataset.ch;paintMenu()});
+$('#menuList')&&$('#menuList').addEventListener('click',e=>{
+  const a=e.target.closest('[data-add]');if(a){const p=menuView[+a.dataset.add];if(p)addMenuItem(p);return}
+  const r=e.target.closest('[data-rm]');if(r){const arr=myDishes();arr.splice(+r.dataset.rm,1);saveMy(arr);paintMenu()}
+});
+$('#mcAdd')&&($('#mcAdd').onclick=()=>{
+  const n=($('#mcN').value||'').trim().slice(0,60),r=($('#mcR').value||'').trim().slice(0,40),num=id=>Math.max(0,Math.min(5000,+$(id).value||0));
+  const k=num('#mcK'),p=num('#mcP'),c=num('#mcC'),f=num('#mcF');
+  if(!n)return toast('Donne un nom au plat');
+  const kcal=k||Math.round(p*4+c*4+f*9);
+  if(!kcal)return toast('Indique au moins les kcal');
+  const d={r,n,k:kcal,p,c,f},arr=myDishes();arr.unshift(d);saveMy(arr);
+  addMenuItem({_r:r,name:n,kcal,protein:p,carbs:c,fat:f,source:'saisi par toi'});
+  ['#mcR','#mcN','#mcK','#mcP','#mcC','#mcF'].forEach(i=>$(i).value='');
+  $('#menuFilter').value='';menuChain='⭐ Mes plats';paintMenu();
+});
+paintMenu();
+let menuTries=0;const menuTimer=setInterval(()=>{if(menuDB().length||++menuTries>20){clearInterval(menuTimer);paintMenu()}},500);
+
+function mealTab(t){$$('#mealSeg button').forEach(b=>b.classList.toggle('on',b.dataset.ms===t));$('#mealMain').hidden=t!=='meal';$('#mealResto').hidden=t!=='resto';if(t==='resto'){stopScan();paintMenu()}}
 $('#mealSeg').addEventListener('click',e=>{const b=e.target.closest('button');if(b)mealTab(b.dataset.ms)});
 function setMode(m){
   $$('.modes button').forEach(b=>b.classList.toggle('on',b.dataset.mode===(m==='voice'?'text':m)));

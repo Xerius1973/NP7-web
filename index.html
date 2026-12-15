@@ -262,7 +262,29 @@
       <div id="foods"></div>
     </div>
   </div>
-    <div id="mealResto" hidden><div class="card"><h2>🍔 Restaurants de France</h2><p class="small">Recherche un restaurant en France via OpenStreetMap. Les petits établissements peuvent être trouvés s’ils sont référencés. Les données peuvent être incomplètes.</p><div class="form"><div class="field wide"><label>Restaurant / ville</label><input id="restQuery" placeholder="ex : GOMU Amiens, O'Tacos Lille..."></div><div class="field wide"><label>Ce que tu as mangé</label><input id="restFood" placeholder="ex : burger + frites, tacos 3 viandes, pizza 4 fromages"></div></div><div class="row wrap" style="margin-top:10px"><button class="btn primary" onclick="searchRestaurants()">🔎 Rechercher</button><button class="btn ghost" onclick="useRestaurantFood()">➕ Ajouter le repas estimé</button></div><div id="restaurantResults" style="margin-top:12px"></div><div id="restaurantEstimate" style="margin-top:12px"></div></div><div class="section card"><h2>ℹ️ Estimation</h2><p class="small">Pour les restaurants indépendants, Olympien estime les plats selon leur type et une portion standard. Ce n’est pas une valeur nutritionnelle officielle.</p></div></div>
+    <div id="mealResto" hidden>
+    <div class="card" id="menuCard">
+      <h3>Carte des restaurants</h3>
+      <p class="small">Choisis une enseigne puis ajoute ses plats. Les valeurs viennent de la base d’Olympien (sources indiquées sous chaque plat).</p>
+      <div class="field wide" style="margin-top:8px"><label for="menuFilter">Enseigne ou plat</label><input id="menuFilter" type="search" placeholder="ex : McDo, Subway, big mac, tacos…" autocomplete="off"></div>
+      <div class="chips" id="menuChains" style="margin-top:10px"></div>
+      <div id="menuList" style="margin-top:10px" aria-live="polite"></div>
+    </div>
+    <details class="card" id="menuCustom">
+      <summary>Ajouter un plat à la main (resto, livraison…)</summary>
+      <p class="small" style="margin-top:10px">Le plat est ajouté à ta journée et gardé dans « ⭐ Mes plats » pour la prochaine fois.</p>
+      <div class="form">
+        <div class="field wide"><label for="mcR">Restaurant</label><input id="mcR" placeholder="ex : Chez Luigi"></div>
+        <div class="field wide"><label for="mcN">Plat</label><input id="mcN" placeholder="ex : Pizza royale"></div>
+        <div class="field"><label for="mcK">Kcal</label><input id="mcK" type="number" inputmode="decimal" min="0"></div>
+        <div class="field"><label for="mcP">Protéines (g)</label><input id="mcP" type="number" inputmode="decimal" min="0"></div>
+        <div class="field"><label for="mcC">Glucides (g)</label><input id="mcC" type="number" inputmode="decimal" min="0"></div>
+        <div class="field"><label for="mcF">Lipides (g)</label><input id="mcF" type="number" inputmode="decimal" min="0"></div>
+      </div>
+      <p class="small">Si tu ne connais pas les valeurs, laisse les macros vides : tape juste les kcal (ou décris le plat plus bas dans « Ce que tu as mangé » pour une estimation).</p>
+      <button class="btn primary block" type="button" id="mcAdd" style="margin-top:12px">Ajouter à ma journée</button>
+    </details>
+<div class="card"><h2>🍔 Restaurants de France</h2><p class="small">Recherche un restaurant en France via OpenStreetMap. Les petits établissements peuvent être trouvés s’ils sont référencés. Les données peuvent être incomplètes.</p><div class="form"><div class="field wide"><label>Restaurant / ville</label><input id="restQuery" placeholder="ex : GOMU Amiens, O'Tacos Lille..."></div><div class="field wide"><label>Ce que tu as mangé</label><input id="restFood" placeholder="ex : burger + frites, tacos 3 viandes, pizza 4 fromages"></div></div><div class="row wrap" style="margin-top:10px"><button class="btn primary" onclick="searchRestaurants()">🔎 Rechercher</button><button class="btn ghost" onclick="useRestaurantFood()">➕ Ajouter le repas estimé</button></div><div id="restaurantResults" style="margin-top:12px"></div><div id="restaurantEstimate" style="margin-top:12px"></div></div><div class="section card"><h2>ℹ️ Estimation</h2><p class="small">Pour les restaurants indépendants, Olympien estime les plats selon leur type et une portion standard. Ce n’est pas une valeur nutritionnelle officielle.</p></div></div>
   </div>
 </section>
 
