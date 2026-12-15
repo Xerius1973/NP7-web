@@ -163,7 +163,7 @@ function paintMenu(){
   const cur=all.find(r=>r.name===menuChain);
   if(cur){head=cur.name;items=cur.products.filter(p=>!q||window.normalize(p.name+' '+(p.aliases||[]).join(' ')).includes(q)||window.normalize(cur.name).includes(q))}
   else if(q){all.forEach(r=>r.products.forEach(p=>{if(window.normalize(p.name+' '+(p.aliases||[]).join(' ')).includes(q))items.push(p)}));items=items.slice(0,40);head='Résultats'}
-  menuView=items;
+  menuView=items;const hint=$('#menuHint');if(hint)hint.hidden=!!cur;
   if(!all.length){list.innerHTML='<div class="empty">Chargement de la base des restaurants…</div>';return}
   if(!cur&&!q){list.innerHTML='<div class="small">Touche une enseigne pour voir ses plats, ou tape le nom d’un plat (« big mac », « tacos »…).</div>';return}
   list.innerHTML=(head?`<div class="label" style="margin:4px 0 8px">${esc(head)} · ${items.length} plat${items.length>1?'s':''}</div>`:'')+(items.length?items.map((p,i)=>`<div class="food" style="align-items:center"><div style="flex:1;min-width:0"><b>${esc(p.name)}</b>${cur?'':` <span class="small">· ${esc(p._r)}</span>`}<div class="meta">${esc(p.portion||'1 portion')} · ${Math.round(+p.kcal||0)} kcal · ${Math.round(+p.protein||0)} g P · ${Math.round(+p.carbs||0)} g G · ${Math.round(+p.fat||0)} g L</div><div class="small" style="opacity:.75">${esc(p.source||'estimation')}</div></div><button class="btn primary" type="button" data-add="${i}" aria-label="Ajouter ${esc2(p.name)}">＋</button>${p._my!=null?`<button class="icon" type="button" data-rm="${p._my}" aria-label="Retirer de mes plats">✕</button>`:''}</div>`).join(''):'<div class="empty">Aucun plat trouvé. Tu peux l’ajouter à la main juste en dessous.</div>');
@@ -174,7 +174,7 @@ function addMenuItem(p){
   save();toast('Ajouté : '+p.name);
 }
 $('#menuFilter')&&$('#menuFilter').addEventListener('input',()=>{menuChain='';paintMenu()});
-$('#menuChains')&&$('#menuChains').addEventListener('click',e=>{const b=e.target.closest('[data-ch]');if(!b)return;menuChain=menuChain===b.dataset.ch?'':b.dataset.ch;paintMenu()});
+$('#menuChains')&&$('#menuChains').addEventListener('click',e=>{const b=e.target.closest('[data-ch]');if(!b)return;menuChain=menuChain===b.dataset.ch?'':b.dataset.ch;paintMenu();if(menuChain){const l=$('#menuList');if(l)l.scrollIntoView({behavior:'smooth',block:'start'})}});
 $('#menuList')&&$('#menuList').addEventListener('click',e=>{
   const a=e.target.closest('[data-add]');if(a){const p=menuView[+a.dataset.add];if(p)addMenuItem(p);return}
   const r=e.target.closest('[data-rm]');if(r){const arr=myDishes();arr.splice(+r.dataset.rm,1);saveMy(arr);paintMenu()}

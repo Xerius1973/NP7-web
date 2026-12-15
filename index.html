@@ -267,7 +267,8 @@
       <h3>Carte des restaurants</h3>
       <p class="small">Choisis une enseigne puis ajoute ses plats. Les valeurs viennent de la base d’Olympien (sources indiquées sous chaque plat).</p>
       <div class="field wide" style="margin-top:8px"><label for="menuFilter">Enseigne ou plat</label><input id="menuFilter" type="search" placeholder="ex : McDo, Subway, big mac, tacos…" autocomplete="off"></div>
-      <div class="chips" id="menuChains" style="margin-top:10px"></div>
+      <div class="chips" id="menuChains" style="margin-top:10px;max-height:124px;overflow-y:auto;padding:2px;border-radius:12px" tabindex="0" aria-label="Liste des enseignes"></div>
+      <p class="small" id="menuHint" style="margin:6px 0 0">Fais défiler la liste pour voir toutes les enseignes.</p>
       <div id="menuList" style="margin-top:10px" aria-live="polite"></div>
     </div>
     <details class="card" id="menuCustom">
