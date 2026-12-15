@@ -1,1627 +1,3834 @@
 {
-  "version": "4.0",
-  "scope": "Base de référence élargie des enseignes et plats courants en France; couverture non exhaustive",
-  "restaurants": [
+ "version": "4.1",
+ "scope": "Base élargie des enseignes et plats courants en France; couverture non exhaustive",
+ "restaurants": [
+  {
+   "restaurant": "McDonald's",
+   "aliases": [
+    "mcdo",
+    "mcdonalds",
+    "macdo"
+   ],
+   "products": [
     {
-      "restaurant": "McDonald's",
-      "aliases": [
-        "mcdo",
-        "mcdonalds",
-        "macdo"
-      ],
-      "products": [
-        {
-          "name": "Big Mac",
-          "aliases": [
-            "big mac"
-          ],
-          "portion": "1 burger",
-          "kcal": 530,
-          "protein": 27,
-          "carbs": 42,
-          "fat": 27,
-          "source": "officiel McDonald's France"
-        },
-        {
-          "name": "McChicken",
-          "aliases": [
-            "mc chicken"
-          ],
-          "portion": "1 burger",
-          "kcal": 434,
-          "protein": 19,
-          "carbs": 45,
-          "fat": 19,
-          "source": "officiel McDonald's France"
-        },
-        {
-          "name": "Hamburger",
-          "aliases": [
-            "hamburger"
-          ],
-          "portion": "1 burger",
-          "kcal": 253,
-          "protein": 13,
-          "carbs": 29,
-          "fat": 8.9,
-          "source": "McDonald's France"
-        },
-        {
-          "name": "Cheeseburger",
-          "aliases": [
-            "cheeseburger",
-            "cheese burger"
-          ],
-          "portion": "1 burger",
-          "kcal": 300,
-          "protein": 15,
-          "carbs": 32,
-          "fat": 13,
-          "source": "estimation"
-        },
-        {
-          "name": "Double Cheeseburger",
-          "aliases": [
-            "double cheeseburger",
-            "double cheese"
-          ],
-          "portion": "1 burger",
-          "kcal": 450,
-          "protein": 25,
-          "carbs": 34,
-          "fat": 25,
-          "source": "estimation"
-        },
-        {
-          "name": "Chicken McNuggets 6",
-          "aliases": [
-            "6 nuggets",
-            "6 mcnuggets",
-            "mc nuggets"
-          ],
-          "portion": "6 pièces",
-          "kcal": 259,
-          "protein": 16,
-          "carbs": 16,
-          "fat": 14,
-          "source": "estimation"
-        },
-        {
-          "name": "McFlurry",
-          "aliases": [
-            "mcflurry"
-          ],
-          "portion": "1 dessert",
-          "kcal": 350,
-          "protein": 7,
-          "carbs": 45,
-          "fat": 16,
-          "source": "estimation"
-        },
-        {
-          "name": "Big Tasty",
-          "aliases": [
-            "big tasty"
-          ],
-          "portion": "1 burger",
-          "kcal": 850,
-          "protein": 45,
-          "carbs": 50,
-          "fat": 48,
-          "source": "estimation"
-        },
-        {
-          "name": "Frites petite",
-          "aliases": [
-            "petite frite",
-            "petites frites"
-          ],
-          "portion": "1 portion",
-          "kcal": 231,
-          "protein": 2.7,
-          "carbs": 29,
-          "fat": 11,
-          "source": "officiel McDonald's France"
-        },
-        {
-          "name": "Frites grande",
-          "aliases": [
-            "grande frite",
-            "grandes frites"
-          ],
-          "portion": "1 portion",
-          "kcal": 434,
-          "protein": 5.1,
-          "carbs": 54,
-          "fat": 21,
-          "source": "officiel McDonald's France"
-        },
-        {
-          "name": "CBO",
-          "aliases": [],
-          "portion": "1 portion",
-          "kcal": 659,
-          "protein": 27,
-          "carbs": 57,
-          "fat": 35,
-          "source": "officiel McDonald's France"
-        },
-        {
-          "name": "Sauce Pommes-Frites",
-          "aliases": [
-            "sauce pommes-frites"
-          ],
-          "portion": "1 portion",
-          "kcal": 27,
-          "protein": 0.1,
-          "carbs": 1.7,
-          "fat": 2.2,
-          "source": "officiel McDonald's France"
-        },
-        {
-          "name": "Sauce Creamy Deluxe",
-          "aliases": [],
-          "portion": "1 portion",
-          "kcal": 79,
-          "protein": 0.2,
-          "carbs": 0.8,
-          "fat": 8.2,
-          "source": "officiel McDonald's France"
-        },
-        {
-          "name": "Sauce Ketchup",
-          "aliases": [],
-          "portion": "1 portion",
-          "kcal": 13,
-          "protein": 0.2,
-          "carbs": 2.9,
-          "fat": 0,
-          "source": "officiel McDonald's France"
-        }
-      ]
+     "name": "Big Mac",
+     "aliases": [
+      "big mac"
+     ],
+     "portion": "1 burger",
+     "kcal": 530,
+     "protein": 27,
+     "carbs": 42,
+     "fat": 27,
+     "source": "officiel McDonald's France"
     },
     {
-      "restaurant": "Burger King",
-      "aliases": [
-        "burgerking",
-        "bk"
-      ],
-      "products": [
-        {
-          "name": "Whopper",
-          "aliases": [
-            "whopper"
-          ],
-          "portion": "1 burger",
-          "kcal": 629,
-          "protein": 28,
-          "carbs": 49,
-          "fat": 35,
-          "source": "officiel Burger King France"
-        },
-        {
-          "name": "Whopper Cheese",
-          "aliases": [
-            "whopper cheese"
-          ],
-          "portion": "1 burger",
-          "kcal": 750,
-          "protein": 35,
-          "carbs": 52,
-          "fat": 45,
-          "source": "estimation"
-        },
-        {
-          "name": "Long Chicken",
-          "aliases": [
-            "long chicken"
-          ],
-          "portion": "1 burger",
-          "kcal": 620,
-          "protein": 27,
-          "carbs": 52,
-          "fat": 32,
-          "source": "estimation"
-        },
-        {
-          "name": "Big Fish",
-          "aliases": [
-            "big fish"
-          ],
-          "portion": "1 burger",
-          "kcal": 560,
-          "protein": 20,
-          "carbs": 55,
-          "fat": 28,
-          "source": "estimation"
-        },
-        {
-          "name": "Crispy Chicken",
-          "aliases": [
-            "crispy chicken"
-          ],
-          "portion": "1 burger",
-          "kcal": 600,
-          "protein": 25,
-          "carbs": 55,
-          "fat": 30,
-          "source": "estimation"
-        },
-        {
-          "name": "King Fries Double Cheddar",
-          "aliases": [],
-          "portion": "1 portion",
-          "kcal": 563,
-          "protein": 10,
-          "carbs": 63,
-          "fat": 29,
-          "source": "officiel Burger King France"
-        },
-        {
-          "name": "King Fries Cheddar & Crispy Onions",
-          "aliases": [],
-          "portion": "1 portion",
-          "kcal": 561,
-          "protein": 8.8,
-          "carbs": 71,
-          "fat": 28,
-          "source": "officiel Burger King France"
-        },
-        {
-          "name": "King Fries Cheddar & Bacon",
-          "aliases": [],
-          "portion": "1 portion",
-          "kcal": 538,
-          "protein": 12,
-          "carbs": 66,
-          "fat": 26,
-          "source": "officiel Burger King France"
-        }
-      ]
+     "name": "McChicken",
+     "aliases": [
+      "mc chicken"
+     ],
+     "portion": "1 burger",
+     "kcal": 434,
+     "protein": 19,
+     "carbs": 45,
+     "fat": 19,
+     "source": "officiel McDonald's France"
     },
     {
-      "restaurant": "KFC",
-      "aliases": [],
-      "products": [
-        {
-          "name": "Twister",
-          "aliases": [
-            "twister"
-          ],
-          "portion": "1 wrap",
-          "kcal": 550,
-          "protein": 25,
-          "carbs": 55,
-          "fat": 27,
-          "source": "estimation"
-        },
-        {
-          "name": "Zinger",
-          "aliases": [
-            "zinger"
-          ],
-          "portion": "1 burger",
-          "kcal": 520,
-          "protein": 24,
-          "carbs": 48,
-          "fat": 27,
-          "source": "estimation"
-        },
-        {
-          "name": "Bucket",
-          "aliases": [
-            "bucket kfc"
-          ],
-          "portion": "1 portion",
-          "kcal": 1200,
-          "protein": 65,
-          "carbs": 75,
-          "fat": 65,
-          "source": "estimation"
-        }
-      ]
+     "name": "Hamburger",
+     "aliases": [
+      "hamburger"
+     ],
+     "portion": "1 burger",
+     "kcal": 253,
+     "protein": 13,
+     "carbs": 29,
+     "fat": 8.9,
+     "source": "McDonald's France"
     },
     {
-      "restaurant": "Quick",
-      "aliases": [],
-      "products": [
-        {
-          "name": "Giant",
-          "aliases": [
-            "giant"
-          ],
-          "portion": "1 burger",
-          "kcal": 700,
-          "protein": 35,
-          "carbs": 48,
-          "fat": 40,
-          "source": "estimation"
-        },
-        {
-          "name": "Master Bacon",
-          "aliases": [
-            "master bacon"
-          ],
-          "portion": "1 burger",
-          "kcal": 750,
-          "protein": 38,
-          "carbs": 50,
-          "fat": 45,
-          "source": "estimation"
-        },
-        {
-          "name": "Méga Giant",
-          "aliases": [
-            "méga giant"
-          ],
-          "portion": "1 portion",
-          "kcal": 859,
-          "protein": 46,
-          "carbs": 38,
-          "fat": 58,
-          "source": "officiel Quick France — déclaration nutritionnelle valable à partir du 9 juin 2026"
-        },
-        {
-          "name": "Suprême bacon - bacon de poulet",
-          "aliases": [
-            "suprême bacon - bacon de poulet"
-          ],
-          "portion": "1 portion",
-          "kcal": 882,
-          "protein": 45,
-          "carbs": 55,
-          "fat": 57,
-          "source": "officiel Quick France — déclaration nutritionnelle valable à partir du 9 juin 2026"
-        },
-        {
-          "name": "Suprême bacon Chicken - bacon de poulet",
-          "aliases": [
-            "suprême bacon chicken - bacon de poulet"
-          ],
-          "portion": "1 portion",
-          "kcal": 855,
-          "protein": 34,
-          "carbs": 71,
-          "fat": 41,
-          "source": "officiel Quick France — déclaration nutritionnelle valable à partir du 9 juin 2026"
-        },
-        {
-          "name": "Suprême Spicy Chicken",
-          "aliases": [
-            "suprême spicy chicken"
-          ],
-          "portion": "1 portion",
-          "kcal": 758,
-          "protein": 31,
-          "carbs": 71,
-          "fat": 38,
-          "source": "officiel Quick France — déclaration nutritionnelle valable à partir du 9 juin 2026"
-        },
-        {
-          "name": "Suprême classiQ",
-          "aliases": [
-            "suprême classiq"
-          ],
-          "portion": "1 portion",
-          "kcal": 808,
-          "protein": 43,
-          "carbs": 48,
-          "fat": 52,
-          "source": "officiel Quick France — déclaration nutritionnelle valable à partir du 9 juin 2026"
-        },
-        {
-          "name": "Giant Max",
-          "aliases": [
-            "giant max"
-          ],
-          "portion": "1 portion",
-          "kcal": 657,
-          "protein": 28,
-          "carbs": 38,
-          "fat": 43,
-          "source": "officiel Quick France — déclaration nutritionnelle valable à partir du 9 juin 2026"
-        },
-        {
-          "name": "Giant Max Chicken",
-          "aliases": [
-            "giant max chicken"
-          ],
-          "portion": "1 portion",
-          "kcal": 700,
-          "protein": 23,
-          "carbs": 54,
-          "fat": 42,
-          "source": "officiel Quick France — déclaration nutritionnelle valable à partir du 9 juin 2026"
-        },
-        {
-          "name": "Giant Max Cheesy",
-          "aliases": [
-            "giant max cheesy"
-          ],
-          "portion": "1 portion",
-          "kcal": 749,
-          "protein": 23,
-          "carbs": 59,
-          "fat": 46,
-          "source": "officiel Quick France — déclaration nutritionnelle valable à partir du 9 juin 2026"
-        },
-        {
-          "name": "Quick'n toast - bacon de poulet",
-          "aliases": [
-            "quick'n toast - bacon de poulet"
-          ],
-          "portion": "1 portion",
-          "kcal": 619,
-          "protein": 33,
-          "carbs": 48,
-          "fat": 33,
-          "source": "officiel Quick France — déclaration nutritionnelle valable à partir du 9 juin 2026"
-        },
-        {
-          "name": "Long Bacon - Bacon de poulet",
-          "aliases": [
-            "long bacon - bacon de poulet"
-          ],
-          "portion": "1 portion",
-          "kcal": 574,
-          "protein": 33,
-          "carbs": 39,
-          "fat": 32,
-          "source": "officiel Quick France — déclaration nutritionnelle valable à partir du 9 juin 2026"
-        },
-        {
-          "name": "Long chicken",
-          "aliases": [
-            "long chicken"
-          ],
-          "portion": "1 portion",
-          "kcal": 528,
-          "protein": 22,
-          "carbs": 50,
-          "fat": 26,
-          "source": "officiel Quick France — déclaration nutritionnelle valable à partir du 9 juin 2026"
-        },
-        {
-          "name": "Long fish",
-          "aliases": [
-            "long fish"
-          ],
-          "portion": "1 portion",
-          "kcal": 503,
-          "protein": 25,
-          "carbs": 45,
-          "fat": 24,
-          "source": "officiel Quick France — déclaration nutritionnelle valable à partir du 9 juin 2026"
-        },
-        {
-          "name": "Long Cordon Bleu",
-          "aliases": [
-            "long cordon bleu"
-          ],
-          "portion": "1 portion",
-          "kcal": 631,
-          "protein": 22,
-          "carbs": 51,
-          "fat": 37,
-          "source": "officiel Quick France — déclaration nutritionnelle valable à partir du 9 juin 2026"
-        },
-        {
-          "name": "Giant Original",
-          "aliases": [
-            "giant original"
-          ],
-          "portion": "1 portion",
-          "kcal": 545,
-          "protein": 27,
-          "carbs": 27,
-          "fat": 36,
-          "source": "officiel Quick France — déclaration nutritionnelle valable à partir du 9 juin 2026"
-        },
-        {
-          "name": "ClassiQ Crispy Onion beef",
-          "aliases": [
-            "classiq crispy onion beef"
-          ],
-          "portion": "1 portion",
-          "kcal": 435,
-          "protein": 23,
-          "carbs": 29,
-          "fat": 25,
-          "source": "officiel Quick France — déclaration nutritionnelle valable à partir du 9 juin 2026"
-        },
-        {
-          "name": "ClassiQ Crispy Onion Chicken",
-          "aliases": [
-            "classiq crispy onion chicken"
-          ],
-          "portion": "1 portion",
-          "kcal": 416,
-          "protein": 15,
-          "carbs": 41,
-          "fat": 21,
-          "source": "officiel Quick France — déclaration nutritionnelle valable à partir du 9 juin 2026"
-        },
-        {
-          "name": "Double Cheeseburger",
-          "aliases": [
-            "double cheeseburger"
-          ],
-          "portion": "1 portion",
-          "kcal": 407,
-          "protein": 25,
-          "carbs": 29,
-          "fat": 21,
-          "source": "officiel Quick France — déclaration nutritionnelle valable à partir du 9 juin 2026"
-        },
-        {
-          "name": "Double Cheeseburger Bacon",
-          "aliases": [
-            "double cheeseburger bacon"
-          ],
-          "portion": "1 portion",
-          "kcal": 446,
-          "protein": 27,
-          "carbs": 29,
-          "fat": 21,
-          "source": "officiel Quick France — déclaration nutritionnelle valable à partir du 9 juin 2026"
-        },
-        {
-          "name": "Cheeseburger",
-          "aliases": [
-            "cheeseburger"
-          ],
-          "portion": "1 portion",
-          "kcal": 279,
-          "protein": 15,
-          "carbs": 28,
-          "fat": 11,
-          "source": "officiel Quick France — déclaration nutritionnelle valable à partir du 9 juin 2026"
-        },
-        {
-          "name": "Junior Giant",
-          "aliases": [
-            "junior giant"
-          ],
-          "portion": "1 portion",
-          "kcal": 352,
-          "protein": 16,
-          "carbs": 26,
-          "fat": 20,
-          "source": "officiel Quick France — déclaration nutritionnelle valable à partir du 9 juin 2026"
-        },
-        {
-          "name": "Hamburger",
-          "aliases": [
-            "hamburger"
-          ],
-          "portion": "1 portion",
-          "kcal": 271,
-          "protein": 15,
-          "carbs": 28,
-          "fat": 10,
-          "source": "officiel Quick France — déclaration nutritionnelle valable à partir du 9 juin 2026"
-        },
-        {
-          "name": "Mini Long Bacon",
-          "aliases": [
-            "mini long bacon"
-          ],
-          "portion": "1 portion",
-          "kcal": 306,
-          "protein": 15,
-          "carbs": 25,
-          "fat": 14,
-          "source": "officiel Quick France — déclaration nutritionnelle valable à partir du 9 juin 2026"
-        },
-        {
-          "name": "Mini Long Chicken",
-          "aliases": [
-            "mini long chicken"
-          ],
-          "portion": "1 portion",
-          "kcal": 364,
-          "protein": 14,
-          "carbs": 37,
-          "fat": 17,
-          "source": "officiel Quick France — déclaration nutritionnelle valable à partir du 9 juin 2026"
-        },
-        {
-          "name": "Mini Long Cheese",
-          "aliases": [
-            "mini long cheese"
-          ],
-          "portion": "1 portion",
-          "kcal": 266,
-          "protein": 14,
-          "carbs": 27,
-          "fat": 11,
-          "source": "officiel Quick France — déclaration nutritionnelle valable à partir du 9 juin 2026"
-        },
-        {
-          "name": "Wrap Giant Veggie",
-          "aliases": [
-            "wrap giant veggie"
-          ],
-          "portion": "1 portion",
-          "kcal": 462,
-          "protein": 13,
-          "carbs": 40,
-          "fat": 27,
-          "source": "officiel Quick France — déclaration nutritionnelle valable à partir du 9 juin 2026"
-        },
-        {
-          "name": "Wrap Cheese et Bacon - bacon de poulet",
-          "aliases": [
-            "wrap cheese et bacon - bacon de poulet"
-          ],
-          "portion": "1 portion",
-          "kcal": 542,
-          "protein": 22,
-          "carbs": 46,
-          "fat": 30,
-          "source": "officiel Quick France — déclaration nutritionnelle valable à partir du 9 juin 2026"
-        },
-        {
-          "name": "Qarré bœuf",
-          "aliases": [
-            "qarré bœuf"
-          ],
-          "portion": "1 portion",
-          "kcal": 326,
-          "protein": 17,
-          "carbs": 27,
-          "fat": 17,
-          "source": "officiel Quick France — déclaration nutritionnelle valable à partir du 9 juin 2026"
-        },
-        {
-          "name": "Qarré Poulet",
-          "aliases": [
-            "qarré poulet"
-          ],
-          "portion": "1 portion",
-          "kcal": 365,
-          "protein": 16,
-          "carbs": 38,
-          "fat": 16,
-          "source": "officiel Quick France — déclaration nutritionnelle valable à partir du 9 juin 2026"
-        },
-        {
-          "name": "Qarré Véggie",
-          "aliases": [
-            "qarré véggie"
-          ],
-          "portion": "1 portion",
-          "kcal": 356,
-          "protein": 16,
-          "carbs": 22,
-          "fat": 21,
-          "source": "officiel Quick France — déclaration nutritionnelle valable à partir du 9 juin 2026"
-        },
-        {
-          "name": "Giant'N CHEESE",
-          "aliases": [
-            "giant'n cheese"
-          ],
-          "portion": "1 portion",
-          "kcal": 621,
-          "protein": 31,
-          "carbs": 27,
-          "fat": 42,
-          "source": "officiel Quick France — déclaration nutritionnelle valable à partir du 9 juin 2026"
-        },
-        {
-          "name": "Petite Frites",
-          "aliases": [
-            "petite frites"
-          ],
-          "portion": "1 portion",
-          "kcal": 172,
-          "protein": 2,
-          "carbs": 23,
-          "fat": 8,
-          "source": "officiel Quick France — déclaration nutritionnelle valable à partir du 9 juin 2026"
-        },
-        {
-          "name": "Moyenne Frites",
-          "aliases": [
-            "moyenne frites"
-          ],
-          "portion": "1 portion",
-          "kcal": 296,
-          "protein": 4,
-          "carbs": 39,
-          "fat": 13,
-          "source": "officiel Quick France — déclaration nutritionnelle valable à partir du 9 juin 2026"
-        },
-        {
-          "name": "Grande Frites",
-          "aliases": [
-            "grande frites"
-          ],
-          "portion": "1 portion",
-          "kcal": 404,
-          "protein": 5,
-          "carbs": 53,
-          "fat": 18,
-          "source": "officiel Quick France — déclaration nutritionnelle valable à partir du 9 juin 2026"
-        },
-        {
-          "name": "Grande Frites Cheddar",
-          "aliases": [
-            "grande frites cheddar"
-          ],
-          "portion": "1 portion",
-          "kcal": 443,
-          "protein": 6,
-          "carbs": 55,
-          "fat": 21,
-          "source": "officiel Quick France — déclaration nutritionnelle valable à partir du 9 juin 2026"
-        },
-        {
-          "name": "Petite Rustiques",
-          "aliases": [
-            "petite rustiques"
-          ],
-          "portion": "1 portion",
-          "kcal": 167,
-          "protein": 3,
-          "carbs": 21,
-          "fat": 7,
-          "source": "officiel Quick France — déclaration nutritionnelle valable à partir du 9 juin 2026"
-        },
-        {
-          "name": "Moyenne Rustiques",
-          "aliases": [
-            "moyenne rustiques"
-          ],
-          "portion": "1 portion",
-          "kcal": 261,
-          "protein": 5,
-          "carbs": 33,
-          "fat": 11,
-          "source": "officiel Quick France — déclaration nutritionnelle valable à partir du 9 juin 2026"
-        },
-        {
-          "name": "Grande Rustiques",
-          "aliases": [
-            "grande rustiques"
-          ],
-          "portion": "1 portion",
-          "kcal": 384,
-          "protein": 7,
-          "carbs": 48,
-          "fat": 17,
-          "source": "officiel Quick France — déclaration nutritionnelle valable à partir du 9 juin 2026"
-        },
-        {
-          "name": "Petite Salade",
-          "aliases": [
-            "petite salade"
-          ],
-          "portion": "1 portion",
-          "kcal": 11,
-          "protein": 1,
-          "carbs": 1,
-          "fat": 0,
-          "source": "officiel Quick France — déclaration nutritionnelle valable à partir du 9 juin 2026"
-        },
-        {
-          "name": "Tomates cerises",
-          "aliases": [
-            "tomates cerises"
-          ],
-          "portion": "1 portion",
-          "kcal": 17,
-          "protein": 0,
-          "carbs": 3,
-          "fat": 0,
-          "source": "officiel Quick France — déclaration nutritionnelle valable à partir du 9 juin 2026"
-        }
-      ]
+     "name": "Cheeseburger",
+     "aliases": [
+      "cheeseburger",
+      "cheese burger"
+     ],
+     "portion": "1 burger",
+     "kcal": 300,
+     "protein": 15,
+     "carbs": 32,
+     "fat": 13,
+     "source": "estimation"
     },
     {
-      "restaurant": "Subway",
-      "aliases": [],
-      "products": [
-        {
-          "name": "Sub Poulet",
-          "aliases": [
-            "subway poulet",
-            "sub poulet"
-          ],
-          "portion": "1 sandwich",
-          "kcal": 450,
-          "protein": 28,
-          "carbs": 55,
-          "fat": 15,
-          "source": "estimation"
-        },
-        {
-          "name": "Sub Steak",
-          "aliases": [
-            "subway steak",
-            "sub steak"
-          ],
-          "portion": "1 sandwich",
-          "kcal": 500,
-          "protein": 30,
-          "carbs": 55,
-          "fat": 18,
-          "source": "estimation"
-        }
-      ]
+     "name": "Double Cheeseburger",
+     "aliases": [
+      "double cheeseburger",
+      "double cheese"
+     ],
+     "portion": "1 burger",
+     "kcal": 450,
+     "protein": 25,
+     "carbs": 34,
+     "fat": 25,
+     "source": "estimation"
     },
     {
-      "restaurant": "O'Tacos",
-      "aliases": [
-        "otacos",
-        "o tacos"
-      ],
-      "products": [
-        {
-          "name": "Tacos 1 viande",
-          "aliases": [
-            "tacos 1 viande"
-          ],
-          "portion": "1 tacos",
-          "kcal": 650,
-          "protein": 30,
-          "carbs": 65,
-          "fat": 28,
-          "source": "estimation"
-        },
-        {
-          "name": "Tacos 2 viandes",
-          "aliases": [
-            "tacos 2 viandes"
-          ],
-          "portion": "1 tacos",
-          "kcal": 800,
-          "protein": 40,
-          "carbs": 70,
-          "fat": 38,
-          "source": "estimation"
-        },
-        {
-          "name": "Tacos 3 viandes",
-          "aliases": [
-            "tacos 3 viandes",
-            "tacos trois viandes"
-          ],
-          "portion": "1 tacos",
-          "kcal": 1000,
-          "protein": 50,
-          "carbs": 80,
-          "fat": 48,
-          "source": "estimation"
-        }
-      ]
+     "name": "Chicken McNuggets 6",
+     "aliases": [
+      "6 nuggets",
+      "6 mcnuggets",
+      "mc nuggets"
+     ],
+     "portion": "6 pièces",
+     "kcal": 259,
+     "protein": 16,
+     "carbs": 16,
+     "fat": 14,
+     "source": "estimation"
     },
     {
-      "restaurant": "Domino's Pizza",
-      "aliases": [
-        "dominos",
-        "domino's"
-      ],
-      "products": [
-        {
-          "name": "Pizza 4 fromages",
-          "aliases": [
-            "pizza 4 fromages",
-            "4 fromages"
-          ],
-          "portion": "1 pizza",
-          "kcal": 900,
-          "protein": 35,
-          "carbs": 100,
-          "fat": 38,
-          "source": "estimation"
-        },
-        {
-          "name": "Pizza Margherita",
-          "aliases": [
-            "pizza margherita",
-            "margherita"
-          ],
-          "portion": "1 pizza",
-          "kcal": 800,
-          "protein": 30,
-          "carbs": 105,
-          "fat": 25,
-          "source": "estimation"
-        }
-      ]
+     "name": "McFlurry",
+     "aliases": [
+      "mcflurry"
+     ],
+     "portion": "1 dessert",
+     "kcal": 350,
+     "protein": 7,
+     "carbs": 45,
+     "fat": 16,
+     "source": "estimation"
     },
     {
-      "restaurant": "Five Guys",
-      "aliases": [],
-      "products": [
-        {
-          "name": "Cheeseburger",
-          "aliases": [
-            "five guys cheeseburger"
-          ],
-          "portion": "1 burger",
-          "kcal": 840,
-          "protein": 40,
-          "carbs": 40,
-          "fat": 55,
-          "source": "estimation"
-        },
-        {
-          "name": "Frites",
-          "aliases": [
-            "five guys frites"
-          ],
-          "portion": "1 portion",
-          "kcal": 950,
-          "protein": 15,
-          "carbs": 131,
-          "fat": 39,
-          "source": "estimation"
-        }
-      ]
+     "name": "Big Tasty",
+     "aliases": [
+      "big tasty"
+     ],
+     "portion": "1 burger",
+     "kcal": 850,
+     "protein": 45,
+     "carbs": 50,
+     "fat": 48,
+     "source": "estimation"
     },
     {
-      "restaurant": "Pizza Hut",
-      "aliases": [
-        "pizzahut"
-      ],
-      "products": [
-        {
-          "name": "Margherita",
-          "aliases": [
-            "pizza margherita"
-          ],
-          "portion": "1 pizza",
-          "kcal": 850,
-          "protein": 32,
-          "carbs": 105,
-          "fat": 28,
-          "source": "estimation"
-        },
-        {
-          "name": "4 Fromages",
-          "aliases": [
-            "4 fromages"
-          ],
-          "portion": "1 pizza",
-          "kcal": 950,
-          "protein": 38,
-          "carbs": 100,
-          "fat": 40,
-          "source": "estimation"
-        },
-        {
-          "name": "Pepperoni",
-          "aliases": [
-            "pizza pepperoni"
-          ],
-          "portion": "1 pizza",
-          "kcal": 1000,
-          "protein": 40,
-          "carbs": 105,
-          "fat": 45,
-          "source": "estimation"
-        }
-      ]
+     "name": "Frites petite",
+     "aliases": [
+      "petite frite",
+      "petites frites"
+     ],
+     "portion": "1 portion",
+     "kcal": 231,
+     "protein": 2.7,
+     "carbs": 29,
+     "fat": 11,
+     "source": "officiel McDonald's France"
     },
     {
-      "restaurant": "Buffalo Grill",
-      "aliases": [
-        "buffalo"
-      ],
-      "products": [
-        {
-          "name": "Cheeseburger",
-          "aliases": [
-            "buffalo cheeseburger"
-          ],
-          "portion": "1 burger",
-          "kcal": 850,
-          "protein": 40,
-          "carbs": 55,
-          "fat": 48,
-          "source": "estimation"
-        },
-        {
-          "name": "Frites",
-          "aliases": [
-            "buffalo frites"
-          ],
-          "portion": "1 portion",
-          "kcal": 400,
-          "protein": 5,
-          "carbs": 55,
-          "fat": 18,
-          "source": "estimation"
-        },
-        {
-          "name": "Chicken wings",
-          "aliases": [
-            "wings"
-          ],
-          "portion": "1 portion",
-          "kcal": 600,
-          "protein": 35,
-          "carbs": 25,
-          "fat": 38,
-          "source": "estimation"
-        }
-      ]
+     "name": "Frites grande",
+     "aliases": [
+      "grande frite",
+      "grandes frites"
+     ],
+     "portion": "1 portion",
+     "kcal": 434,
+     "protein": 5.1,
+     "carbs": 54,
+     "fat": 21,
+     "source": "officiel McDonald's France"
     },
     {
-      "restaurant": "Brioche Dorée",
-      "aliases": [
-        "brioche doree"
-      ],
-      "products": [
-        {
-          "name": "Sandwich poulet",
-          "aliases": [
-            "sandwich poulet brioche doree"
-          ],
-          "portion": "1 sandwich",
-          "kcal": 450,
-          "protein": 25,
-          "carbs": 50,
-          "fat": 17,
-          "source": "estimation"
-        },
-        {
-          "name": "Jambon emmental",
-          "aliases": [
-            "jambon emmental"
-          ],
-          "portion": "1 sandwich",
-          "kcal": 430,
-          "protein": 22,
-          "carbs": 42,
-          "fat": 19,
-          "source": "estimation"
-        },
-        {
-          "name": "Croissant",
-          "aliases": [
-            "croissant brioche doree"
-          ],
-          "portion": "1 pièce",
-          "kcal": 410,
-          "protein": 8,
-          "carbs": 46,
-          "fat": 22,
-          "source": "estimation"
-        }
-      ]
+     "name": "CBO",
+     "aliases": [],
+     "portion": "1 portion",
+     "kcal": 659,
+     "protein": 27,
+     "carbs": 57,
+     "fat": 35,
+     "source": "officiel McDonald's France"
     },
     {
-      "restaurant": "PAUL",
-      "aliases": [
-        "paul boulangerie"
-      ],
-      "products": [
-        {
-          "name": "Jambon emmental",
-          "aliases": [
-            "paul jambon emmental"
-          ],
-          "portion": "1 sandwich",
-          "kcal": 450,
-          "protein": 23,
-          "carbs": 45,
-          "fat": 20,
-          "source": "estimation"
-        },
-        {
-          "name": "Croissant",
-          "aliases": [
-            "paul croissant"
-          ],
-          "portion": "1 pièce",
-          "kcal": 410,
-          "protein": 8,
-          "carbs": 46,
-          "fat": 22,
-          "source": "estimation"
-        },
-        {
-          "name": "Pain au chocolat",
-          "aliases": [
-            "chocolatine",
-            "pain chocolat paul"
-          ],
-          "portion": "1 pièce",
-          "kcal": 420,
-          "protein": 8,
-          "carbs": 48,
-          "fat": 22,
-          "source": "estimation"
-        }
-      ]
+     "name": "Sauce Pommes-Frites",
+     "aliases": [
+      "sauce pommes-frites"
+     ],
+     "portion": "1 portion",
+     "kcal": 27,
+     "protein": 0.1,
+     "carbs": 1.7,
+     "fat": 2.2,
+     "source": "officiel McDonald's France"
     },
     {
-      "restaurant": "Starbucks",
-      "aliases": [
-        "starbucks coffee"
-      ],
-      "products": [
-        {
-          "name": "Caffè Latte",
-          "aliases": [
-            "latte starbucks"
-          ],
-          "portion": "1 boisson",
-          "kcal": 180,
-          "protein": 9,
-          "carbs": 18,
-          "fat": 7,
-          "source": "estimation"
-        },
-        {
-          "name": "Cappuccino",
-          "aliases": [
-            "cappuccino starbucks"
-          ],
-          "portion": "1 boisson",
-          "kcal": 140,
-          "protein": 7,
-          "carbs": 14,
-          "fat": 6,
-          "source": "estimation"
-        },
-        {
-          "name": "Cookie",
-          "aliases": [
-            "cookie starbucks"
-          ],
-          "portion": "1 pièce",
-          "kcal": 330,
-          "protein": 4,
-          "carbs": 44,
-          "fat": 16,
-          "source": "estimation"
-        }
-      ]
+     "name": "Sauce Creamy Deluxe",
+     "aliases": [],
+     "portion": "1 portion",
+     "kcal": 79,
+     "protein": 0.2,
+     "carbs": 0.8,
+     "fat": 8.2,
+     "source": "officiel McDonald's France"
     },
     {
-      "restaurant": "Pokawa",
-      "aliases": [
-        "pokawa poke"
-      ],
-      "products": [
-        {
-          "name": "Poke saumon",
-          "aliases": [
-            "poke saumon"
-          ],
-          "portion": "1 bowl",
-          "kcal": 650,
-          "protein": 30,
-          "carbs": 75,
-          "fat": 22,
-          "source": "estimation"
-        },
-        {
-          "name": "Poke poulet",
-          "aliases": [
-            "poke poulet"
-          ],
-          "portion": "1 bowl",
-          "kcal": 620,
-          "protein": 35,
-          "carbs": 75,
-          "fat": 18,
-          "source": "estimation"
-        }
-      ]
-    },
-    {
-      "restaurant": "Big Fernand",
-      "aliases": [],
-      "products": [
-        {
-          "name": "Le Big Fernand",
-          "aliases": [
-            "big fernand burger"
-          ],
-          "portion": "1 burger",
-          "kcal": 800,
-          "protein": 38,
-          "carbs": 50,
-          "fat": 45,
-          "source": "estimation"
-        },
-        {
-          "name": "Fernandines",
-          "aliases": [
-            "big fernand frites"
-          ],
-          "portion": "1 portion",
-          "kcal": 450,
-          "protein": 6,
-          "carbs": 55,
-          "fat": 22,
-          "source": "estimation"
-        }
-      ]
-    },
-    {
-      "restaurant": "Les Burgers de Papa",
-      "aliases": [
-        "burger de papa"
-      ],
-      "products": [
-        {
-          "name": "Cheeseburger",
-          "aliases": [
-            "burger de papa cheeseburger"
-          ],
-          "portion": "1 burger",
-          "kcal": 800,
-          "protein": 35,
-          "carbs": 55,
-          "fat": 45,
-          "source": "estimation"
-        },
-        {
-          "name": "Frites",
-          "aliases": [
-            "burger de papa frites"
-          ],
-          "portion": "1 portion",
-          "kcal": 420,
-          "protein": 5,
-          "carbs": 55,
-          "fat": 19,
-          "source": "estimation"
-        }
-      ]
-    },
-    {
-      "restaurant": "Chicken Street",
-      "aliases": [],
-      "products": [
-        {
-          "name": "Tenders",
-          "aliases": [
-            "chicken street tenders"
-          ],
-          "portion": "1 portion",
-          "kcal": 650,
-          "protein": 40,
-          "carbs": 40,
-          "fat": 35,
-          "source": "estimation"
-        },
-        {
-          "name": "Burger poulet",
-          "aliases": [
-            "chicken street burger"
-          ],
-          "portion": "1 burger",
-          "kcal": 650,
-          "protein": 30,
-          "carbs": 50,
-          "fat": 32,
-          "source": "estimation"
-        }
-      ]
-    },
-    {
-      "restaurant": "Chamas Tacos",
-      "aliases": [
-        "chamas"
-      ],
-      "products": [
-        {
-          "name": "Tacos 1 viande",
-          "aliases": [
-            "chamas tacos 1 viande"
-          ],
-          "portion": "1 tacos",
-          "kcal": 650,
-          "protein": 30,
-          "carbs": 65,
-          "fat": 28,
-          "source": "estimation"
-        },
-        {
-          "name": "Tacos 2 viandes",
-          "aliases": [
-            "chamas tacos 2 viandes"
-          ],
-          "portion": "1 tacos",
-          "kcal": 800,
-          "protein": 40,
-          "carbs": 70,
-          "fat": 38,
-          "source": "estimation"
-        }
-      ]
-    },
-    {
-      "restaurant": "Tacos Avenue",
-      "aliases": [],
-      "products": [
-        {
-          "name": "Tacos 1 viande",
-          "aliases": [
-            "tacos avenue 1 viande"
-          ],
-          "portion": "1 tacos",
-          "kcal": 650,
-          "protein": 30,
-          "carbs": 65,
-          "fat": 28,
-          "source": "estimation"
-        },
-        {
-          "name": "Tacos 2 viandes",
-          "aliases": [
-            "tacos avenue 2 viandes"
-          ],
-          "portion": "1 tacos",
-          "kcal": 800,
-          "protein": 40,
-          "carbs": 70,
-          "fat": 38,
-          "source": "estimation"
-        }
-      ]
-    },
-    {
-      "restaurant": "Nabab Kebab",
-      "aliases": [
-        "nabab"
-      ],
-      "products": [
-        {
-          "name": "Kebab",
-          "aliases": [
-            "nabab kebab"
-          ],
-          "portion": "1 sandwich",
-          "kcal": 700,
-          "protein": 30,
-          "carbs": 75,
-          "fat": 30,
-          "source": "estimation"
-        },
-        {
-          "name": "Assiette kebab",
-          "aliases": [
-            "assiette kebab nabab"
-          ],
-          "portion": "1 assiette",
-          "kcal": 850,
-          "protein": 45,
-          "carbs": 75,
-          "fat": 35,
-          "source": "estimation"
-        }
-      ]
-    },
-    {
-      "restaurant": "Pret A Manger",
-      "aliases": [
-        "pret",
-        "pret a manger"
-      ],
-      "products": [
-        {
-          "name": "Chicken Caesar Wrap",
-          "aliases": [
-            "caesar wrap"
-          ],
-          "portion": "1 wrap",
-          "kcal": 480,
-          "protein": 27,
-          "carbs": 42,
-          "fat": 22,
-          "source": "estimation"
-        },
-        {
-          "name": "Tuna sandwich",
-          "aliases": [
-            "sandwich thon"
-          ],
-          "portion": "1 sandwich",
-          "kcal": 420,
-          "protein": 25,
-          "carbs": 45,
-          "fat": 15,
-          "source": "estimation"
-        }
-      ]
-    },
-    {
-      "restaurant": "EXKi",
-      "aliases": [],
-      "products": [
-        {
-          "name": "Salade poulet",
-          "aliases": [
-            "exki poulet"
-          ],
-          "portion": "1 salade",
-          "kcal": 450,
-          "protein": 30,
-          "carbs": 35,
-          "fat": 20,
-          "source": "estimation"
-        },
-        {
-          "name": "Wrap poulet",
-          "aliases": [
-            "exki wrap poulet"
-          ],
-          "portion": "1 wrap",
-          "kcal": 500,
-          "protein": 28,
-          "carbs": 50,
-          "fat": 20,
-          "source": "estimation"
-        }
-      ]
-    },
-    {
-      "restaurant": "Pomme de Pain",
-      "aliases": [
-        "pomme de pain"
-      ],
-      "products": [
-        {
-          "name": "Sandwich poulet",
-          "aliases": [
-            "pomme de pain poulet"
-          ],
-          "portion": "1 sandwich",
-          "kcal": 450,
-          "protein": 25,
-          "carbs": 50,
-          "fat": 17,
-          "source": "estimation"
-        },
-        {
-          "name": "Sandwich jambon fromage",
-          "aliases": [
-            "pomme de pain jambon fromage"
-          ],
-          "portion": "1 sandwich",
-          "kcal": 440,
-          "protein": 23,
-          "carbs": 45,
-          "fat": 18,
-          "source": "estimation"
-        }
-      ]
-    },
-    {
-      "restaurant": "La Mie Câline",
-      "aliases": [
-        "la mie caline"
-      ],
-      "products": [
-        {
-          "name": "Pain au chocolat",
-          "aliases": [
-            "mie caline pain au chocolat"
-          ],
-          "portion": "1 pièce",
-          "kcal": 420,
-          "protein": 8,
-          "carbs": 48,
-          "fat": 22,
-          "source": "estimation"
-        },
-        {
-          "name": "Cookie",
-          "aliases": [
-            "mie caline cookie"
-          ],
-          "portion": "1 pièce",
-          "kcal": 300,
-          "protein": 4,
-          "carbs": 40,
-          "fat": 14,
-          "source": "estimation"
-        }
-      ]
-    },
-    {
-      "restaurant": "Sushi Shop",
-      "aliases": [
-        "sushi shop"
-      ],
-      "products": [
-        {
-          "name": "Sushi saumon 6 pièces",
-          "aliases": [
-            "6 sushi saumon"
-          ],
-          "portion": "6 pièces",
-          "kcal": 300,
-          "protein": 16,
-          "carbs": 42,
-          "fat": 8,
-          "source": "estimation"
-        },
-        {
-          "name": "California saumon avocat 6 pièces",
-          "aliases": [
-            "california saumon avocat"
-          ],
-          "portion": "6 pièces",
-          "kcal": 330,
-          "protein": 15,
-          "carbs": 42,
-          "fat": 12,
-          "source": "estimation"
-        }
-      ]
-    },
-    {
-      "restaurant": "Pitaya",
-      "aliases": [],
-      "products": [
-        {
-          "name": "Pad Thaï poulet",
-          "aliases": [
-            "pad thai poulet"
-          ],
-          "portion": "1 plat",
-          "kcal": 750,
-          "protein": 35,
-          "carbs": 90,
-          "fat": 25,
-          "source": "estimation"
-        },
-        {
-          "name": "Bo Bun",
-          "aliases": [
-            "bo bun"
-          ],
-          "portion": "1 plat",
-          "kcal": 700,
-          "protein": 30,
-          "carbs": 80,
-          "fat": 25,
-          "source": "estimation"
-        }
-      ]
-    },
-    {
-      "restaurant": "Columbus Café",
-      "aliases": [
-        "columbus cafe"
-      ],
-      "products": [
-        {
-          "name": "Cookie",
-          "aliases": [
-            "columbus cookie"
-          ],
-          "portion": "1 pièce",
-          "kcal": 330,
-          "protein": 4,
-          "carbs": 44,
-          "fat": 16,
-          "source": "estimation"
-        },
-        {
-          "name": "Latte",
-          "aliases": [
-            "columbus latte"
-          ],
-          "portion": "1 boisson",
-          "kcal": 180,
-          "protein": 9,
-          "carbs": 18,
-          "fat": 7,
-          "source": "estimation"
-        }
-      ]
+     "name": "Sauce Ketchup",
+     "aliases": [],
+     "portion": "1 portion",
+     "kcal": 13,
+     "protein": 0.2,
+     "carbs": 2.9,
+     "fat": 0,
+     "source": "officiel McDonald's France"
     }
-  ],
-  "nutrition_accuracy_note": "Valeurs marquées 'officiel' récupérées sur les pages nutritionnelles officielles consultées en septembre 2026; les autres produits restent des estimations et doivent être remplacés par des données officielles lorsqu'elles sont disponibles."
+   ]
+  },
+  {
+   "restaurant": "Burger King",
+   "aliases": [
+    "burgerking",
+    "bk"
+   ],
+   "products": [
+    {
+     "name": "Whopper",
+     "aliases": [
+      "whopper"
+     ],
+     "portion": "1 burger",
+     "kcal": 629,
+     "protein": 28,
+     "carbs": 49,
+     "fat": 35,
+     "source": "officiel Burger King France"
+    },
+    {
+     "name": "Whopper Cheese",
+     "aliases": [
+      "whopper cheese"
+     ],
+     "portion": "1 burger",
+     "kcal": 750,
+     "protein": 35,
+     "carbs": 52,
+     "fat": 45,
+     "source": "estimation"
+    },
+    {
+     "name": "Long Chicken",
+     "aliases": [
+      "long chicken"
+     ],
+     "portion": "1 burger",
+     "kcal": 620,
+     "protein": 27,
+     "carbs": 52,
+     "fat": 32,
+     "source": "estimation"
+    },
+    {
+     "name": "Big Fish",
+     "aliases": [
+      "big fish"
+     ],
+     "portion": "1 burger",
+     "kcal": 560,
+     "protein": 20,
+     "carbs": 55,
+     "fat": 28,
+     "source": "estimation"
+    },
+    {
+     "name": "Crispy Chicken",
+     "aliases": [
+      "crispy chicken"
+     ],
+     "portion": "1 burger",
+     "kcal": 600,
+     "protein": 25,
+     "carbs": 55,
+     "fat": 30,
+     "source": "estimation"
+    },
+    {
+     "name": "King Fries Double Cheddar",
+     "aliases": [],
+     "portion": "1 portion",
+     "kcal": 563,
+     "protein": 10,
+     "carbs": 63,
+     "fat": 29,
+     "source": "officiel Burger King France"
+    },
+    {
+     "name": "King Fries Cheddar & Crispy Onions",
+     "aliases": [],
+     "portion": "1 portion",
+     "kcal": 561,
+     "protein": 8.8,
+     "carbs": 71,
+     "fat": 28,
+     "source": "officiel Burger King France"
+    },
+    {
+     "name": "King Fries Cheddar & Bacon",
+     "aliases": [],
+     "portion": "1 portion",
+     "kcal": 538,
+     "protein": 12,
+     "carbs": 66,
+     "fat": 26,
+     "source": "officiel Burger King France"
+    }
+   ]
+  },
+  {
+   "restaurant": "KFC",
+   "aliases": [],
+   "products": [
+    {
+     "name": "Twister",
+     "aliases": [
+      "twister"
+     ],
+     "portion": "1 wrap",
+     "kcal": 550,
+     "protein": 25,
+     "carbs": 55,
+     "fat": 27,
+     "source": "estimation"
+    },
+    {
+     "name": "Zinger",
+     "aliases": [
+      "zinger"
+     ],
+     "portion": "1 burger",
+     "kcal": 520,
+     "protein": 24,
+     "carbs": 48,
+     "fat": 27,
+     "source": "estimation"
+    },
+    {
+     "name": "Bucket",
+     "aliases": [
+      "bucket kfc"
+     ],
+     "portion": "1 portion",
+     "kcal": 1200,
+     "protein": 65,
+     "carbs": 75,
+     "fat": 65,
+     "source": "estimation"
+    }
+   ]
+  },
+  {
+   "restaurant": "Quick",
+   "aliases": [],
+   "products": [
+    {
+     "name": "Giant",
+     "aliases": [
+      "giant"
+     ],
+     "portion": "1 burger",
+     "kcal": 700,
+     "protein": 35,
+     "carbs": 48,
+     "fat": 40,
+     "source": "estimation"
+    },
+    {
+     "name": "Master Bacon",
+     "aliases": [
+      "master bacon"
+     ],
+     "portion": "1 burger",
+     "kcal": 750,
+     "protein": 38,
+     "carbs": 50,
+     "fat": 45,
+     "source": "estimation"
+    },
+    {
+     "name": "Méga Giant",
+     "aliases": [
+      "méga giant"
+     ],
+     "portion": "1 portion",
+     "kcal": 859,
+     "protein": 46,
+     "carbs": 38,
+     "fat": 58,
+     "source": "officiel Quick France — déclaration nutritionnelle valable à partir du 9 juin 2026"
+    },
+    {
+     "name": "Suprême bacon - bacon de poulet",
+     "aliases": [
+      "suprême bacon - bacon de poulet"
+     ],
+     "portion": "1 portion",
+     "kcal": 882,
+     "protein": 45,
+     "carbs": 55,
+     "fat": 57,
+     "source": "officiel Quick France — déclaration nutritionnelle valable à partir du 9 juin 2026"
+    },
+    {
+     "name": "Suprême bacon Chicken - bacon de poulet",
+     "aliases": [
+      "suprême bacon chicken - bacon de poulet"
+     ],
+     "portion": "1 portion",
+     "kcal": 855,
+     "protein": 34,
+     "carbs": 71,
+     "fat": 41,
+     "source": "officiel Quick France — déclaration nutritionnelle valable à partir du 9 juin 2026"
+    },
+    {
+     "name": "Suprême Spicy Chicken",
+     "aliases": [
+      "suprême spicy chicken"
+     ],
+     "portion": "1 portion",
+     "kcal": 758,
+     "protein": 31,
+     "carbs": 71,
+     "fat": 38,
+     "source": "officiel Quick France — déclaration nutritionnelle valable à partir du 9 juin 2026"
+    },
+    {
+     "name": "Suprême classiQ",
+     "aliases": [
+      "suprême classiq"
+     ],
+     "portion": "1 portion",
+     "kcal": 808,
+     "protein": 43,
+     "carbs": 48,
+     "fat": 52,
+     "source": "officiel Quick France — déclaration nutritionnelle valable à partir du 9 juin 2026"
+    },
+    {
+     "name": "Giant Max",
+     "aliases": [
+      "giant max"
+     ],
+     "portion": "1 portion",
+     "kcal": 657,
+     "protein": 28,
+     "carbs": 38,
+     "fat": 43,
+     "source": "officiel Quick France — déclaration nutritionnelle valable à partir du 9 juin 2026"
+    },
+    {
+     "name": "Giant Max Chicken",
+     "aliases": [
+      "giant max chicken"
+     ],
+     "portion": "1 portion",
+     "kcal": 700,
+     "protein": 23,
+     "carbs": 54,
+     "fat": 42,
+     "source": "officiel Quick France — déclaration nutritionnelle valable à partir du 9 juin 2026"
+    },
+    {
+     "name": "Giant Max Cheesy",
+     "aliases": [
+      "giant max cheesy"
+     ],
+     "portion": "1 portion",
+     "kcal": 749,
+     "protein": 23,
+     "carbs": 59,
+     "fat": 46,
+     "source": "officiel Quick France — déclaration nutritionnelle valable à partir du 9 juin 2026"
+    },
+    {
+     "name": "Quick'n toast - bacon de poulet",
+     "aliases": [
+      "quick'n toast - bacon de poulet"
+     ],
+     "portion": "1 portion",
+     "kcal": 619,
+     "protein": 33,
+     "carbs": 48,
+     "fat": 33,
+     "source": "officiel Quick France — déclaration nutritionnelle valable à partir du 9 juin 2026"
+    },
+    {
+     "name": "Long Bacon - Bacon de poulet",
+     "aliases": [
+      "long bacon - bacon de poulet"
+     ],
+     "portion": "1 portion",
+     "kcal": 574,
+     "protein": 33,
+     "carbs": 39,
+     "fat": 32,
+     "source": "officiel Quick France — déclaration nutritionnelle valable à partir du 9 juin 2026"
+    },
+    {
+     "name": "Long chicken",
+     "aliases": [
+      "long chicken"
+     ],
+     "portion": "1 portion",
+     "kcal": 528,
+     "protein": 22,
+     "carbs": 50,
+     "fat": 26,
+     "source": "officiel Quick France — déclaration nutritionnelle valable à partir du 9 juin 2026"
+    },
+    {
+     "name": "Long fish",
+     "aliases": [
+      "long fish"
+     ],
+     "portion": "1 portion",
+     "kcal": 503,
+     "protein": 25,
+     "carbs": 45,
+     "fat": 24,
+     "source": "officiel Quick France — déclaration nutritionnelle valable à partir du 9 juin 2026"
+    },
+    {
+     "name": "Long Cordon Bleu",
+     "aliases": [
+      "long cordon bleu"
+     ],
+     "portion": "1 portion",
+     "kcal": 631,
+     "protein": 22,
+     "carbs": 51,
+     "fat": 37,
+     "source": "officiel Quick France — déclaration nutritionnelle valable à partir du 9 juin 2026"
+    },
+    {
+     "name": "Giant Original",
+     "aliases": [
+      "giant original"
+     ],
+     "portion": "1 portion",
+     "kcal": 545,
+     "protein": 27,
+     "carbs": 27,
+     "fat": 36,
+     "source": "officiel Quick France — déclaration nutritionnelle valable à partir du 9 juin 2026"
+    },
+    {
+     "name": "ClassiQ Crispy Onion beef",
+     "aliases": [
+      "classiq crispy onion beef"
+     ],
+     "portion": "1 portion",
+     "kcal": 435,
+     "protein": 23,
+     "carbs": 29,
+     "fat": 25,
+     "source": "officiel Quick France — déclaration nutritionnelle valable à partir du 9 juin 2026"
+    },
+    {
+     "name": "ClassiQ Crispy Onion Chicken",
+     "aliases": [
+      "classiq crispy onion chicken"
+     ],
+     "portion": "1 portion",
+     "kcal": 416,
+     "protein": 15,
+     "carbs": 41,
+     "fat": 21,
+     "source": "officiel Quick France — déclaration nutritionnelle valable à partir du 9 juin 2026"
+    },
+    {
+     "name": "Double Cheeseburger",
+     "aliases": [
+      "double cheeseburger"
+     ],
+     "portion": "1 portion",
+     "kcal": 407,
+     "protein": 25,
+     "carbs": 29,
+     "fat": 21,
+     "source": "officiel Quick France — déclaration nutritionnelle valable à partir du 9 juin 2026"
+    },
+    {
+     "name": "Double Cheeseburger Bacon",
+     "aliases": [
+      "double cheeseburger bacon"
+     ],
+     "portion": "1 portion",
+     "kcal": 446,
+     "protein": 27,
+     "carbs": 29,
+     "fat": 21,
+     "source": "officiel Quick France — déclaration nutritionnelle valable à partir du 9 juin 2026"
+    },
+    {
+     "name": "Cheeseburger",
+     "aliases": [
+      "cheeseburger"
+     ],
+     "portion": "1 portion",
+     "kcal": 279,
+     "protein": 15,
+     "carbs": 28,
+     "fat": 11,
+     "source": "officiel Quick France — déclaration nutritionnelle valable à partir du 9 juin 2026"
+    },
+    {
+     "name": "Junior Giant",
+     "aliases": [
+      "junior giant"
+     ],
+     "portion": "1 portion",
+     "kcal": 352,
+     "protein": 16,
+     "carbs": 26,
+     "fat": 20,
+     "source": "officiel Quick France — déclaration nutritionnelle valable à partir du 9 juin 2026"
+    },
+    {
+     "name": "Hamburger",
+     "aliases": [
+      "hamburger"
+     ],
+     "portion": "1 portion",
+     "kcal": 271,
+     "protein": 15,
+     "carbs": 28,
+     "fat": 10,
+     "source": "officiel Quick France — déclaration nutritionnelle valable à partir du 9 juin 2026"
+    },
+    {
+     "name": "Mini Long Bacon",
+     "aliases": [
+      "mini long bacon"
+     ],
+     "portion": "1 portion",
+     "kcal": 306,
+     "protein": 15,
+     "carbs": 25,
+     "fat": 14,
+     "source": "officiel Quick France — déclaration nutritionnelle valable à partir du 9 juin 2026"
+    },
+    {
+     "name": "Mini Long Chicken",
+     "aliases": [
+      "mini long chicken"
+     ],
+     "portion": "1 portion",
+     "kcal": 364,
+     "protein": 14,
+     "carbs": 37,
+     "fat": 17,
+     "source": "officiel Quick France — déclaration nutritionnelle valable à partir du 9 juin 2026"
+    },
+    {
+     "name": "Mini Long Cheese",
+     "aliases": [
+      "mini long cheese"
+     ],
+     "portion": "1 portion",
+     "kcal": 266,
+     "protein": 14,
+     "carbs": 27,
+     "fat": 11,
+     "source": "officiel Quick France — déclaration nutritionnelle valable à partir du 9 juin 2026"
+    },
+    {
+     "name": "Wrap Giant Veggie",
+     "aliases": [
+      "wrap giant veggie"
+     ],
+     "portion": "1 portion",
+     "kcal": 462,
+     "protein": 13,
+     "carbs": 40,
+     "fat": 27,
+     "source": "officiel Quick France — déclaration nutritionnelle valable à partir du 9 juin 2026"
+    },
+    {
+     "name": "Wrap Cheese et Bacon - bacon de poulet",
+     "aliases": [
+      "wrap cheese et bacon - bacon de poulet"
+     ],
+     "portion": "1 portion",
+     "kcal": 542,
+     "protein": 22,
+     "carbs": 46,
+     "fat": 30,
+     "source": "officiel Quick France — déclaration nutritionnelle valable à partir du 9 juin 2026"
+    },
+    {
+     "name": "Qarré bœuf",
+     "aliases": [
+      "qarré bœuf"
+     ],
+     "portion": "1 portion",
+     "kcal": 326,
+     "protein": 17,
+     "carbs": 27,
+     "fat": 17,
+     "source": "officiel Quick France — déclaration nutritionnelle valable à partir du 9 juin 2026"
+    },
+    {
+     "name": "Qarré Poulet",
+     "aliases": [
+      "qarré poulet"
+     ],
+     "portion": "1 portion",
+     "kcal": 365,
+     "protein": 16,
+     "carbs": 38,
+     "fat": 16,
+     "source": "officiel Quick France — déclaration nutritionnelle valable à partir du 9 juin 2026"
+    },
+    {
+     "name": "Qarré Véggie",
+     "aliases": [
+      "qarré véggie"
+     ],
+     "portion": "1 portion",
+     "kcal": 356,
+     "protein": 16,
+     "carbs": 22,
+     "fat": 21,
+     "source": "officiel Quick France — déclaration nutritionnelle valable à partir du 9 juin 2026"
+    },
+    {
+     "name": "Giant'N CHEESE",
+     "aliases": [
+      "giant'n cheese"
+     ],
+     "portion": "1 portion",
+     "kcal": 621,
+     "protein": 31,
+     "carbs": 27,
+     "fat": 42,
+     "source": "officiel Quick France — déclaration nutritionnelle valable à partir du 9 juin 2026"
+    },
+    {
+     "name": "Petite Frites",
+     "aliases": [
+      "petite frites"
+     ],
+     "portion": "1 portion",
+     "kcal": 172,
+     "protein": 2,
+     "carbs": 23,
+     "fat": 8,
+     "source": "officiel Quick France — déclaration nutritionnelle valable à partir du 9 juin 2026"
+    },
+    {
+     "name": "Moyenne Frites",
+     "aliases": [
+      "moyenne frites"
+     ],
+     "portion": "1 portion",
+     "kcal": 296,
+     "protein": 4,
+     "carbs": 39,
+     "fat": 13,
+     "source": "officiel Quick France — déclaration nutritionnelle valable à partir du 9 juin 2026"
+    },
+    {
+     "name": "Grande Frites",
+     "aliases": [
+      "grande frites"
+     ],
+     "portion": "1 portion",
+     "kcal": 404,
+     "protein": 5,
+     "carbs": 53,
+     "fat": 18,
+     "source": "officiel Quick France — déclaration nutritionnelle valable à partir du 9 juin 2026"
+    },
+    {
+     "name": "Grande Frites Cheddar",
+     "aliases": [
+      "grande frites cheddar"
+     ],
+     "portion": "1 portion",
+     "kcal": 443,
+     "protein": 6,
+     "carbs": 55,
+     "fat": 21,
+     "source": "officiel Quick France — déclaration nutritionnelle valable à partir du 9 juin 2026"
+    },
+    {
+     "name": "Petite Rustiques",
+     "aliases": [
+      "petite rustiques"
+     ],
+     "portion": "1 portion",
+     "kcal": 167,
+     "protein": 3,
+     "carbs": 21,
+     "fat": 7,
+     "source": "officiel Quick France — déclaration nutritionnelle valable à partir du 9 juin 2026"
+    },
+    {
+     "name": "Moyenne Rustiques",
+     "aliases": [
+      "moyenne rustiques"
+     ],
+     "portion": "1 portion",
+     "kcal": 261,
+     "protein": 5,
+     "carbs": 33,
+     "fat": 11,
+     "source": "officiel Quick France — déclaration nutritionnelle valable à partir du 9 juin 2026"
+    },
+    {
+     "name": "Grande Rustiques",
+     "aliases": [
+      "grande rustiques"
+     ],
+     "portion": "1 portion",
+     "kcal": 384,
+     "protein": 7,
+     "carbs": 48,
+     "fat": 17,
+     "source": "officiel Quick France — déclaration nutritionnelle valable à partir du 9 juin 2026"
+    },
+    {
+     "name": "Petite Salade",
+     "aliases": [
+      "petite salade"
+     ],
+     "portion": "1 portion",
+     "kcal": 11,
+     "protein": 1,
+     "carbs": 1,
+     "fat": 0,
+     "source": "officiel Quick France — déclaration nutritionnelle valable à partir du 9 juin 2026"
+    },
+    {
+     "name": "Tomates cerises",
+     "aliases": [
+      "tomates cerises"
+     ],
+     "portion": "1 portion",
+     "kcal": 17,
+     "protein": 0,
+     "carbs": 3,
+     "fat": 0,
+     "source": "officiel Quick France — déclaration nutritionnelle valable à partir du 9 juin 2026"
+    }
+   ]
+  },
+  {
+   "restaurant": "Subway",
+   "aliases": [],
+   "products": [
+    {
+     "name": "Sub Poulet",
+     "aliases": [
+      "subway poulet",
+      "sub poulet"
+     ],
+     "portion": "1 sandwich",
+     "kcal": 450,
+     "protein": 28,
+     "carbs": 55,
+     "fat": 15,
+     "source": "estimation"
+    },
+    {
+     "name": "Sub Steak",
+     "aliases": [
+      "subway steak",
+      "sub steak"
+     ],
+     "portion": "1 sandwich",
+     "kcal": 500,
+     "protein": 30,
+     "carbs": 55,
+     "fat": 18,
+     "source": "estimation"
+    }
+   ]
+  },
+  {
+   "restaurant": "O'Tacos",
+   "aliases": [
+    "otacos",
+    "o tacos"
+   ],
+   "products": [
+    {
+     "name": "Tacos 1 viande",
+     "aliases": [
+      "tacos 1 viande"
+     ],
+     "portion": "1 tacos",
+     "kcal": 650,
+     "protein": 30,
+     "carbs": 65,
+     "fat": 28,
+     "source": "estimation"
+    },
+    {
+     "name": "Tacos 2 viandes",
+     "aliases": [
+      "tacos 2 viandes"
+     ],
+     "portion": "1 tacos",
+     "kcal": 800,
+     "protein": 40,
+     "carbs": 70,
+     "fat": 38,
+     "source": "estimation"
+    },
+    {
+     "name": "Tacos 3 viandes",
+     "aliases": [
+      "tacos 3 viandes",
+      "tacos trois viandes"
+     ],
+     "portion": "1 tacos",
+     "kcal": 1000,
+     "protein": 50,
+     "carbs": 80,
+     "fat": 48,
+     "source": "estimation"
+    }
+   ]
+  },
+  {
+   "restaurant": "Domino's Pizza",
+   "aliases": [
+    "dominos",
+    "domino's"
+   ],
+   "products": [
+    {
+     "name": "Pizza 4 fromages",
+     "aliases": [
+      "pizza 4 fromages",
+      "4 fromages"
+     ],
+     "portion": "1 pizza",
+     "kcal": 900,
+     "protein": 35,
+     "carbs": 100,
+     "fat": 38,
+     "source": "estimation"
+    },
+    {
+     "name": "Pizza Margherita",
+     "aliases": [
+      "pizza margherita",
+      "margherita"
+     ],
+     "portion": "1 pizza",
+     "kcal": 800,
+     "protein": 30,
+     "carbs": 105,
+     "fat": 25,
+     "source": "estimation"
+    }
+   ]
+  },
+  {
+   "restaurant": "Five Guys",
+   "aliases": [],
+   "products": [
+    {
+     "name": "Cheeseburger",
+     "aliases": [
+      "five guys cheeseburger"
+     ],
+     "portion": "1 burger",
+     "kcal": 840,
+     "protein": 40,
+     "carbs": 40,
+     "fat": 55,
+     "source": "estimation"
+    },
+    {
+     "name": "Frites",
+     "aliases": [
+      "five guys frites"
+     ],
+     "portion": "1 portion",
+     "kcal": 950,
+     "protein": 15,
+     "carbs": 131,
+     "fat": 39,
+     "source": "estimation"
+    }
+   ]
+  },
+  {
+   "restaurant": "Pizza Hut",
+   "aliases": [
+    "pizzahut"
+   ],
+   "products": [
+    {
+     "name": "Margherita",
+     "aliases": [
+      "pizza margherita"
+     ],
+     "portion": "1 pizza",
+     "kcal": 850,
+     "protein": 32,
+     "carbs": 105,
+     "fat": 28,
+     "source": "estimation"
+    },
+    {
+     "name": "4 Fromages",
+     "aliases": [
+      "4 fromages"
+     ],
+     "portion": "1 pizza",
+     "kcal": 950,
+     "protein": 38,
+     "carbs": 100,
+     "fat": 40,
+     "source": "estimation"
+    },
+    {
+     "name": "Pepperoni",
+     "aliases": [
+      "pizza pepperoni"
+     ],
+     "portion": "1 pizza",
+     "kcal": 1000,
+     "protein": 40,
+     "carbs": 105,
+     "fat": 45,
+     "source": "estimation"
+    }
+   ]
+  },
+  {
+   "restaurant": "Buffalo Grill",
+   "aliases": [
+    "buffalo"
+   ],
+   "products": [
+    {
+     "name": "Cheeseburger",
+     "aliases": [
+      "buffalo cheeseburger"
+     ],
+     "portion": "1 burger",
+     "kcal": 850,
+     "protein": 40,
+     "carbs": 55,
+     "fat": 48,
+     "source": "estimation"
+    },
+    {
+     "name": "Frites",
+     "aliases": [
+      "buffalo frites"
+     ],
+     "portion": "1 portion",
+     "kcal": 400,
+     "protein": 5,
+     "carbs": 55,
+     "fat": 18,
+     "source": "estimation"
+    },
+    {
+     "name": "Chicken wings",
+     "aliases": [
+      "wings"
+     ],
+     "portion": "1 portion",
+     "kcal": 600,
+     "protein": 35,
+     "carbs": 25,
+     "fat": 38,
+     "source": "estimation"
+    }
+   ]
+  },
+  {
+   "restaurant": "Brioche Dorée",
+   "aliases": [
+    "brioche doree"
+   ],
+   "products": [
+    {
+     "name": "Sandwich poulet",
+     "aliases": [
+      "sandwich poulet brioche doree"
+     ],
+     "portion": "1 sandwich",
+     "kcal": 450,
+     "protein": 25,
+     "carbs": 50,
+     "fat": 17,
+     "source": "estimation"
+    },
+    {
+     "name": "Jambon emmental",
+     "aliases": [
+      "jambon emmental"
+     ],
+     "portion": "1 sandwich",
+     "kcal": 430,
+     "protein": 22,
+     "carbs": 42,
+     "fat": 19,
+     "source": "estimation"
+    },
+    {
+     "name": "Croissant",
+     "aliases": [
+      "croissant brioche doree"
+     ],
+     "portion": "1 pièce",
+     "kcal": 410,
+     "protein": 8,
+     "carbs": 46,
+     "fat": 22,
+     "source": "estimation"
+    }
+   ]
+  },
+  {
+   "restaurant": "PAUL",
+   "aliases": [
+    "paul boulangerie"
+   ],
+   "products": [
+    {
+     "name": "Jambon emmental",
+     "aliases": [
+      "paul jambon emmental"
+     ],
+     "portion": "1 sandwich",
+     "kcal": 450,
+     "protein": 23,
+     "carbs": 45,
+     "fat": 20,
+     "source": "estimation"
+    },
+    {
+     "name": "Croissant",
+     "aliases": [
+      "paul croissant"
+     ],
+     "portion": "1 pièce",
+     "kcal": 410,
+     "protein": 8,
+     "carbs": 46,
+     "fat": 22,
+     "source": "estimation"
+    },
+    {
+     "name": "Pain au chocolat",
+     "aliases": [
+      "chocolatine",
+      "pain chocolat paul"
+     ],
+     "portion": "1 pièce",
+     "kcal": 420,
+     "protein": 8,
+     "carbs": 48,
+     "fat": 22,
+     "source": "estimation"
+    }
+   ]
+  },
+  {
+   "restaurant": "Starbucks",
+   "aliases": [
+    "starbucks coffee"
+   ],
+   "products": [
+    {
+     "name": "Caffè Latte",
+     "aliases": [
+      "latte starbucks"
+     ],
+     "portion": "1 boisson",
+     "kcal": 180,
+     "protein": 9,
+     "carbs": 18,
+     "fat": 7,
+     "source": "estimation"
+    },
+    {
+     "name": "Cappuccino",
+     "aliases": [
+      "cappuccino starbucks"
+     ],
+     "portion": "1 boisson",
+     "kcal": 140,
+     "protein": 7,
+     "carbs": 14,
+     "fat": 6,
+     "source": "estimation"
+    },
+    {
+     "name": "Cookie",
+     "aliases": [
+      "cookie starbucks"
+     ],
+     "portion": "1 pièce",
+     "kcal": 330,
+     "protein": 4,
+     "carbs": 44,
+     "fat": 16,
+     "source": "estimation"
+    }
+   ]
+  },
+  {
+   "restaurant": "Pokawa",
+   "aliases": [
+    "pokawa poke"
+   ],
+   "products": [
+    {
+     "name": "Poke saumon",
+     "aliases": [
+      "poke saumon"
+     ],
+     "portion": "1 bowl",
+     "kcal": 650,
+     "protein": 30,
+     "carbs": 75,
+     "fat": 22,
+     "source": "estimation"
+    },
+    {
+     "name": "Poke poulet",
+     "aliases": [
+      "poke poulet"
+     ],
+     "portion": "1 bowl",
+     "kcal": 620,
+     "protein": 35,
+     "carbs": 75,
+     "fat": 18,
+     "source": "estimation"
+    }
+   ]
+  },
+  {
+   "restaurant": "Big Fernand",
+   "aliases": [],
+   "products": [
+    {
+     "name": "Le Big Fernand",
+     "aliases": [
+      "big fernand burger"
+     ],
+     "portion": "1 burger",
+     "kcal": 800,
+     "protein": 38,
+     "carbs": 50,
+     "fat": 45,
+     "source": "estimation"
+    },
+    {
+     "name": "Fernandines",
+     "aliases": [
+      "big fernand frites"
+     ],
+     "portion": "1 portion",
+     "kcal": 450,
+     "protein": 6,
+     "carbs": 55,
+     "fat": 22,
+     "source": "estimation"
+    }
+   ]
+  },
+  {
+   "restaurant": "Les Burgers de Papa",
+   "aliases": [
+    "burger de papa"
+   ],
+   "products": [
+    {
+     "name": "Cheeseburger",
+     "aliases": [
+      "burger de papa cheeseburger"
+     ],
+     "portion": "1 burger",
+     "kcal": 800,
+     "protein": 35,
+     "carbs": 55,
+     "fat": 45,
+     "source": "estimation"
+    },
+    {
+     "name": "Frites",
+     "aliases": [
+      "burger de papa frites"
+     ],
+     "portion": "1 portion",
+     "kcal": 420,
+     "protein": 5,
+     "carbs": 55,
+     "fat": 19,
+     "source": "estimation"
+    }
+   ]
+  },
+  {
+   "restaurant": "Chicken Street",
+   "aliases": [],
+   "products": [
+    {
+     "name": "Tenders",
+     "aliases": [
+      "chicken street tenders"
+     ],
+     "portion": "1 portion",
+     "kcal": 650,
+     "protein": 40,
+     "carbs": 40,
+     "fat": 35,
+     "source": "estimation"
+    },
+    {
+     "name": "Burger poulet",
+     "aliases": [
+      "chicken street burger"
+     ],
+     "portion": "1 burger",
+     "kcal": 650,
+     "protein": 30,
+     "carbs": 50,
+     "fat": 32,
+     "source": "estimation"
+    }
+   ]
+  },
+  {
+   "restaurant": "Chamas Tacos",
+   "aliases": [
+    "chamas"
+   ],
+   "products": [
+    {
+     "name": "Tacos 1 viande",
+     "aliases": [
+      "chamas tacos 1 viande"
+     ],
+     "portion": "1 tacos",
+     "kcal": 650,
+     "protein": 30,
+     "carbs": 65,
+     "fat": 28,
+     "source": "estimation"
+    },
+    {
+     "name": "Tacos 2 viandes",
+     "aliases": [
+      "chamas tacos 2 viandes"
+     ],
+     "portion": "1 tacos",
+     "kcal": 800,
+     "protein": 40,
+     "carbs": 70,
+     "fat": 38,
+     "source": "estimation"
+    }
+   ]
+  },
+  {
+   "restaurant": "Tacos Avenue",
+   "aliases": [],
+   "products": [
+    {
+     "name": "Tacos 1 viande",
+     "aliases": [
+      "tacos avenue 1 viande"
+     ],
+     "portion": "1 tacos",
+     "kcal": 650,
+     "protein": 30,
+     "carbs": 65,
+     "fat": 28,
+     "source": "estimation"
+    },
+    {
+     "name": "Tacos 2 viandes",
+     "aliases": [
+      "tacos avenue 2 viandes"
+     ],
+     "portion": "1 tacos",
+     "kcal": 800,
+     "protein": 40,
+     "carbs": 70,
+     "fat": 38,
+     "source": "estimation"
+    }
+   ]
+  },
+  {
+   "restaurant": "Nabab Kebab",
+   "aliases": [
+    "nabab"
+   ],
+   "products": [
+    {
+     "name": "Kebab",
+     "aliases": [
+      "nabab kebab"
+     ],
+     "portion": "1 sandwich",
+     "kcal": 700,
+     "protein": 30,
+     "carbs": 75,
+     "fat": 30,
+     "source": "estimation"
+    },
+    {
+     "name": "Assiette kebab",
+     "aliases": [
+      "assiette kebab nabab"
+     ],
+     "portion": "1 assiette",
+     "kcal": 850,
+     "protein": 45,
+     "carbs": 75,
+     "fat": 35,
+     "source": "estimation"
+    }
+   ]
+  },
+  {
+   "restaurant": "Pret A Manger",
+   "aliases": [
+    "pret",
+    "pret a manger"
+   ],
+   "products": [
+    {
+     "name": "Chicken Caesar Wrap",
+     "aliases": [
+      "caesar wrap"
+     ],
+     "portion": "1 wrap",
+     "kcal": 480,
+     "protein": 27,
+     "carbs": 42,
+     "fat": 22,
+     "source": "estimation"
+    },
+    {
+     "name": "Tuna sandwich",
+     "aliases": [
+      "sandwich thon"
+     ],
+     "portion": "1 sandwich",
+     "kcal": 420,
+     "protein": 25,
+     "carbs": 45,
+     "fat": 15,
+     "source": "estimation"
+    }
+   ]
+  },
+  {
+   "restaurant": "EXKi",
+   "aliases": [],
+   "products": [
+    {
+     "name": "Salade poulet",
+     "aliases": [
+      "exki poulet"
+     ],
+     "portion": "1 salade",
+     "kcal": 450,
+     "protein": 30,
+     "carbs": 35,
+     "fat": 20,
+     "source": "estimation"
+    },
+    {
+     "name": "Wrap poulet",
+     "aliases": [
+      "exki wrap poulet"
+     ],
+     "portion": "1 wrap",
+     "kcal": 500,
+     "protein": 28,
+     "carbs": 50,
+     "fat": 20,
+     "source": "estimation"
+    }
+   ]
+  },
+  {
+   "restaurant": "Pomme de Pain",
+   "aliases": [
+    "pomme de pain"
+   ],
+   "products": [
+    {
+     "name": "Sandwich poulet",
+     "aliases": [
+      "pomme de pain poulet"
+     ],
+     "portion": "1 sandwich",
+     "kcal": 450,
+     "protein": 25,
+     "carbs": 50,
+     "fat": 17,
+     "source": "estimation"
+    },
+    {
+     "name": "Sandwich jambon fromage",
+     "aliases": [
+      "pomme de pain jambon fromage"
+     ],
+     "portion": "1 sandwich",
+     "kcal": 440,
+     "protein": 23,
+     "carbs": 45,
+     "fat": 18,
+     "source": "estimation"
+    }
+   ]
+  },
+  {
+   "restaurant": "La Mie Câline",
+   "aliases": [
+    "la mie caline"
+   ],
+   "products": [
+    {
+     "name": "Pain au chocolat",
+     "aliases": [
+      "mie caline pain au chocolat"
+     ],
+     "portion": "1 pièce",
+     "kcal": 420,
+     "protein": 8,
+     "carbs": 48,
+     "fat": 22,
+     "source": "estimation"
+    },
+    {
+     "name": "Cookie",
+     "aliases": [
+      "mie caline cookie"
+     ],
+     "portion": "1 pièce",
+     "kcal": 300,
+     "protein": 4,
+     "carbs": 40,
+     "fat": 14,
+     "source": "estimation"
+    }
+   ]
+  },
+  {
+   "restaurant": "Sushi Shop",
+   "aliases": [
+    "sushi shop"
+   ],
+   "products": [
+    {
+     "name": "Sushi saumon 6 pièces",
+     "aliases": [
+      "6 sushi saumon"
+     ],
+     "portion": "6 pièces",
+     "kcal": 300,
+     "protein": 16,
+     "carbs": 42,
+     "fat": 8,
+     "source": "estimation"
+    },
+    {
+     "name": "California saumon avocat 6 pièces",
+     "aliases": [
+      "california saumon avocat"
+     ],
+     "portion": "6 pièces",
+     "kcal": 330,
+     "protein": 15,
+     "carbs": 42,
+     "fat": 12,
+     "source": "estimation"
+    }
+   ]
+  },
+  {
+   "restaurant": "Pitaya",
+   "aliases": [],
+   "products": [
+    {
+     "name": "Pad Thaï poulet",
+     "aliases": [
+      "pad thai poulet"
+     ],
+     "portion": "1 plat",
+     "kcal": 750,
+     "protein": 35,
+     "carbs": 90,
+     "fat": 25,
+     "source": "estimation"
+    },
+    {
+     "name": "Bo Bun",
+     "aliases": [
+      "bo bun"
+     ],
+     "portion": "1 plat",
+     "kcal": 700,
+     "protein": 30,
+     "carbs": 80,
+     "fat": 25,
+     "source": "estimation"
+    }
+   ]
+  },
+  {
+   "restaurant": "Columbus Café",
+   "aliases": [
+    "columbus cafe"
+   ],
+   "products": [
+    {
+     "name": "Cookie",
+     "aliases": [
+      "columbus cookie"
+     ],
+     "portion": "1 pièce",
+     "kcal": 330,
+     "protein": 4,
+     "carbs": 44,
+     "fat": 16,
+     "source": "estimation"
+    },
+    {
+     "name": "Latte",
+     "aliases": [
+      "columbus latte"
+     ],
+     "portion": "1 boisson",
+     "kcal": 180,
+     "protein": 9,
+     "carbs": 18,
+     "fat": 7,
+     "source": "estimation"
+    }
+   ]
+  },
+  {
+   "restaurant": "Bagelstein",
+   "aliases": [
+    "bagelstein"
+   ],
+   "requireRestaurant": true,
+   "products": [
+    {
+     "name": "Bagel saumon fumé",
+     "aliases": [
+      "bagel saumon fumé"
+     ],
+     "portion": "1 bagel",
+     "kcal": 520,
+     "protein": 24,
+     "carbs": 58,
+     "fat": 20,
+     "source": "estimation"
+    },
+    {
+     "name": "Bagel poulet",
+     "aliases": [
+      "bagel poulet"
+     ],
+     "portion": "1 bagel",
+     "kcal": 560,
+     "protein": 30,
+     "carbs": 60,
+     "fat": 20,
+     "source": "estimation"
+    },
+    {
+     "name": "Bagel jambon fromage",
+     "aliases": [
+      "bagel jambon fromage"
+     ],
+     "portion": "1 bagel",
+     "kcal": 540,
+     "protein": 26,
+     "carbs": 58,
+     "fat": 22,
+     "source": "estimation"
+    },
+    {
+     "name": "Bagel végétarien",
+     "aliases": [
+      "bagel végétarien"
+     ],
+     "portion": "1 bagel",
+     "kcal": 480,
+     "protein": 16,
+     "carbs": 60,
+     "fat": 18,
+     "source": "estimation"
+    },
+    {
+     "name": "Cookie",
+     "aliases": [
+      "cookie"
+     ],
+     "portion": "1 pièce",
+     "kcal": 330,
+     "protein": 4,
+     "carbs": 43,
+     "fat": 16,
+     "source": "estimation"
+    }
+   ]
+  },
+  {
+   "restaurant": "Popeyes",
+   "aliases": [
+    "popeyes"
+   ],
+   "requireRestaurant": true,
+   "products": [
+    {
+     "name": "Chicken sandwich",
+     "aliases": [
+      "chicken sandwich"
+     ],
+     "portion": "1 sandwich",
+     "kcal": 700,
+     "protein": 30,
+     "carbs": 50,
+     "fat": 42,
+     "source": "estimation"
+    },
+    {
+     "name": "Tenders (3)",
+     "aliases": [
+      "tenders (3)"
+     ],
+     "portion": "3 pièces",
+     "kcal": 370,
+     "protein": 25,
+     "carbs": 18,
+     "fat": 22,
+     "source": "estimation"
+    },
+    {
+     "name": "Wings (5)",
+     "aliases": [
+      "wings (5)"
+     ],
+     "portion": "5 pièces",
+     "kcal": 420,
+     "protein": 28,
+     "carbs": 12,
+     "fat": 28,
+     "source": "estimation"
+    },
+    {
+     "name": "Frites",
+     "aliases": [
+      "frites"
+     ],
+     "portion": "1 portion",
+     "kcal": 330,
+     "protein": 4,
+     "carbs": 42,
+     "fat": 16,
+     "source": "estimation"
+    },
+    {
+     "name": "Coleslaw",
+     "aliases": [
+      "coleslaw"
+     ],
+     "portion": "1 portion",
+     "kcal": 150,
+     "protein": 1,
+     "carbs": 12,
+     "fat": 11,
+     "source": "estimation"
+    }
+   ]
+  },
+  {
+   "restaurant": "Taco Bell",
+   "aliases": [
+    "taco bell",
+    "tacobell"
+   ],
+   "requireRestaurant": true,
+   "products": [
+    {
+     "name": "Crunchwrap",
+     "aliases": [
+      "crunchwrap"
+     ],
+     "portion": "1 pièce",
+     "kcal": 530,
+     "protein": 18,
+     "carbs": 60,
+     "fat": 24,
+     "source": "estimation"
+    },
+    {
+     "name": "Burrito",
+     "aliases": [
+      "burrito"
+     ],
+     "portion": "1 pièce",
+     "kcal": 450,
+     "protein": 18,
+     "carbs": 56,
+     "fat": 16,
+     "source": "estimation"
+    },
+    {
+     "name": "Taco croustillant",
+     "aliases": [
+      "taco croustillant"
+     ],
+     "portion": "1 pièce",
+     "kcal": 170,
+     "protein": 8,
+     "carbs": 14,
+     "fat": 9,
+     "source": "estimation"
+    },
+    {
+     "name": "Quesadilla poulet",
+     "aliases": [
+      "quesadilla poulet"
+     ],
+     "portion": "1 pièce",
+     "kcal": 510,
+     "protein": 26,
+     "carbs": 40,
+     "fat": 27,
+     "source": "estimation"
+    },
+    {
+     "name": "Nachos sauce fromage",
+     "aliases": [
+      "nachos sauce fromage"
+     ],
+     "portion": "1 portion",
+     "kcal": 330,
+     "protein": 5,
+     "carbs": 35,
+     "fat": 19,
+     "source": "estimation"
+    }
+   ]
+  },
+  {
+   "restaurant": "Dunkin'",
+   "aliases": [
+    "dunkin",
+    "dunkin donuts"
+   ],
+   "requireRestaurant": true,
+   "products": [
+    {
+     "name": "Donut nature glacé",
+     "aliases": [
+      "donut nature glacé"
+     ],
+     "portion": "1 donut",
+     "kcal": 260,
+     "protein": 3,
+     "carbs": 34,
+     "fat": 12,
+     "source": "estimation"
+    },
+    {
+     "name": "Donut chocolat",
+     "aliases": [
+      "donut chocolat"
+     ],
+     "portion": "1 donut",
+     "kcal": 290,
+     "protein": 3,
+     "carbs": 36,
+     "fat": 15,
+     "source": "estimation"
+    },
+    {
+     "name": "Muffin chocolat",
+     "aliases": [
+      "muffin chocolat"
+     ],
+     "portion": "1 muffin",
+     "kcal": 420,
+     "protein": 6,
+     "carbs": 52,
+     "fat": 21,
+     "source": "estimation"
+    },
+    {
+     "name": "Bagel cream cheese",
+     "aliases": [
+      "bagel cream cheese"
+     ],
+     "portion": "1 bagel",
+     "kcal": 380,
+     "protein": 12,
+     "carbs": 56,
+     "fat": 12,
+     "source": "estimation"
+    },
+    {
+     "name": "Latte",
+     "aliases": [
+      "latte"
+     ],
+     "portion": "1 grande",
+     "kcal": 150,
+     "protein": 8,
+     "carbs": 12,
+     "fat": 8,
+     "source": "estimation"
+    }
+   ]
+  },
+  {
+   "restaurant": "Krispy Kreme",
+   "aliases": [
+    "krispy kreme",
+    "krispy"
+   ],
+   "requireRestaurant": true,
+   "products": [
+    {
+     "name": "Original Glazed",
+     "aliases": [
+      "original glazed"
+     ],
+     "portion": "1 donut",
+     "kcal": 190,
+     "protein": 2,
+     "carbs": 22,
+     "fat": 11,
+     "source": "estimation"
+    },
+    {
+     "name": "Donut chocolat",
+     "aliases": [
+      "donut chocolat"
+     ],
+     "portion": "1 donut",
+     "kcal": 260,
+     "protein": 3,
+     "carbs": 31,
+     "fat": 14,
+     "source": "estimation"
+    },
+    {
+     "name": "Donut fourré",
+     "aliases": [
+      "donut fourré"
+     ],
+     "portion": "1 donut",
+     "kcal": 330,
+     "protein": 4,
+     "carbs": 37,
+     "fat": 18,
+     "source": "estimation"
+    }
+   ]
+  },
+  {
+   "restaurant": "Tim Hortons",
+   "aliases": [
+    "tim hortons",
+    "tim horton"
+   ],
+   "requireRestaurant": true,
+   "products": [
+    {
+     "name": "Timbit (x3)",
+     "aliases": [
+      "timbit (x3)"
+     ],
+     "portion": "3 pièces",
+     "kcal": 190,
+     "protein": 2,
+     "carbs": 24,
+     "fat": 9,
+     "source": "estimation"
+    },
+    {
+     "name": "Donut miel",
+     "aliases": [
+      "donut miel"
+     ],
+     "portion": "1 donut",
+     "kcal": 260,
+     "protein": 3,
+     "carbs": 32,
+     "fat": 13,
+     "source": "estimation"
+    },
+    {
+     "name": "Sandwich petit-déjeuner",
+     "aliases": [
+      "sandwich petit-déjeuner"
+     ],
+     "portion": "1 sandwich",
+     "kcal": 420,
+     "protein": 19,
+     "carbs": 35,
+     "fat": 22,
+     "source": "estimation"
+    },
+    {
+     "name": "Café filtre",
+     "aliases": [
+      "café filtre"
+     ],
+     "portion": "1 moyen",
+     "kcal": 5,
+     "protein": 0,
+     "carbs": 1,
+     "fat": 0,
+     "source": "estimation"
+    }
+   ]
+  },
+  {
+   "restaurant": "Hippopotamus",
+   "aliases": [
+    "hippopotamus",
+    "hippo"
+   ],
+   "requireRestaurant": true,
+   "products": [
+    {
+     "name": "Burger Hippo",
+     "aliases": [
+      "burger hippo"
+     ],
+     "portion": "1 burger",
+     "kcal": 950,
+     "protein": 45,
+     "carbs": 60,
+     "fat": 58,
+     "source": "estimation"
+    },
+    {
+     "name": "Steak frites (entrecôte)",
+     "aliases": [
+      "steak frites (entrecôte)"
+     ],
+     "portion": "1 plat",
+     "kcal": 900,
+     "protein": 50,
+     "carbs": 55,
+     "fat": 55,
+     "source": "estimation"
+    },
+    {
+     "name": "Cheeseburger",
+     "aliases": [
+      "cheeseburger"
+     ],
+     "portion": "1 burger",
+     "kcal": 850,
+     "protein": 40,
+     "carbs": 55,
+     "fat": 50,
+     "source": "estimation"
+    },
+    {
+     "name": "Salade César",
+     "aliases": [
+      "salade césar"
+     ],
+     "portion": "1 salade",
+     "kcal": 650,
+     "protein": 35,
+     "carbs": 30,
+     "fat": 45,
+     "source": "estimation"
+    },
+    {
+     "name": "Tartare de bœuf frites",
+     "aliases": [
+      "tartare de bœuf frites"
+     ],
+     "portion": "1 plat",
+     "kcal": 850,
+     "protein": 40,
+     "carbs": 60,
+     "fat": 48,
+     "source": "estimation"
+    },
+    {
+     "name": "Fondant au chocolat",
+     "aliases": [
+      "fondant au chocolat"
+     ],
+     "portion": "1 dessert",
+     "kcal": 520,
+     "protein": 6,
+     "carbs": 55,
+     "fat": 30,
+     "source": "estimation"
+    }
+   ]
+  },
+  {
+   "restaurant": "Léon de Bruxelles",
+   "aliases": [
+    "leon de bruxelles",
+    "leon"
+   ],
+   "requireRestaurant": true,
+   "products": [
+    {
+     "name": "Moules marinières",
+     "aliases": [
+      "moules marinières"
+     ],
+     "portion": "1 pot",
+     "kcal": 450,
+     "protein": 40,
+     "carbs": 15,
+     "fat": 25,
+     "source": "estimation"
+    },
+    {
+     "name": "Moules frites",
+     "aliases": [
+      "moules frites"
+     ],
+     "portion": "1 plat",
+     "kcal": 950,
+     "protein": 45,
+     "carbs": 85,
+     "fat": 45,
+     "source": "estimation"
+    },
+    {
+     "name": "Salade de saumon",
+     "aliases": [
+      "salade de saumon"
+     ],
+     "portion": "1 salade",
+     "kcal": 550,
+     "protein": 28,
+     "carbs": 20,
+     "fat": 40,
+     "source": "estimation"
+    },
+    {
+     "name": "Fish and chips",
+     "aliases": [
+      "fish and chips"
+     ],
+     "portion": "1 plat",
+     "kcal": 900,
+     "protein": 38,
+     "carbs": 80,
+     "fat": 48,
+     "source": "estimation"
+    },
+    {
+     "name": "Crème brûlée",
+     "aliases": [
+      "crème brûlée"
+     ],
+     "portion": "1 dessert",
+     "kcal": 320,
+     "protein": 5,
+     "carbs": 28,
+     "fat": 21,
+     "source": "estimation"
+    }
+   ]
+  },
+  {
+   "restaurant": "Flunch",
+   "aliases": [
+    "flunch"
+   ],
+   "requireRestaurant": true,
+   "products": [
+    {
+     "name": "Pilon de poulet frites",
+     "aliases": [
+      "pilon de poulet frites"
+     ],
+     "portion": "1 plat",
+     "kcal": 750,
+     "protein": 35,
+     "carbs": 60,
+     "fat": 40,
+     "source": "estimation"
+    },
+    {
+     "name": "Steak haché frites",
+     "aliases": [
+      "steak haché frites"
+     ],
+     "portion": "1 plat",
+     "kcal": 800,
+     "protein": 35,
+     "carbs": 65,
+     "fat": 45,
+     "source": "estimation"
+    },
+    {
+     "name": "Poisson pané frites",
+     "aliases": [
+      "poisson pané frites"
+     ],
+     "portion": "1 plat",
+     "kcal": 750,
+     "protein": 28,
+     "carbs": 80,
+     "fat": 35,
+     "source": "estimation"
+    },
+    {
+     "name": "Salade composée",
+     "aliases": [
+      "salade composée"
+     ],
+     "portion": "1 assiette",
+     "kcal": 350,
+     "protein": 15,
+     "carbs": 20,
+     "fat": 22,
+     "source": "estimation"
+    },
+    {
+     "name": "Tarte aux pommes",
+     "aliases": [
+      "tarte aux pommes"
+     ],
+     "portion": "1 part",
+     "kcal": 280,
+     "protein": 3,
+     "carbs": 40,
+     "fat": 12,
+     "source": "estimation"
+    }
+   ]
+  },
+  {
+   "restaurant": "La Boucherie",
+   "aliases": [
+    "la boucherie",
+    "boucherie"
+   ],
+   "requireRestaurant": true,
+   "products": [
+    {
+     "name": "Entrecôte frites",
+     "aliases": [
+      "entrecôte frites"
+     ],
+     "portion": "1 plat",
+     "kcal": 950,
+     "protein": 55,
+     "carbs": 55,
+     "fat": 58,
+     "source": "estimation"
+    },
+    {
+     "name": "Burger boucher",
+     "aliases": [
+      "burger boucher"
+     ],
+     "portion": "1 burger",
+     "kcal": 900,
+     "protein": 42,
+     "carbs": 55,
+     "fat": 55,
+     "source": "estimation"
+    },
+    {
+     "name": "Tartare de bœuf",
+     "aliases": [
+      "tartare de bœuf"
+     ],
+     "portion": "1 plat",
+     "kcal": 700,
+     "protein": 38,
+     "carbs": 45,
+     "fat": 40,
+     "source": "estimation"
+    },
+    {
+     "name": "Salade de chèvre chaud",
+     "aliases": [
+      "salade de chèvre chaud"
+     ],
+     "portion": "1 salade",
+     "kcal": 650,
+     "protein": 22,
+     "carbs": 30,
+     "fat": 48,
+     "source": "estimation"
+    },
+    {
+     "name": "Moelleux chocolat",
+     "aliases": [
+      "moelleux chocolat"
+     ],
+     "portion": "1 dessert",
+     "kcal": 500,
+     "protein": 6,
+     "carbs": 55,
+     "fat": 28,
+     "source": "estimation"
+    }
+   ]
+  },
+  {
+   "restaurant": "Courtepaille",
+   "aliases": [
+    "courtepaille"
+   ],
+   "requireRestaurant": true,
+   "products": [
+    {
+     "name": "Entrecôte grillée frites",
+     "aliases": [
+      "entrecôte grillée frites"
+     ],
+     "portion": "1 plat",
+     "kcal": 950,
+     "protein": 52,
+     "carbs": 60,
+     "fat": 55,
+     "source": "estimation"
+    },
+    {
+     "name": "Brochette de poulet",
+     "aliases": [
+      "brochette de poulet"
+     ],
+     "portion": "1 plat",
+     "kcal": 650,
+     "protein": 45,
+     "carbs": 50,
+     "fat": 28,
+     "source": "estimation"
+    },
+    {
+     "name": "Salade grillades",
+     "aliases": [
+      "salade grillades"
+     ],
+     "portion": "1 salade",
+     "kcal": 550,
+     "protein": 30,
+     "carbs": 22,
+     "fat": 38,
+     "source": "estimation"
+    },
+    {
+     "name": "Crème brûlée",
+     "aliases": [
+      "crème brûlée"
+     ],
+     "portion": "1 dessert",
+     "kcal": 330,
+     "protein": 5,
+     "carbs": 26,
+     "fat": 22,
+     "source": "estimation"
+    }
+   ]
+  },
+  {
+   "restaurant": "Del Arte",
+   "aliases": [
+    "del arte",
+    "delarte"
+   ],
+   "requireRestaurant": true,
+   "products": [
+    {
+     "name": "Pâtes carbonara",
+     "aliases": [
+      "pâtes carbonara"
+     ],
+     "portion": "1 assiette",
+     "kcal": 900,
+     "protein": 32,
+     "carbs": 95,
+     "fat": 40,
+     "source": "estimation"
+    },
+    {
+     "name": "Lasagnes bolognaise",
+     "aliases": [
+      "lasagnes bolognaise"
+     ],
+     "portion": "1 assiette",
+     "kcal": 850,
+     "protein": 38,
+     "carbs": 70,
+     "fat": 45,
+     "source": "estimation"
+    },
+    {
+     "name": "Pizza reine",
+     "aliases": [
+      "pizza reine"
+     ],
+     "portion": "1 pizza",
+     "kcal": 850,
+     "protein": 38,
+     "carbs": 90,
+     "fat": 35,
+     "source": "estimation"
+    },
+    {
+     "name": "Pizza 4 fromages",
+     "aliases": [
+      "pizza 4 fromages"
+     ],
+     "portion": "1 pizza",
+     "kcal": 950,
+     "protein": 42,
+     "carbs": 90,
+     "fat": 48,
+     "source": "estimation"
+    },
+    {
+     "name": "Tiramisu",
+     "aliases": [
+      "tiramisu"
+     ],
+     "portion": "1 dessert",
+     "kcal": 450,
+     "protein": 7,
+     "carbs": 45,
+     "fat": 26,
+     "source": "estimation"
+    }
+   ]
+  },
+  {
+   "restaurant": "Pizza Pino",
+   "aliases": [
+    "pizza pino"
+   ],
+   "requireRestaurant": true,
+   "products": [
+    {
+     "name": "Pizza reine",
+     "aliases": [
+      "pizza reine"
+     ],
+     "portion": "1 pizza",
+     "kcal": 850,
+     "protein": 38,
+     "carbs": 95,
+     "fat": 32,
+     "source": "estimation"
+    },
+    {
+     "name": "Pizza 4 fromages",
+     "aliases": [
+      "pizza 4 fromages"
+     ],
+     "portion": "1 pizza",
+     "kcal": 950,
+     "protein": 42,
+     "carbs": 95,
+     "fat": 45,
+     "source": "estimation"
+    },
+    {
+     "name": "Pizza chorizo",
+     "aliases": [
+      "pizza chorizo"
+     ],
+     "portion": "1 pizza",
+     "kcal": 900,
+     "protein": 36,
+     "carbs": 95,
+     "fat": 40,
+     "source": "estimation"
+    },
+    {
+     "name": "Pizza végétarienne",
+     "aliases": [
+      "pizza végétarienne"
+     ],
+     "portion": "1 pizza",
+     "kcal": 780,
+     "protein": 30,
+     "carbs": 100,
+     "fat": 28,
+     "source": "estimation"
+    }
+   ]
+  },
+  {
+   "restaurant": "Speed Rabbit Pizza",
+   "aliases": [
+    "speed rabbit",
+    "speed rabbit pizza"
+   ],
+   "requireRestaurant": true,
+   "products": [
+    {
+     "name": "Pizza reine",
+     "aliases": [
+      "pizza reine"
+     ],
+     "portion": "1 pizza",
+     "kcal": 850,
+     "protein": 38,
+     "carbs": 95,
+     "fat": 32,
+     "source": "estimation"
+    },
+    {
+     "name": "Pizza 4 fromages",
+     "aliases": [
+      "pizza 4 fromages"
+     ],
+     "portion": "1 pizza",
+     "kcal": 950,
+     "protein": 42,
+     "carbs": 95,
+     "fat": 45,
+     "source": "estimation"
+    },
+    {
+     "name": "Pizza pepperoni",
+     "aliases": [
+      "pizza pepperoni"
+     ],
+     "portion": "1 pizza",
+     "kcal": 900,
+     "protein": 38,
+     "carbs": 95,
+     "fat": 40,
+     "source": "estimation"
+    },
+    {
+     "name": "Pizza végétarienne",
+     "aliases": [
+      "pizza végétarienne"
+     ],
+     "portion": "1 pizza",
+     "kcal": 780,
+     "protein": 30,
+     "carbs": 100,
+     "fat": 28,
+     "source": "estimation"
+    }
+   ]
+  },
+  {
+   "restaurant": "Planet Sushi",
+   "aliases": [
+    "planet sushi"
+   ],
+   "requireRestaurant": true,
+   "products": [
+    {
+     "name": "Plateau 12 pièces",
+     "aliases": [
+      "plateau 12 pièces"
+     ],
+     "portion": "12 pièces",
+     "kcal": 480,
+     "protein": 22,
+     "carbs": 80,
+     "fat": 8,
+     "source": "estimation"
+    },
+    {
+     "name": "California saumon avocat (6)",
+     "aliases": [
+      "california saumon avocat (6)"
+     ],
+     "portion": "6 pièces",
+     "kcal": 270,
+     "protein": 8,
+     "carbs": 45,
+     "fat": 6,
+     "source": "estimation"
+    },
+    {
+     "name": "Maki saumon (6)",
+     "aliases": [
+      "maki saumon (6)"
+     ],
+     "portion": "6 pièces",
+     "kcal": 210,
+     "protein": 9,
+     "carbs": 38,
+     "fat": 2,
+     "source": "estimation"
+    },
+    {
+     "name": "Sashimi saumon (5)",
+     "aliases": [
+      "sashimi saumon (5)"
+     ],
+     "portion": "5 pièces",
+     "kcal": 150,
+     "protein": 22,
+     "carbs": 0,
+     "fat": 7,
+     "source": "estimation"
+    },
+    {
+     "name": "Edamame",
+     "aliases": [
+      "edamame"
+     ],
+     "portion": "1 portion",
+     "kcal": 120,
+     "protein": 11,
+     "carbs": 9,
+     "fat": 5,
+     "source": "estimation"
+    }
+   ]
+  },
+  {
+   "restaurant": "Sushi Daily",
+   "aliases": [
+    "sushi daily"
+   ],
+   "requireRestaurant": true,
+   "products": [
+    {
+     "name": "Plateau 10 pièces",
+     "aliases": [
+      "plateau 10 pièces"
+     ],
+     "portion": "10 pièces",
+     "kcal": 420,
+     "protein": 18,
+     "carbs": 70,
+     "fat": 7,
+     "source": "estimation"
+    },
+    {
+     "name": "California saumon (6)",
+     "aliases": [
+      "california saumon (6)"
+     ],
+     "portion": "6 pièces",
+     "kcal": 260,
+     "protein": 8,
+     "carbs": 44,
+     "fat": 6,
+     "source": "estimation"
+    },
+    {
+     "name": "Maki thon (6)",
+     "aliases": [
+      "maki thon (6)"
+     ],
+     "portion": "6 pièces",
+     "kcal": 200,
+     "protein": 9,
+     "carbs": 36,
+     "fat": 2,
+     "source": "estimation"
+    },
+    {
+     "name": "Brochette poulet yakitori",
+     "aliases": [
+      "brochette poulet yakitori"
+     ],
+     "portion": "1 brochette",
+     "kcal": 130,
+     "protein": 12,
+     "carbs": 8,
+     "fat": 5,
+     "source": "estimation"
+    }
+   ]
+  },
+  {
+   "restaurant": "Basilic & Co",
+   "aliases": [
+    "basilic",
+    "basilic and co"
+   ],
+   "requireRestaurant": true,
+   "products": [
+    {
+     "name": "Pâtes carbonara",
+     "aliases": [
+      "pâtes carbonara"
+     ],
+     "portion": "1 plat",
+     "kcal": 750,
+     "protein": 28,
+     "carbs": 85,
+     "fat": 32,
+     "source": "estimation"
+    },
+    {
+     "name": "Salade de pâtes poulet",
+     "aliases": [
+      "salade de pâtes poulet"
+     ],
+     "portion": "1 salade",
+     "kcal": 550,
+     "protein": 28,
+     "carbs": 55,
+     "fat": 22,
+     "source": "estimation"
+    },
+    {
+     "name": "Panini jambon fromage",
+     "aliases": [
+      "panini jambon fromage"
+     ],
+     "portion": "1 panini",
+     "kcal": 520,
+     "protein": 24,
+     "carbs": 50,
+     "fat": 24,
+     "source": "estimation"
+    },
+    {
+     "name": "Salade César",
+     "aliases": [
+      "salade césar"
+     ],
+     "portion": "1 salade",
+     "kcal": 480,
+     "protein": 26,
+     "carbs": 22,
+     "fat": 32,
+     "source": "estimation"
+    }
+   ]
+  },
+  {
+   "restaurant": "Marie Blachère",
+   "aliases": [
+    "marie blachere",
+    "blachere"
+   ],
+   "requireRestaurant": true,
+   "products": [
+    {
+     "name": "Baguette tradition",
+     "aliases": [
+      "baguette tradition"
+     ],
+     "portion": "1 baguette",
+     "kcal": 420,
+     "protein": 14,
+     "carbs": 82,
+     "fat": 2,
+     "source": "estimation"
+    },
+    {
+     "name": "Sandwich jambon beurre",
+     "aliases": [
+      "sandwich jambon beurre"
+     ],
+     "portion": "1 sandwich",
+     "kcal": 520,
+     "protein": 22,
+     "carbs": 55,
+     "fat": 22,
+     "source": "estimation"
+    },
+    {
+     "name": "Pizza individuelle",
+     "aliases": [
+      "pizza individuelle"
+     ],
+     "portion": "1 pizza",
+     "kcal": 420,
+     "protein": 15,
+     "carbs": 50,
+     "fat": 17,
+     "source": "estimation"
+    },
+    {
+     "name": "Croissant",
+     "aliases": [
+      "croissant"
+     ],
+     "portion": "1 pièce",
+     "kcal": 250,
+     "protein": 5,
+     "carbs": 28,
+     "fat": 13,
+     "source": "estimation"
+    },
+    {
+     "name": "Quiche lorraine",
+     "aliases": [
+      "quiche lorraine"
+     ],
+     "portion": "1 part",
+     "kcal": 380,
+     "protein": 13,
+     "carbs": 24,
+     "fat": 25,
+     "source": "estimation"
+    },
+    {
+     "name": "Pain au chocolat",
+     "aliases": [
+      "pain au chocolat"
+     ],
+     "portion": "1 pièce",
+     "kcal": 290,
+     "protein": 5,
+     "carbs": 32,
+     "fat": 15,
+     "source": "estimation"
+    }
+   ]
+  },
+  {
+   "restaurant": "Boulangerie Ange",
+   "aliases": [
+    "boulangerie ange"
+   ],
+   "requireRestaurant": true,
+   "products": [
+    {
+     "name": "Sandwich poulet crudités",
+     "aliases": [
+      "sandwich poulet crudités"
+     ],
+     "portion": "1 sandwich",
+     "kcal": 450,
+     "protein": 22,
+     "carbs": 48,
+     "fat": 18,
+     "source": "estimation"
+    },
+    {
+     "name": "Croissant",
+     "aliases": [
+      "croissant"
+     ],
+     "portion": "1 pièce",
+     "kcal": 250,
+     "protein": 5,
+     "carbs": 28,
+     "fat": 13,
+     "source": "estimation"
+    },
+    {
+     "name": "Pizza part",
+     "aliases": [
+      "pizza part"
+     ],
+     "portion": "1 part",
+     "kcal": 320,
+     "protein": 12,
+     "carbs": 38,
+     "fat": 13,
+     "source": "estimation"
+    },
+    {
+     "name": "Éclair chocolat",
+     "aliases": [
+      "éclair chocolat"
+     ],
+     "portion": "1 pièce",
+     "kcal": 260,
+     "protein": 6,
+     "carbs": 30,
+     "fat": 13,
+     "source": "estimation"
+    }
+   ]
+  },
+  {
+   "restaurant": "Boulangerie Jour",
+   "aliases": [
+    "boulangerie jour"
+   ],
+   "requireRestaurant": true,
+   "products": [
+    {
+     "name": "Sandwich jambon fromage",
+     "aliases": [
+      "sandwich jambon fromage"
+     ],
+     "portion": "1 sandwich",
+     "kcal": 480,
+     "protein": 22,
+     "carbs": 50,
+     "fat": 20,
+     "source": "estimation"
+    },
+    {
+     "name": "Croissant",
+     "aliases": [
+      "croissant"
+     ],
+     "portion": "1 pièce",
+     "kcal": 250,
+     "protein": 5,
+     "carbs": 28,
+     "fat": 13,
+     "source": "estimation"
+    },
+    {
+     "name": "Quiche",
+     "aliases": [
+      "quiche"
+     ],
+     "portion": "1 part",
+     "kcal": 380,
+     "protein": 13,
+     "carbs": 24,
+     "fat": 25,
+     "source": "estimation"
+    },
+    {
+     "name": "Tarte aux fruits",
+     "aliases": [
+      "tarte aux fruits"
+     ],
+     "portion": "1 part",
+     "kcal": 280,
+     "protein": 3,
+     "carbs": 40,
+     "fat": 11,
+     "source": "estimation"
+    }
+   ]
+  },
+  {
+   "restaurant": "Cojean",
+   "aliases": [
+    "cojean"
+   ],
+   "requireRestaurant": true,
+   "products": [
+    {
+     "name": "Salade poulet quinoa",
+     "aliases": [
+      "salade poulet quinoa"
+     ],
+     "portion": "1 salade",
+     "kcal": 420,
+     "protein": 28,
+     "carbs": 35,
+     "fat": 18,
+     "source": "estimation"
+    },
+    {
+     "name": "Soupe du jour",
+     "aliases": [
+      "soupe du jour"
+     ],
+     "portion": "1 bol",
+     "kcal": 160,
+     "protein": 5,
+     "carbs": 20,
+     "fat": 6,
+     "source": "estimation"
+    },
+    {
+     "name": "Wrap poulet",
+     "aliases": [
+      "wrap poulet"
+     ],
+     "portion": "1 wrap",
+     "kcal": 480,
+     "protein": 25,
+     "carbs": 45,
+     "fat": 21,
+     "source": "estimation"
+    },
+    {
+     "name": "Cookie",
+     "aliases": [
+      "cookie"
+     ],
+     "portion": "1 pièce",
+     "kcal": 330,
+     "protein": 4,
+     "carbs": 43,
+     "fat": 16,
+     "source": "estimation"
+    }
+   ]
+  },
+  {
+   "restaurant": "Class'Croute",
+   "aliases": [
+    "class croute",
+    "classcroute"
+   ],
+   "requireRestaurant": true,
+   "products": [
+    {
+     "name": "Sandwich jambon crudités",
+     "aliases": [
+      "sandwich jambon crudités"
+     ],
+     "portion": "1 sandwich",
+     "kcal": 420,
+     "protein": 20,
+     "carbs": 45,
+     "fat": 17,
+     "source": "estimation"
+    },
+    {
+     "name": "Sandwich poulet",
+     "aliases": [
+      "sandwich poulet"
+     ],
+     "portion": "1 sandwich",
+     "kcal": 480,
+     "protein": 25,
+     "carbs": 46,
+     "fat": 20,
+     "source": "estimation"
+    },
+    {
+     "name": "Salade composée",
+     "aliases": [
+      "salade composée"
+     ],
+     "portion": "1 salade",
+     "kcal": 400,
+     "protein": 18,
+     "carbs": 30,
+     "fat": 24,
+     "source": "estimation"
+    },
+    {
+     "name": "Tarte aux fruits",
+     "aliases": [
+      "tarte aux fruits"
+     ],
+     "portion": "1 part",
+     "kcal": 290,
+     "protein": 3,
+     "carbs": 40,
+     "fat": 12,
+     "source": "estimation"
+    }
+   ]
+  },
+  {
+   "restaurant": "Wendy's",
+   "aliases": [
+    "wendys",
+    "wendy"
+   ],
+   "requireRestaurant": true,
+   "products": [
+    {
+     "name": "Dave's Single",
+     "aliases": [
+      "dave's single"
+     ],
+     "portion": "1 burger",
+     "kcal": 570,
+     "protein": 30,
+     "carbs": 40,
+     "fat": 32,
+     "source": "estimation"
+    },
+    {
+     "name": "Dave's Double",
+     "aliases": [
+      "dave's double"
+     ],
+     "portion": "1 burger",
+     "kcal": 810,
+     "protein": 48,
+     "carbs": 40,
+     "fat": 48,
+     "source": "estimation"
+    },
+    {
+     "name": "Chicken nuggets (6)",
+     "aliases": [
+      "chicken nuggets (6)"
+     ],
+     "portion": "6 pièces",
+     "kcal": 280,
+     "protein": 15,
+     "carbs": 17,
+     "fat": 17,
+     "source": "estimation"
+    },
+    {
+     "name": "Frites",
+     "aliases": [
+      "frites"
+     ],
+     "portion": "1 portion",
+     "kcal": 350,
+     "protein": 4,
+     "carbs": 45,
+     "fat": 17,
+     "source": "estimation"
+    }
+   ]
+  },
+  {
+   "restaurant": "Hard Rock Café",
+   "aliases": [
+    "hard rock cafe",
+    "hard rock"
+   ],
+   "requireRestaurant": true,
+   "products": [
+    {
+     "name": "Original Legendary Burger",
+     "aliases": [
+      "original legendary burger"
+     ],
+     "portion": "1 burger",
+     "kcal": 1050,
+     "protein": 55,
+     "carbs": 65,
+     "fat": 65,
+     "source": "estimation"
+    },
+    {
+     "name": "Ribs BBQ",
+     "aliases": [
+      "ribs bbq"
+     ],
+     "portion": "1 plat",
+     "kcal": 1100,
+     "protein": 60,
+     "carbs": 60,
+     "fat": 70,
+     "source": "estimation"
+    },
+    {
+     "name": "Nachos",
+     "aliases": [
+      "nachos"
+     ],
+     "portion": "1 plat",
+     "kcal": 900,
+     "protein": 30,
+     "carbs": 80,
+     "fat": 52,
+     "source": "estimation"
+    },
+    {
+     "name": "Cheesecake",
+     "aliases": [
+      "cheesecake"
+     ],
+     "portion": "1 part",
+     "kcal": 650,
+     "protein": 8,
+     "carbs": 60,
+     "fat": 42,
+     "source": "estimation"
+    }
+   ]
+  },
+  {
+   "restaurant": "Black & White Burger",
+   "aliases": [
+    "black and white",
+    "black white burger"
+   ],
+   "requireRestaurant": true,
+   "products": [
+    {
+     "name": "Burger classique",
+     "aliases": [
+      "burger classique"
+     ],
+     "portion": "1 burger",
+     "kcal": 750,
+     "protein": 35,
+     "carbs": 50,
+     "fat": 45,
+     "source": "estimation"
+    },
+    {
+     "name": "Burger poulet",
+     "aliases": [
+      "burger poulet"
+     ],
+     "portion": "1 burger",
+     "kcal": 720,
+     "protein": 32,
+     "carbs": 58,
+     "fat": 38,
+     "source": "estimation"
+    },
+    {
+     "name": "Frites",
+     "aliases": [
+      "frites"
+     ],
+     "portion": "1 portion",
+     "kcal": 380,
+     "protein": 5,
+     "carbs": 48,
+     "fat": 18,
+     "source": "estimation"
+    }
+   ]
+  },
+  {
+   "restaurant": "Burger & Co",
+   "aliases": [
+    "burger and co",
+    "burgerandco"
+   ],
+   "requireRestaurant": true,
+   "products": [
+    {
+     "name": "Cheeseburger",
+     "aliases": [
+      "cheeseburger"
+     ],
+     "portion": "1 burger",
+     "kcal": 650,
+     "protein": 32,
+     "carbs": 45,
+     "fat": 38,
+     "source": "estimation"
+    },
+    {
+     "name": "Burger poulet croustillant",
+     "aliases": [
+      "burger poulet croustillant"
+     ],
+     "portion": "1 burger",
+     "kcal": 700,
+     "protein": 30,
+     "carbs": 55,
+     "fat": 40,
+     "source": "estimation"
+    },
+    {
+     "name": "Frites",
+     "aliases": [
+      "frites"
+     ],
+     "portion": "1 portion",
+     "kcal": 380,
+     "protein": 5,
+     "carbs": 48,
+     "fat": 18,
+     "source": "estimation"
+    }
+   ]
+  },
+  {
+   "restaurant": "Tacos de Lyon",
+   "aliases": [
+    "tacos de lyon"
+   ],
+   "requireRestaurant": true,
+   "products": [
+    {
+     "name": "Tacos 1 viande",
+     "aliases": [
+      "tacos 1 viande"
+     ],
+     "portion": "1 tacos",
+     "kcal": 780,
+     "protein": 34,
+     "carbs": 75,
+     "fat": 36,
+     "source": "estimation"
+    },
+    {
+     "name": "Tacos 2 viandes",
+     "aliases": [
+      "tacos 2 viandes"
+     ],
+     "portion": "1 tacos",
+     "kcal": 900,
+     "protein": 45,
+     "carbs": 75,
+     "fat": 45,
+     "source": "estimation"
+    },
+    {
+     "name": "Tacos 3 viandes",
+     "aliases": [
+      "tacos 3 viandes"
+     ],
+     "portion": "1 tacos",
+     "kcal": 1020,
+     "protein": 58,
+     "carbs": 75,
+     "fat": 52,
+     "source": "estimation"
+    }
+   ]
+  },
+  {
+   "restaurant": "Cocci Market",
+   "aliases": [
+    "cocci market",
+    "coccimarket"
+   ],
+   "requireRestaurant": true,
+   "products": [
+    {
+     "name": "Sandwich poulet crudités",
+     "aliases": [
+      "sandwich poulet crudités"
+     ],
+     "portion": "1 sandwich",
+     "kcal": 420,
+     "protein": 22,
+     "carbs": 45,
+     "fat": 16,
+     "source": "estimation"
+    },
+    {
+     "name": "Wrap poulet",
+     "aliases": [
+      "wrap poulet"
+     ],
+     "portion": "1 wrap",
+     "kcal": 470,
+     "protein": 24,
+     "carbs": 45,
+     "fat": 20,
+     "source": "estimation"
+    },
+    {
+     "name": "Salade poulet",
+     "aliases": [
+      "salade poulet"
+     ],
+     "portion": "1 salade",
+     "kcal": 350,
+     "protein": 24,
+     "carbs": 15,
+     "fat": 20,
+     "source": "estimation"
+    },
+    {
+     "name": "Muffin",
+     "aliases": [
+      "muffin"
+     ],
+     "portion": "1 pièce",
+     "kcal": 380,
+     "protein": 5,
+     "carbs": 48,
+     "fat": 18,
+     "source": "estimation"
+    }
+   ]
+  },
+  {
+   "restaurant": "Memphis Coffee",
+   "aliases": [
+    "memphis coffee",
+    "memphis"
+   ],
+   "requireRestaurant": true,
+   "products": [
+    {
+     "name": "Cheeseburger",
+     "aliases": [
+      "cheeseburger"
+     ],
+     "portion": "1 burger",
+     "kcal": 900,
+     "protein": 42,
+     "carbs": 60,
+     "fat": 55,
+     "source": "estimation"
+    },
+    {
+     "name": "Pancakes sirop",
+     "aliases": [
+      "pancakes sirop"
+     ],
+     "portion": "1 portion",
+     "kcal": 650,
+     "protein": 12,
+     "carbs": 95,
+     "fat": 24,
+     "source": "estimation"
+    },
+    {
+     "name": "Club sandwich",
+     "aliases": [
+      "club sandwich"
+     ],
+     "portion": "1 sandwich",
+     "kcal": 800,
+     "protein": 38,
+     "carbs": 65,
+     "fat": 42,
+     "source": "estimation"
+    },
+    {
+     "name": "Brownie glace",
+     "aliases": [
+      "brownie glace"
+     ],
+     "portion": "1 dessert",
+     "kcal": 650,
+     "protein": 7,
+     "carbs": 75,
+     "fat": 35,
+     "source": "estimation"
+    }
+   ]
+  },
+  {
+   "restaurant": "Le Pain Quotidien",
+   "aliases": [
+    "pain quotidien",
+    "le pain quotidien"
+   ],
+   "requireRestaurant": true,
+   "products": [
+    {
+     "name": "Tartine saumon fumé",
+     "aliases": [
+      "tartine saumon fumé"
+     ],
+     "portion": "1 tartine",
+     "kcal": 420,
+     "protein": 22,
+     "carbs": 35,
+     "fat": 20,
+     "source": "estimation"
+    },
+    {
+     "name": "Tartine avocat",
+     "aliases": [
+      "tartine avocat"
+     ],
+     "portion": "1 tartine",
+     "kcal": 380,
+     "protein": 8,
+     "carbs": 36,
+     "fat": 22,
+     "source": "estimation"
+    },
+    {
+     "name": "Granola yaourt",
+     "aliases": [
+      "granola yaourt"
+     ],
+     "portion": "1 bol",
+     "kcal": 380,
+     "protein": 10,
+     "carbs": 52,
+     "fat": 14,
+     "source": "estimation"
+    },
+    {
+     "name": "Croissant",
+     "aliases": [
+      "croissant"
+     ],
+     "portion": "1 pièce",
+     "kcal": 270,
+     "protein": 5,
+     "carbs": 30,
+     "fat": 14,
+     "source": "estimation"
+    }
+   ]
+  },
+  {
+   "restaurant": "Sbarro",
+   "aliases": [
+    "sbarro"
+   ],
+   "requireRestaurant": true,
+   "products": [
+    {
+     "name": "Part de pizza pepperoni",
+     "aliases": [
+      "part de pizza pepperoni"
+     ],
+     "portion": "1 part",
+     "kcal": 330,
+     "protein": 14,
+     "carbs": 36,
+     "fat": 14,
+     "source": "estimation"
+    },
+    {
+     "name": "Part de pizza 4 fromages",
+     "aliases": [
+      "part de pizza 4 fromages"
+     ],
+     "portion": "1 part",
+     "kcal": 350,
+     "protein": 16,
+     "carbs": 34,
+     "fat": 16,
+     "source": "estimation"
+    },
+    {
+     "name": "Pâtes bolognaise",
+     "aliases": [
+      "pâtes bolognaise"
+     ],
+     "portion": "1 assiette",
+     "kcal": 750,
+     "protein": 30,
+     "carbs": 90,
+     "fat": 28,
+     "source": "estimation"
+    }
+   ]
+  },
+  {
+   "restaurant": "Mamie Tacos",
+   "aliases": [
+    "mamie tacos"
+   ],
+   "requireRestaurant": true,
+   "products": [
+    {
+     "name": "Tacos poulet",
+     "aliases": [
+      "tacos poulet"
+     ],
+     "portion": "1 tacos",
+     "kcal": 850,
+     "protein": 40,
+     "carbs": 80,
+     "fat": 40,
+     "source": "estimation"
+    },
+    {
+     "name": "Tacos mixte",
+     "aliases": [
+      "tacos mixte"
+     ],
+     "portion": "1 tacos",
+     "kcal": 950,
+     "protein": 48,
+     "carbs": 80,
+     "fat": 46,
+     "source": "estimation"
+    }
+   ]
+  },
+  {
+   "restaurant": "Crêperie (galette)",
+   "aliases": [
+    "creperie",
+    "galette complete"
+   ],
+   "requireRestaurant": true,
+   "products": [
+    {
+     "name": "Galette complète",
+     "aliases": [
+      "galette complète"
+     ],
+     "portion": "1 galette",
+     "kcal": 470,
+     "protein": 24,
+     "carbs": 38,
+     "fat": 24,
+     "source": "estimation"
+    },
+    {
+     "name": "Galette saucisse",
+     "aliases": [
+      "galette saucisse"
+     ],
+     "portion": "1 galette",
+     "kcal": 520,
+     "protein": 22,
+     "carbs": 40,
+     "fat": 30,
+     "source": "estimation"
+    },
+    {
+     "name": "Crêpe sucre",
+     "aliases": [
+      "crêpe sucre"
+     ],
+     "portion": "1 crêpe",
+     "kcal": 230,
+     "protein": 6,
+     "carbs": 36,
+     "fat": 7,
+     "source": "estimation"
+    },
+    {
+     "name": "Crêpe Nutella",
+     "aliases": [
+      "crêpe nutella"
+     ],
+     "portion": "1 crêpe",
+     "kcal": 340,
+     "protein": 6,
+     "carbs": 45,
+     "fat": 15,
+     "source": "estimation"
+    },
+    {
+     "name": "Crêpe caramel beurre salé",
+     "aliases": [
+      "crêpe caramel beurre salé"
+     ],
+     "portion": "1 crêpe",
+     "kcal": 330,
+     "protein": 6,
+     "carbs": 46,
+     "fat": 13,
+     "source": "estimation"
+    }
+   ]
+  },
+  {
+   "restaurant": "Kebab (grec)",
+   "aliases": [
+    "kebab",
+    "grec",
+    "kebab frites"
+   ],
+   "requireRestaurant": true,
+   "products": [
+    {
+     "name": "Sandwich kebab",
+     "aliases": [
+      "sandwich kebab"
+     ],
+     "portion": "1 sandwich",
+     "kcal": 700,
+     "protein": 32,
+     "carbs": 70,
+     "fat": 32,
+     "source": "estimation"
+    },
+    {
+     "name": "Assiette kebab frites",
+     "aliases": [
+      "assiette kebab frites"
+     ],
+     "portion": "1 assiette",
+     "kcal": 950,
+     "protein": 42,
+     "carbs": 85,
+     "fat": 48,
+     "source": "estimation"
+    },
+    {
+     "name": "Tacos kebab",
+     "aliases": [
+      "tacos kebab"
+     ],
+     "portion": "1 tacos",
+     "kcal": 900,
+     "protein": 40,
+     "carbs": 80,
+     "fat": 45,
+     "source": "estimation"
+    },
+    {
+     "name": "Durum",
+     "aliases": [
+      "durum"
+     ],
+     "portion": "1 durum",
+     "kcal": 650,
+     "protein": 30,
+     "carbs": 65,
+     "fat": 30,
+     "source": "estimation"
+    },
+    {
+     "name": "Falafel sandwich",
+     "aliases": [
+      "falafel sandwich"
+     ],
+     "portion": "1 sandwich",
+     "kcal": 620,
+     "protein": 18,
+     "carbs": 75,
+     "fat": 26,
+     "source": "estimation"
+    }
+   ]
+  },
+  {
+   "restaurant": "Boulangerie (classique)",
+   "aliases": [
+    "boulangerie"
+   ],
+   "requireRestaurant": true,
+   "products": [
+    {
+     "name": "Baguette tradition (1/4)",
+     "aliases": [
+      "baguette tradition (1/4)"
+     ],
+     "portion": "1/4 baguette",
+     "kcal": 110,
+     "protein": 4,
+     "carbs": 21,
+     "fat": 0.5,
+     "source": "estimation"
+    },
+    {
+     "name": "Croissant",
+     "aliases": [
+      "croissant"
+     ],
+     "portion": "1 pièce",
+     "kcal": 250,
+     "protein": 5,
+     "carbs": 28,
+     "fat": 13,
+     "source": "estimation"
+    },
+    {
+     "name": "Pain au chocolat",
+     "aliases": [
+      "pain au chocolat"
+     ],
+     "portion": "1 pièce",
+     "kcal": 290,
+     "protein": 5,
+     "carbs": 32,
+     "fat": 15,
+     "source": "estimation"
+    },
+    {
+     "name": "Sandwich jambon beurre",
+     "aliases": [
+      "sandwich jambon beurre"
+     ],
+     "portion": "1 sandwich",
+     "kcal": 500,
+     "protein": 20,
+     "carbs": 55,
+     "fat": 22,
+     "source": "estimation"
+    },
+    {
+     "name": "Éclair chocolat",
+     "aliases": [
+      "éclair chocolat"
+     ],
+     "portion": "1 pièce",
+     "kcal": 260,
+     "protein": 6,
+     "carbs": 30,
+     "fat": 13,
+     "source": "estimation"
+    },
+    {
+     "name": "Quiche lorraine",
+     "aliases": [
+      "quiche lorraine"
+     ],
+     "portion": "1 part",
+     "kcal": 380,
+     "protein": 13,
+     "carbs": 24,
+     "fat": 25,
+     "source": "estimation"
+    }
+   ]
+  },
+  {
+   "restaurant": "Asiatique / Traiteur",
+   "aliases": [
+    "traiteur asiatique",
+    "wok"
+   ],
+   "requireRestaurant": true,
+   "products": [
+    {
+     "name": "Riz cantonais",
+     "aliases": [
+      "riz cantonais"
+     ],
+     "portion": "1 assiette",
+     "kcal": 650,
+     "protein": 22,
+     "carbs": 85,
+     "fat": 22,
+     "source": "estimation"
+    },
+    {
+     "name": "Nems poulet (x4)",
+     "aliases": [
+      "nems poulet (x4)"
+     ],
+     "portion": "4 pièces",
+     "kcal": 320,
+     "protein": 12,
+     "carbs": 32,
+     "fat": 15,
+     "source": "estimation"
+    },
+    {
+     "name": "Poulet aigre-doux riz",
+     "aliases": [
+      "poulet aigre-doux riz"
+     ],
+     "portion": "1 assiette",
+     "kcal": 750,
+     "protein": 30,
+     "carbs": 100,
+     "fat": 25,
+     "source": "estimation"
+    },
+    {
+     "name": "Nouilles sautées poulet",
+     "aliases": [
+      "nouilles sautées poulet"
+     ],
+     "portion": "1 assiette",
+     "kcal": 700,
+     "protein": 28,
+     "carbs": 90,
+     "fat": 24,
+     "source": "estimation"
+    },
+    {
+     "name": "Bo bun",
+     "aliases": [
+      "bo bun"
+     ],
+     "portion": "1 bol",
+     "kcal": 650,
+     "protein": 28,
+     "carbs": 75,
+     "fat": 24,
+     "source": "estimation"
+    }
+   ]
+  }
+ ],
+ "nutrition_accuracy_note": "Valeurs marquées 'officiel' récupérées sur les pages nutritionnelles officielles consultées en septembre 2026; les autres produits restent des estimations et doivent être remplacés par des données officielles lorsqu'elles sont disponibles."
 }
