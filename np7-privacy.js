@@ -33,31 +33,30 @@ function sanitizeState(o){
 }
 window.np7SanitizeState=sanitizeState;
 
-/* ---------- consentement (données de santé enregistrées en ligne) ---------- */
-const consentGiven=()=>{try{return localStorage.getItem('np7_consent_v1')===CONSENT_V}catch(e){return false}};
-function paintConsent(){$$('.consentbox').forEach(el=>{el.hidden=consentGiven()})}
+/* ---------- consentement (données de santé enregistrées en ligne) ----------
+   La case est demandée à chaque création de compte ou connexion : l'accord vaut pour une personne, pas pour l'appareil.
+   Il est gardé avec l'e-mail jusqu'à ce que la preuve soit enregistrée en ligne, car le compte peut attendre
+   une confirmation par e-mail, ou le réseau tomber. */
+const CKEY='np7_consent_v1',CMSG='Pour continuer, coche la case : tu acceptes l’enregistrement en ligne de tes données de santé.';
+const session=()=>{const s=window.np7Supabase;return s&&s.client&&s.user?s:null};
+const mail=v=>String(v||'').trim().toLowerCase();
 function activeBox(){const w=$('#welcome');return(w&&!w.hidden&&!$('#obLogin').hidden)?$('#obConsent'):$('#acConsent')}
-async function recordConsent(){
-  try{localStorage.setItem('np7_consent_v1',CONSENT_V)}catch(e){}
-  paintConsent();
-  const s=window.np7Supabase;if(!s||!s.client||!s.user)return;
-  try{await s.client.from('np7_consents').upsert({user_id:s.user.id,version:CONSENT_V},{onConflict:'user_id,version',ignoreDuplicates:true})}catch(e){}
+let sending=false;
+async function sendConsent(){
+  const s=session(),c=read(CKEY);
+  if(sending||!s||!c||c.email!==mail(s.user.email))return;
+  sending=true;
+  try{const r=await s.client.from('np7_consents').upsert({user_id:s.user.id,version:c.version},{onConflict:'user_id,version',ignoreDuplicates:true});if(!r.error)localStorage.removeItem(CKEY)}catch(e){}
+  sending=false;
 }
 ['np7SignUp','np7SignIn'].forEach(name=>{
   const orig=window[name];if(typeof orig!=='function')return;
   window[name]=async function(){
-    const cb=activeBox();
-    if(!consentGiven()&&!(cb&&cb.checked)){
-      const msg='Pour continuer, coche la case : tu acceptes l’enregistrement en ligne de tes données de santé.';
-      const st=$('#accountStatus');if(st)st.textContent=msg;
-      const ob=$('#obStatus');if(ob)ob.textContent=msg;
-      return;
-    }
+    if(!activeBox().checked){[$('#accountStatus'),$('#obStatus')].forEach(e=>{e.textContent=CMSG});return}
+    try{localStorage.setItem(CKEY,JSON.stringify({email:mail($('#accountEmail').value),version:CONSENT_V}))}catch(e){}
     await orig.apply(this,arguments);
-    if(window.np7Supabase&&window.np7Supabase.user)recordConsent();
   };
 });
-paintConsent();
 
 /* ---------- export, import, effacement ---------- */
 const WKEY='np7_water_tracker_v1',PKEY='NP7_ACCOUNT_PROFILE';
@@ -107,8 +106,15 @@ $('#deleteAccBtn').onclick=async()=>{
     wipeLocal();location.reload();
   }catch(err){st.textContent='La suppression en ligne n’a pas pu aboutir. Réessaie plus tard ou écris-nous : l’adresse de contact figure dans la politique de confidentialité.'}
 };
-const who=$('#np7AccountEmail');
-function paintDelete(){const on=!!(window.np7Supabase&&window.np7Supabase.user);$('#deleteBlock').hidden=!on}
-if(who)new MutationObserver(paintDelete).observe(who,{childList:true,characterData:true,subtree:true});
-paintDelete();
+/* ---------- connexion / déconnexion ---------- */
+let wasOn=false;
+function onSession(){
+  const on=!!session();
+  $('#deleteBlock').hidden=!on;
+  $$('.consentbox').forEach(e=>{e.hidden=on;if(on!==wasOn)$('input',e).checked=false});
+  wasOn=on;
+  if(on)sendConsent();
+}
+new MutationObserver(onSession).observe($('#np7AccountEmail'),{childList:true,characterData:true,subtree:true});
+onSession();
 })();
