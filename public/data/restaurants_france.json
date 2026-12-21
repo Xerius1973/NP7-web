@@ -5426,94 +5426,143 @@
    "requireRestaurant": true,
    "products": [
     {
-     "name": "Burger poulet croustillant",
+     "name": "Poulet entier rôti",
      "aliases": [
-      "burger poulet",
-      "burger"
+      "poulet entier",
+      "poulet roti entier",
+      "un poulet"
      ],
-     "portion": "1 burger",
-     "kcal": 600,
-     "protein": 28,
-     "carbs": 55,
-     "fat": 30,
-     "source": "estimation"
+     "portion": "1 poulet (~700 g de viande avec la peau)",
+     "kcal": 1600,
+     "protein": 190,
+     "carbs": 2,
+     "fat": 95,
+     "source": "estimation (carte Master Poulet, valeurs calculées)"
     },
     {
-     "name": "Tender (à la pièce)",
+     "name": "Demi-poulet rôti",
      "aliases": [
-      "tenders",
-      "tender"
+      "demi poulet",
+      "1/2 poulet",
+      "moitie de poulet"
      ],
-     "portion": "1 pièce",
-     "kcal": 110,
-     "protein": 10,
-     "carbs": 6,
-     "fat": 5,
-     "source": "estimation"
+     "portion": "1/2 poulet (~350 g)",
+     "kcal": 800,
+     "protein": 95,
+     "carbs": 1,
+     "fat": 47,
+     "source": "estimation (carte Master Poulet, valeurs calculées)"
     },
     {
-     "name": "Wing (à la pièce)",
+     "name": "Cuisse rôtie",
      "aliases": [
-      "wings",
-      "wing",
-      "ailes de poulet"
+      "cuisse",
+      "cuisses",
+      "cuisse de poulet"
      ],
-     "portion": "1 pièce",
-     "kcal": 90,
-     "protein": 6,
-     "carbs": 3,
-     "fat": 6,
-     "source": "estimation"
+     "portion": "1 cuisse (~180 g)",
+     "kcal": 420,
+     "protein": 45,
+     "carbs": 0,
+     "fat": 27,
+     "source": "estimation (carte Master Poulet, valeurs calculées)"
     },
     {
-     "name": "Pilon de poulet frit",
+     "name": "Pilon rôti (à la pièce)",
      "aliases": [
       "pilons",
       "pilon"
      ],
-     "portion": "1 pièce",
-     "kcal": 200,
-     "protein": 14,
-     "carbs": 7,
-     "fat": 13,
-     "source": "estimation"
+     "portion": "1 pilon (~75 g)",
+     "kcal": 157,
+     "protein": 18,
+     "carbs": 0,
+     "fat": 9.3,
+     "source": "estimation (carte Master Poulet, valeurs calculées)"
     },
     {
-     "name": "Wrap poulet",
+     "name": "Pommes de terre rôties",
      "aliases": [
-      "wrap",
-      "wrap poulet"
+      "pommes de terre",
+      "pomme de terre",
+      "patates"
      ],
-     "portion": "1 wrap",
-     "kcal": 520,
-     "protein": 25,
-     "carbs": 50,
-     "fat": 24,
-     "source": "estimation"
-    },
-    {
-     "name": "Bucket (10 pièces)",
-     "aliases": [
-      "bucket"
-     ],
-     "portion": "10 pièces",
-     "kcal": 1000,
-     "protein": 80,
+     "portion": "1 portion (~250 g)",
+     "kcal": 330,
+     "protein": 6,
      "carbs": 45,
-     "fat": 55,
-     "source": "estimation"
+     "fat": 14,
+     "source": "estimation (carte Master Poulet, valeurs calculées)"
     },
     {
-     "name": "Frites",
+     "name": "Riz blanc",
      "aliases": [
-      "frites"
+      "riz blanc",
+      "riz basmati",
+      "riz"
      ],
-     "portion": "1 portion",
-     "kcal": 350,
-     "protein": 4,
-     "carbs": 45,
+     "portion": "1 portion (~250 g)",
+     "kcal": 325,
+     "protein": 7,
+     "carbs": 72,
+     "fat": 1,
+     "source": "estimation (carte Master Poulet, valeurs calculées)"
+    },
+    {
+     "name": "Riz thaï au poulet",
+     "aliases": [
+      "riz thai",
+      "riz thai poulet",
+      "riz thai au poulet"
+     ],
+     "portion": "1 barquette",
+     "kcal": 550,
+     "protein": 30,
+     "carbs": 70,
+     "fat": 16,
+     "source": "estimation (carte Master Poulet, valeurs calculées)"
+    },
+    {
+     "name": "Pâtes au poulet",
+     "aliases": [
+      "pates au poulet",
+      "pates poulet",
+      "pates"
+     ],
+     "portion": "1 barquette",
+     "kcal": 650,
+     "protein": 35,
+     "carbs": 75,
+     "fat": 23,
+     "source": "estimation (carte Master Poulet, valeurs calculées)"
+    },
+    {
+     "name": "Alloko",
+     "aliases": [
+      "alloko",
+      "bananes plantain",
+      "banane plantain"
+     ],
+     "portion": "1 portion (~200 g)",
+     "kcal": 400,
+     "protein": 2,
+     "carbs": 60,
      "fat": 17,
-     "source": "estimation"
+     "source": "estimation (carte Master Poulet, valeurs calculées)"
+    },
+    {
+     "name": "Donut de poulet",
+     "aliases": [
+      "donut poulet",
+      "donut de poulet",
+      "donuts poulet"
+     ],
+     "portion": "1 pièce",
+     "kcal": 300,
+     "protein": 18,
+     "carbs": 20,
+     "fat": 16,
+     "source": "estimation (carte Master Poulet, valeurs calculées)"
     }
    ]
   }
