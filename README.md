@@ -67,3 +67,7 @@ Les anciens workflows qui réécrivaient `index.html` à chaque push ont été s
 ## Olympien — nouvelle direction artistique
 NP7 devient **Olympien**. Palette tirée du logo (triangle et temple) : marbre `#E6E7E3`, ardoise `#7B94A9`, ardoise profonde `#3E5468`, bronze `#5A443B`, nuit de l'Olympe `#0B1118` (mode sombre) et or de la foudre `#D8B45C` (accents).
 Typographies hébergées localement dans `vendor/fonts/` (Cinzel pour les titres et le logo, Inter pour l'interface, licence SIL OFL). Nouveau logo vectoriel (`#i-olympien` dans `index.html`) et nouvelles icônes d'appli. Les clés de stockage internes (`NP7V4`…) et le format d'export (`app:'NP7'`) sont conservés pour ne perdre aucune donnée.
+
+## Base restaurants 4.2
+82 enseignes et 376 plats (`public/data/restaurants_france.json`). Ajout de 19 enseignes (Bistro Régent, Au Bureau, Poivre Rouge, La Pataterie, Fresh Burritos, Factory & Co, Waffle Factory, Amorino, Steak 'n Shake, Holly's Diner, Indiana Café, Il Ristorante, Volfoni, Big Mamma, Eat Sushi, Bchef, Pizza Cosy, Le Kiosque à Pizzas, Patàpain) et de plats chez McDonald's, Burger King, KFC, Subway, Domino's, Pizza Hut, Five Guys, Sushi Shop et PAUL. Toutes ces nouvelles valeurs sont des **estimations** à remplacer par les données officielles des enseignes.
+Un plat peut porter `"requireRestaurant": true` : il n'est reconnu que si l'enseigne est citée (frites, cookie, cheeseburger…). Le moteur ne compte plus deux fois un plat dont le nom en contient un autre (« double whopper » ≠ « whopper »).
