@@ -79,6 +79,8 @@
     <p class="tag" style="margin-bottom:16px">Sauvegarde tes repas et ton sport, et retrouve-les sur tous tes appareils.</p>
     <div class="namefield"><input id="obEmail" type="email" autocomplete="email" placeholder="Ton e-mail" aria-label="E-mail"></div>
     <div class="namefield"><input id="obPass" type="password" autocomplete="current-password" minlength="8" placeholder="Mot de passe (8 caractères min.)" aria-label="Mot de passe"></div>
+    <label class="consentbox"><input type="checkbox" id="obConsent"><span>J’accepte que mes repas, mon sport, mon poids et mon profil soient enregistrés en ligne. Ce sont des données de santé.</span></label>
+    <p class="privacylink"><a href="confidentialite.html" target="_blank" rel="noopener">Lire la politique de confidentialité</a></p>
     <div id="obStatus" class="small" role="status" aria-live="polite" style="color:#fff;min-height:20px;text-align:center;margin-bottom:10px;text-shadow:0 1px 8px rgba(0,0,0,.5)"></div>
     <button class="btn yellow" id="obSignUp" type="button">Créer mon compte</button>
     <button class="btn ghost" id="obSignIn" type="button" style="color:#fff;border-color:rgba(255,255,255,.45);margin-top:10px">J’ai déjà un compte</button>
@@ -405,6 +407,8 @@
         <div class="field wide"><label for="accountEmail">E-mail</label><input id="accountEmail" type="email" autocomplete="email" placeholder="ton@email.com"></div>
         <div class="field wide"><label for="accountPassword">Mot de passe</label><input id="accountPassword" type="password" autocomplete="current-password" minlength="8" placeholder="8 caractères minimum"></div>
       </div>
+      <label class="consentbox"><input type="checkbox" id="acConsent"><span>J’accepte que mes repas, mon sport, mon poids et mon profil soient enregistrés en ligne. Ce sont des données de santé.</span></label>
+      <p class="privacylink"><a href="confidentialite.html" target="_blank" rel="noopener">Lire la politique de confidentialité</a></p>
       <div class="row wrap" style="margin-top:12px"><button class="btn primary" type="button" onclick="np7SignUp()">Créer mon compte</button><button class="btn" type="button" onclick="np7SignIn()">Se connecter</button><button class="btn ghost" type="button" onclick="np7ResetPassword()">Mot de passe oublié</button><button class="btn ghost" id="np7SignOut" type="button" onclick="np7SignOut()" style="display:none">Se déconnecter</button></div>
       <div id="accountStatus" class="small" style="margin-top:12px" role="status" aria-live="polite"></div>
       <div id="np7AccountEmail" class="small" style="margin-top:6px"></div>
@@ -470,8 +474,11 @@
       <div id="llmBar" hidden style="margin-top:10px;height:8px;border-radius:6px;background:var(--surface-2);overflow:hidden"><div id="llmFill" style="height:100%;width:0;background:var(--gold,#c9a227);transition:width .2s"></div></div>
       <p class="small" id="llmStatus" role="status" aria-live="polite" style="margin-top:8px"></p>
     </div>
-    <div class="card"><h3>Mes données</h3><p class="small">Sans compte, tes données vivent dans ce navigateur. Exporte une sauvegarde pour ne rien perdre.</p>
-      <div class="row wrap"><button class="btn" type="button" id="exportBtn">Exporter</button><label class="btn" style="margin:0;cursor:pointer">Importer<input type="file" accept="application/json" id="importFile" hidden></label></div></div>
+    <div class="card"><h3>Confidentialité et mes données</h3><p class="small">Sans compte, tes données vivent dans ce navigateur. Exporte une sauvegarde pour ne rien perdre.</p>
+      <div class="row wrap"><button class="btn" type="button" id="exportBtn">Exporter mes données</button><label class="btn" style="margin:0;cursor:pointer">Importer<input type="file" accept="application/json" id="importFile" hidden></label></div>
+      <p class="privacylink"><a href="confidentialite.html" target="_blank" rel="noopener">Politique de confidentialité et mentions légales</a></p>
+      <button class="btn danger block" type="button" id="wipeBtn" style="margin-top:14px">Effacer les données de cet appareil</button>
+      <div id="deleteBlock" hidden><button class="btn danger block" type="button" id="deleteAccBtn" style="margin-top:10px">Supprimer mon compte et mes données en ligne</button><p id="deleteStatus" class="small" role="status" aria-live="polite" style="margin:8px 0 0"></p></div></div>
   </div>
 </section>
 
@@ -633,9 +640,9 @@ function productNutrition(p){
   };
 }
 function addLocalNutrition(k){
-  const v=DB[k]; if(!v){toast("Aliment introuvable.");return}
+  const v=DB[k]; if(!v){toast("Aliment introuvable.");return} // v = [nom, kcal, protéines, glucides, lipides] pour 100 g
   const q=+document.getElementById("dbQty").value||100;
-  foods().push({name:v.name,q,k:v.kcal*q/100,pr:v.prot*q/100,ca:v.carbs*q/100,f:v.fat*q/100});
+  foods().push({name:v[0],q,k:v[1]*q/100,pr:v[2]*q/100,ca:v[3]*q/100,f:v[4]*q/100});
   save();toast("Aliment ajouté.");
 }
 function addOFFProduct(i){
@@ -795,13 +802,13 @@ async function searchNutrition(){
   if(!q){toast("Indique un aliment.");return}
   if(!CIQUAL.length) await loadCiqual();
   const hits=searchCiqual(q);
-  let local=Object.entries(DB).filter(([k,v])=>normalize(k).includes(normalize(q))||normalize(v.name).includes(normalize(q))).slice(0,10);
+  let local=Object.entries(DB).filter(([k,v])=>normalize(k).includes(normalize(q))||normalize(v[0]).includes(normalize(q))).filter(([,v],i,a)=>a.findIndex(([,x])=>x[0]===v[0])===i).slice(0,10); // un même aliment peut avoir plusieurs clés (oeuf, œuf)
   let out="";
   if(hits.length){
     out+='<h3 style="margin:10px 0">Ciqual 2025</h3>'+hits.map(x=>`<div class="food"><div><b>${esc(x.n)}</b><div class="meta">${x.k??0} kcal / 100 g • P ${fmt(x.p||0)} g • G ${fmt(x.gld||0)} g • L ${fmt(x.l||0)} g</div></div><button class="btn ghost" onclick="addCiqual('${escAttr(x.c)}')">Ajouter</button></div>`).join("");
   }
   if(local.length){
-    out+='<h3 style="margin:16px 0 10px">Aliments intégrés</h3>'+local.map(([k,v])=>`<div class="food"><div><b>${esc(v.name)}</b><div class="meta">${v.kcal} kcal / 100 g • P ${v.prot} g • G ${v.carbs} g • L ${v.fat} g</div></div><button class="btn ghost" onclick="addLocalNutrition('${escAttr(k)}')">Ajouter</button></div>`).join("");
+    out+='<h3 style="margin:16px 0 10px">Aliments intégrés</h3>'+local.map(([k,v])=>`<div class="food"><div><b>${esc(v[0])}</b><div class="meta">${v[1]} kcal / 100 g • P ${fmt(v[2])} g • G ${fmt(v[3])} g • L ${fmt(v[4])} g</div></div><button class="btn ghost" onclick="addLocalNutrition('${escAttr(k)}')">Ajouter</button></div>`).join("");
   }
   box.innerHTML=out||'<div class="empty">Aucun aliment trouvé.</div>';
 }
@@ -1146,5 +1153,6 @@ window.np7ImportAppleWorkoutsFromHealthKit=function(base64){
 </script>
 <script src="np7-nlp.js"></script>
 <script src="np7-ui.js"></script>
+<script src="np7-privacy.js"></script>
 </body>
 </html>
