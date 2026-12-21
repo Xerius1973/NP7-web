@@ -822,6 +822,7 @@ function restaurantDBMatches(text){
   for(const r of RESTAURANTS_JSON){
     const rnames=[r.restaurant,...(r.aliases||[])].map(normalize);
     for(const p of (r.products||[])){
+      if((r.requireRestaurant||p.requireRestaurant)&&!rnames.some(a=>a && s.includes(a)))continue;
       const pnames=[p.name,...(p.aliases||[])].map(normalize);
       const productHit=pnames.some(a=>a && s.includes(a));
       const restaurantHit=rnames.some(a=>a && s.includes(a));
@@ -901,14 +902,21 @@ loadRestaurantDB();
       const restaurantHit=ra.some(a=>tokenIncludes(s,a));
       if(r.requireRestaurant&&!restaurantHit)continue; // enseignes ajoutées : jamais déclenchées par un simple nom de plat générique
       for(const p of (r.products||[])){
+        if(p.requireRestaurant&&!restaurantHit)continue; // plat au nom générique (frites, cookie…) : seulement si l'enseigne est citée
         const pa=[p.name,...(p.aliases||[])].map(window.normalizeRestaurantText).filter(Boolean);
-        const productHit=pa.some(a=>tokenIncludes(s,a));
-        if(productHit){
+        const hits=pa.filter(a=>tokenIncludes(s,a));
+        if(hits.length){
           const q=quantityFor(s,pa);
-          results.push({restaurant:r,product:p,count:q,explicitRestaurant:restaurantHit});
+          const hit=hits.sort((x,y)=>y.length-x.length)[0];
+          results.push({restaurant:r,product:p,count:q,explicitRestaurant:restaurantHit,hit});
         }
       }
     }
+    // « double whopper » ne doit pas compter aussi un « whopper », ni « gaufre nutella » une « gaufre » :
+    // un plat reconnu par un nom plus court, contenu dans un nom plus long trouvé aussi souvent, est retiré.
+    const occ=a=>(" "+s+" ").split(" "+a+" ").length-1;
+    const longer=results.filter(x=>!results.some(y=>y!==x&&y.hit!==x.hit&&tokenIncludes(y.hit,x.hit)&&occ(y.hit)>=occ(x.hit)));
+    results.length=0;results.push(...longer);
     // Prefer a result whose restaurant was explicitly mentioned.
     return results.sort((a,b)=>Number(b.explicitRestaurant)-Number(a.explicitRestaurant));
   };
@@ -918,7 +926,7 @@ loadRestaurantDB();
   window.analyze=async function(){
     const input=document.getElementById("aii");
     const text=input ? input.value.trim() : "";
-    const direct=window.np7DirectRestaurantLookup ? window.np7DirectRestaurantLookup(text) : []; const matches=direct.length ? direct : window.restaurantDBMatchesV13(text);
+    const found=window.restaurantDBMatchesV13(text); const matches=found.length ? found : (window.np7DirectRestaurantLookup ? window.np7DirectRestaurantLookup(text) : []);
     if(matches.length){
       const T={k:0,pr:0,ca:0,f:0};
       matches.forEach(x=>{
