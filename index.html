@@ -900,22 +900,26 @@ loadRestaurantDB();
     for(const r of db){
       const ra=aliasesForRestaurant(r);
       const restaurantHit=ra.some(a=>tokenIncludes(s,a));
+      // Le nom de l'enseigne citée ne compte pas comme un plat : « tiramisu krousty sabaidi » n'est pas aussi un « krousty ».
+      let rest=" "+s+" ";
+      if(restaurantHit)for(const a of [...ra].sort((x,y)=>y.length-x.length))rest=rest.split(" "+a+" ").join(" | ");
       if(r.requireRestaurant&&!restaurantHit)continue; // enseignes ajoutées : jamais déclenchées par un simple nom de plat générique
       for(const p of (r.products||[])){
         if(p.requireRestaurant&&!restaurantHit)continue; // plat au nom générique (frites, cookie…) : seulement si l'enseigne est citée
         const pa=[p.name,...(p.aliases||[])].map(window.normalizeRestaurantText).filter(Boolean);
-        const hits=pa.filter(a=>tokenIncludes(s,a));
+        const hits=pa.filter(a=>tokenIncludes(s,a)&&(!restaurantHit||rest.includes(" "+a+" ")||ra.some(b=>tokenIncludes(a,b))));
         if(hits.length){
           const q=quantityFor(s,pa);
           const hit=hits.sort((x,y)=>y.length-x.length)[0];
-          results.push({restaurant:r,product:p,count:q,explicitRestaurant:restaurantHit,hit});
+          results.push({restaurant:r,product:p,count:q,explicitRestaurant:restaurantHit,hit,rest:restaurantHit?rest:" "+s+" "});
         }
       }
     }
     // « double whopper » ne doit pas compter aussi un « whopper », ni « gaufre nutella » une « gaufre » :
     // un plat reconnu par un nom plus court, contenu dans un nom plus long trouvé aussi souvent, est retiré.
-    const occ=a=>(" "+s+" ").split(" "+a+" ").length-1;
-    const longer=results.filter(x=>!results.some(y=>y!==x&&y.hit!==x.hit&&tokenIncludes(y.hit,x.hit)&&occ(y.hit)>=occ(x.hit)));
+    const count=(t,a)=>t.split(" "+a+" ").length-1, occ=(a,x)=>count(x.rest,a)||count(" "+s+" ",a);
+    // Et « grande frite kfc » n'ajoute pas en plus la grande frite d'une enseigne qui n'est pas citée.
+    const longer=results.filter(x=>!results.some(y=>y!==x&&tokenIncludes(y.hit,x.hit)&&occ(y.hit,x)>=occ(x.hit,x)&&(y.hit!==x.hit||(y.explicitRestaurant&&!x.explicitRestaurant))));
     results.length=0;results.push(...longer);
     // Prefer a result whose restaurant was explicitly mentioned.
     return results.sort((a,b)=>Number(b.explicitRestaurant)-Number(a.explicitRestaurant));

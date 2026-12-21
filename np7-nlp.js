@@ -405,7 +405,327 @@ mousse au chocolat|Mousse au chocolat|190|5|22|9
 riz au lait|Riz au lait|120|3.5|20|2.5
 creme dessert;danette|Crème dessert|110|3|19|2.5|125
 gratin dauphinois|Gratin dauphinois|140|3|13|8
-
+crousty;krousty;crousty poulet|Crousty (poulet pané, riz, sauce)|220|8.5|25|9.5|450
+smash burger;smashburger|Smash burger|290|14|18|18|200
+double smash burger|Smash burger double|295|17|14|19|250
+burger poulet croustillant;chicken burger;burger au poulet|Burger au poulet pané|247|12|25|11|210
+burger vegetarien;veggie burger;burger veggie|Burger végétarien|234|8|28|10|210
+bagel saumon;bagel au saumon|Bagel saumon fumé cream cheese|237|12|27|9|190
+bagel poulet|Bagel au poulet|232|14|26|8|200
+bagel;bagels|Bagel nature|266|10|53|1.6|90
+wrap poulet;wrap au poulet|Wrap au poulet|204|11|22|8|220
+wrap thon|Wrap au thon|204|11|22|8|210
+pan bagnat|Pan bagnat|213|9|24|9|260
+croque provencal|Croque provençal|231|11|22|11|180
+bruschetta;bruschettas|Bruschetta|212|7|28|8|120
+focaccia;focaccias|Focaccia|293|8|45|9|100
+piadina|Piadina garnie (jambon cru, fromage)|285|14|28|13|210
+arancini;arancinis|Arancini|230|7|28|10|80
+minestrone|Minestrone|54|2|8|1.5|300
+osso bucco;osso buco|Osso buco|126|14|4|6|350
+saltimbocca|Saltimbocca|191|21|2|11|180
+vitello tonnato|Vitello tonnato|184|17|2|12|180
+pates arrabbiata;penne arrabbiata;pates a l arrabbiata|Pâtes all'arrabbiata|150|4.5|24|4|350
+pates a la truffe;pates truffe|Pâtes à la truffe (crème)|223|7|24|11|350
+cacio e pepe|Cacio e pepe|229|9|28|9|320
+pates vongole;spaghetti vongole|Spaghetti aux palourdes|165|8|22|5|380
+burrata|Burrata|267|13|2|23|125
+panna cotta|Panna cotta|228|3|18|16|130
+cannoli;cannolis|Cannoli|342|7|38|18|80
+gelato|Gelato|190|3.5|26|8|100
+moussaka|Moussaka|150|7|8|10|350
+gyros;pita gyros|Gyros pita|218|12|20|10|300
+souvlaki;souvlakis|Souvlaki|169|19|3|9|150
+tzatziki;tsatsiki|Tzatziki|90|5|4|6|60
+tarama|Tarama|484|5|8|48|40
+feuilles de vigne;dolma;dolmas|Feuilles de vigne farcies|164|3|20|8|30
+salade grecque|Salade grecque|117|4|5|9|300
+baklava;baklavas|Baklava|456|6|45|28|50
+kefta;keftas;boulettes kefta|Kefta (boulettes de bœuf)|241|18|4|17|35
+brochette de poulet;brochettes de poulet|Brochette de poulet|162|25|2|6|100
+brochette de boeuf;brochettes de boeuf|Brochette de bœuf|194|24|2|10|100
+brochette d agneau;brochettes d agneau|Brochette d'agneau|231|22|2|15|100
+lahmacun;pizza turque|Lahmacun (pizza turque)|240|10|32|8|170
+pide|Pide turc|275|12|32|11|250
+borek;boreks|Börek|296|10|28|16|120
+iskender;iskender kebab|Iskender kebab|204|13|11|12|450
+manakish;manouche;manakich|Manakish au zaatar|347|8|45|15|150
+fattouche;fattoush|Fattouche|111|2|10|7|250
+kibbeh;kebbe|Kibbeh|241|11|20|13|60
+moutabal;baba ganoush;caviar d aubergine|Caviar d'aubergine|144|2|7|12|80
+mezze;mezzes;assiette libanaise|Assiette de mezzés|213|8|16|13|400
+shakshuka;chakchouka|Chakchouka|98|5|6|6|350
+harira|Harira|78|4|11|2|350
+pastilla;pastilla poulet;pastilla au poulet|Pastilla au poulet|270|13|23|14|250
+brick;bricks;brik;brick a l oeuf|Brick à l'œuf|243|10|17|15|120
+mloukhia|Mloukhia|186|11|4|14|350
+chorba|Chorba|75|4|8|3|350
+msemen|Msemen|334|7|45|14|90
+baghrir|Baghrir|206|6|42|1.5|60
+corne de gazelle;cornes de gazelle|Corne de gazelle|406|9|52|18|35
+makrout;makrouts|Makrout|422|5|60|18|40
+kefteji|Kefteji|146|4|10|10|300
+lablabi|Lablabi|141|6|18|5|400
+rfissa|Rfissa|179|11|18|7|450
+mafe;mafe poulet;mafe boeuf|Mafé (sauce arachide)|163|10|6|11|350
+poulet yassa;yassa;yassa poulet|Poulet yassa|139|13|6|7|350
+thieboudienne;tiep;thieb;tieboudienne|Thiéboudiène (riz au poisson)|166|8|20|6|450
+attieke;attieke poisson|Attiéké|147|1.5|33|1|200
+alloco;alloko;bananes plantain frites|Alloco (banane plantain frite)|254|1.5|35|12|150
+ndole|Ndolé|177|10|5|13|350
+poulet dg|Poulet DG|178|11|11|10|400
+poulet braise|Poulet braisé|221|25|1|13|250
+garba|Garba (attiéké, thon frit)|221|11|24|9|400
+foutou|Foutou banane|142|1.5|33|0.4|300
+jollof;riz jollof;jollof rice|Riz jollof|170|4|25|6|350
+injera|Injera|135|4|28|0.8|150
+bobotie|Bobotie|183|13|8|11|300
+rougail saucisse;rougail saucisses|Rougail saucisse|204|11|4|16|300
+cari poulet;carry poulet|Cari poulet|144|14|4|8|300
+colombo de poulet;colombo;colombo poulet|Colombo de poulet|130|12|7|6|350
+accras;accra;accras de morue|Accras de morue|258|9|24|14|20
+boudin creole;boudin antillais|Boudin créole|255|9|12|19|60
+bokit;bokit poulet|Bokit au poulet|291|11|28|15|250
+poulet boucane;poulet fume|Poulet boucané|216|26|1|12|200
+griot|Griot haïtien|266|23|3|18|200
+achards|Achards de légumes|120|1.5|6|10|80
+bouchon reunionnais;bouchons reunionnais|Bouchons réunionnais|214|13|18|10|20
+biryani;biryani poulet;poulet biryani|Biryani au poulet|170|9|20|6|450
+poulet tandoori;tandoori|Poulet tandoori|163|22|3|7|200
+poulet korma;korma|Poulet korma|171|11|7|11|350
+vindaloo;poulet vindaloo|Poulet vindaloo|140|12|5|8|350
+agneau rogan josh;rogan josh|Rogan josh (agneau)|167|13|4|11|350
+palak paneer;saag paneer|Palak paneer|147|7|5|11|300
+aloo gobi|Aloo gobi|99|2.5|11|5|300
+chana masala;pois chiches curry|Chana masala|133|6|16|5|300
+cheese naan;naan fromage;naan au fromage|Cheese naan|342|12|42|14|130
+pakora;pakoras|Pakora|284|7|28|16|30
+raita|Raïta|59|3|5|3|80
+gulab jamun|Gulab jamun|338|5|48|14|45
+lassi;lassi mangue|Lassi à la mangue|84|2.5|14|2|300
+momo;momos|Momos (raviolis népalais)|191|10|22|7|25
+kottu;kottu roti|Kottu roti|205|9|22|9|400
+curry vert;curry vert poulet;curry thai|Curry vert thaï au poulet|142|8|5|10|350
+curry rouge;curry rouge poulet|Curry rouge thaï au poulet|146|8|6|10|350
+massaman|Curry massaman|184|8|11|12|350
+tom yam;tom yum|Soupe tom yam|58|5|4|2.5|400
+tom kha;tom kha kai|Soupe tom kha|108|5|4|8|400
+som tam;salade de papaye|Salade de papaye|79|3|10|3|250
+pad kra pao;boeuf basilic;poulet basilic|Sauté au basilic thaï|161|14|6|9|300
+riz gluant;sticky rice|Riz gluant|149|2.5|34|0.3|180
+mango sticky rice;riz gluant mangue|Riz gluant à la mangue|216|2.5|38|6|250
+brochettes satay;satay;poulet satay|Brochettes satay|216|19|8|12|150
+nasi goreng|Nasi goreng|187|7|24|7|400
+mie goreng|Mie goreng|187|7|24|7|400
+rendang;boeuf rendang|Bœuf rendang|240|18|6|16|250
+laksa|Laksa|127|5|11|7|500
+banh mi;bahn mi|Bánh mì|228|11|28|8|280
+banh cuon|Bánh cuốn|140|6|20|4|300
+rouleaux de printemps crevettes;rouleau de printemps crevettes|Rouleau de printemps crevettes (frais)|110|6|18|1.5|90
+bun cha|Bún chả|150|8|16|6|500
+porc au caramel|Porc au caramel|241|16|15|13|300
+loc lac;boeuf loc lac|Bœuf loc lac|167|11|15|7|450
+amok|Amok de poisson|145|11|5|9|350
+dim sum;dim sums|Dim sum|199|9|25|7|25
+ha kao;har gow|Ha kao (crevettes)|155|8|24|3|25
+siu mai;siu mai porc;shumai|Siu mai|211|12|16|11|25
+bao;baos;gua bao|Bao garni|241|10|30|9|110
+xiao long bao|Xiao long bao|201|9|21|9|28
+canard pekin|Canard pékinois|313|19|12|21|200
+porc sauce aigre douce|Porc sauce aigre-douce|209|10|22|9|300
+boeuf aux oignons;boeuf oignons|Bœuf aux oignons|152|13|7|8|300
+poulet aux noix de cajou|Poulet aux noix de cajou|191|14|9|11|300
+poulet kung pao;kung pao|Poulet kung pao|182|14|9|10|300
+mapo tofu|Mapo tofu|129|8|4|9|300
+chow mein|Chow mein|171|7|20|7|350
+nouilles dan dan;dan dan|Nouilles dan dan|202|8|20|10|400
+biang biang|Nouilles biang biang|203|7|28|7|450
+fondue chinoise|Fondue chinoise|113|12|5|5|500
+omelette fu yung;foo yong|Omelette foo yong|164|10|4|12|250
+chips de crevette;chips de crevettes|Chips de crevette|522|3|60|30|2
+perles de coco;perle de coco|Perle de coco|234|3|42|6|40
+bibimbap|Bibimbap|145|7|18|5|500
+bulgogi|Bulgogi|172|17|8|8|250
+kimchi|Kimchi|28|2|4|0.5|60
+kimbap;gimbap|Kimbap|160|5|26|4|28
+tteokbokki;tteokbokkis|Tteokbokki|179|4|34|3|300
+japchae|Japchae|162|4|23|6|300
+korean fried chicken;poulet frit coreen;poulet coreen|Poulet frit coréen|284|17|18|16|250
+corn dog;corn dogs;corndog;hot dog coreen|Corn dog coréen|303|9|33|15|130
+barbecue coreen|Barbecue coréen|249|20|4|17|300
+katsu curry;poulet katsu curry;curry japonais|Katsu curry|192|9|21|8|550
+katsudon|Katsudon|179|9|20|7|500
+tonkatsu|Tonkatsu|285|18|15|17|180
+chicken katsu;poulet katsu|Poulet katsu|253|19|15|13|180
+karaage|Karaage|250|18|13|14|30
+oyakodon|Oyakodon|144|8|19|4|500
+gyudon|Gyudon|175|8|20|7|450
+donburi saumon;chirashi;chirashi saumon|Chirashi saumon|177|10|23|5|400
+yakitori;yakitoris|Yakitori|172|19|6|8|40
+yakisoba|Yakisoba|166|7|21|6|350
+udon;udons|Udon en bouillon|85|4|15|1|500
+soba;sobas|Soba|108|5|21|0.5|250
+okonomiyaki|Okonomiyaki|190|8|17|10|300
+takoyaki;takoyakis|Takoyaki|184|7|21|8|30
+tempura;tempuras;tempura crevettes|Tempura de crevettes|241|10|21|13|25
+onigiri;onigiris|Onigiri|170|4|34|2|110
+edamame;edamames|Edamame|125|11|9|5|100
+salade de chou japonaise;salade de chou|Salade de chou assaisonnée|73|1.2|8|4|100
+salade wakame;wakame|Salade wakame|86|1.5|11|4|80
+brochette boeuf fromage;brochettes boeuf fromage|Brochette bœuf-fromage|250|18|4|18|35
+mochi;mochis|Mochi|239|3|50|3|40
+mochi glace;mochis glaces|Mochi glacé|260|2|45|8|35
+dorayaki;dorayakis|Dorayaki|283|7|57|3|75
+matcha latte;latte matcha|Matcha latte|56|2.5|6|2.5|300
+bubble tea|Bubble tea au lait et perles|64|0.8|12|1.4|500
+burrito bowl;bowl mexicain|Burrito bowl|150|9|15|6|450
+enchiladas;enchilada|Enchiladas|186|9|15|10|350
+tamales;tamal|Tamales|201|6|24|9|140
+empanada;empanadas|Empanada|278|10|28|14|90
+ceviche|Ceviche|94|13|6|2|250
+feijoada|Feijoada|165|10|11|9|400
+moqueca|Moqueca|128|10|4|8|350
+pao de queijo|Pão de queijo|320|6|38|16|30
+lomo saltado|Lomo saltado|168|11|13|8|400
+arepa;arepas|Arepa garnie|229|10|27|9|200
+churrasco|Churrasco|235|25|0|15|250
+choripan|Choripán|329|13|22|21|200
+pulled pork;porc effiloche|Porc effiloché BBQ|215|20|9|11|180
+sandwich pulled pork|Sandwich pulled pork|233|14|24|9|260
+ribs;travers de porc;spare ribs|Ribs de porc|292|22|6|20|350
+brisket|Brisket de bœuf|274|27|1|18|200
+pastrami;sandwich pastrami|Sandwich pastrami|225|14|22|9|250
+philly cheesesteak;cheesesteak|Philly cheesesteak|235|14|20|11|300
+lobster roll|Lobster roll|240|11|22|12|200
+clam chowder|Clam chowder|110|5|9|6|350
+poutine|Poutine|232|7|24|12|450
+onion rings;rondelles d oignon|Onion rings|341|4.5|38|19|15
+mozzarella sticks;batonnets de mozzarella|Bâtonnets de mozzarella|318|14|25|18|25
+frites cheddar;cheddar fries;frites cheddar bacon|Frites cheddar bacon|306|8|28|18|300
+potatoes;country potatoes|Potatoes|210|3|27|10|150
+coleslaw|Coleslaw|140|1.2|9|11|100
+gaufre liegeoise|Gaufre liégeoise|412|6|52|20|100
+gaufre nutella|Gaufre au Nutella|405|6|48|21|120
+pancakes sirop d erable;pancakes sirop|Pancakes au sirop d'érable|264|5|43|8|200
+pain perdu|Pain perdu|242|8|30|10|130
+french toast|French toast|251|8|30|11|130
+cinnamon roll;cinnamon rolls;roule a la cannelle|Roulé à la cannelle|359|6|50|15|100
+banana bread|Banana bread|337|5|50|13|80
+carrot cake|Carrot cake|385|4|45|21|120
+red velvet|Red velvet|379|4|48|19|120
+crookie|Crookie (croissant-cookie)|447|6|45|27|120
+scone;scones|Scone|346|7|48|14|70
+pastel de nata;pasteis de nata;pastel de natas|Pastel de nata|299|5|36|15|60
+bacalhau;morue a la bras|Morue à la Brás|187|12|10|11|350
+francesinha|Francesinha|213|13|11|13|500
+tapas;assiette de tapas|Assiette de tapas|226|11|14|14|300
+patatas bravas|Patatas bravas|188|2.5|22|10|200
+tortilla espagnole;tortilla de patatas|Tortilla espagnole|175|6|13|11|150
+croquetas;croquetas jambon|Croquetas au jambon|259|8|23|15|30
+calamars frits;calamars a la romaine;calamars|Calamars à la romaine|223|13|18|11|150
+fideua|Fideuà|174|9|21|6|350
+goulash|Goulash|126|12|6|6|350
+schnitzel;escalope viennoise|Escalope viennoise|240|19|14|12|180
+currywurst|Currywurst|282|11|10|22|200
+bretzel;bretzels|Bretzel|304|9|58|4|90
+pierogi;pierogis|Pierogi|194|6|29|6|35
+bortsch|Bortsch|60|2.5|7|2.5|350
+boeuf stroganoff;stroganoff|Bœuf Stroganoff|175|13|6|11|300
+boulettes suedoises|Boulettes suédoises (sauce)|224|12|8|16|200
+khatchapouri;khachapuri|Khatchapouri|310|13|33|14|250
+khinkali;khinkalis|Khinkali|204|9|24|8|55
+fish pie|Fish pie|126|8|10|6|350
+shepherd s pie;shepherds pie|Shepherd's pie|139|8|11|7|350
+english breakfast;petit dejeuner anglais|Petit déjeuner anglais|214|11|11|14|450
+oeufs benedicte;eggs benedict|Œufs Bénédicte|262|12|13|18|230
+flammekueche;tarte flambee;flamiche alsacienne|Flammekueche|266|9|26|14|330
+welsh|Welsh|283|14|14|19|350
+carbonade;carbonade flamande|Carbonade flamande|147|14|7|7|350
+waterzooi;waterzoi|Waterzooï|114|10|5|6|400
+vol au vent;bouchee a la reine|Bouchée à la reine|223|10|12|15|250
+fricadelle|Fricadelle|262|12|13|18|85
+quenelle;quenelles|Quenelles sauce|170|7|13|10|250
+andouillette|Andouillette|238|18|1|18|160
+boudin noir|Boudin noir|316|13|3|28|120
+boudin blanc|Boudin blanc|244|11|5|20|120
+aligot|Aligot|214|9|13|14|250
+truffade|Truffade|217|9|16|13|300
+garbure|Garbure|88|6|7|4|400
+axoa|Axoa de veau|135|15|3|7|300
+bouillabaisse|Bouillabaisse|83|10|4|3|450
+brandade;brandade de morue|Brandade de morue|166|10|9|10|300
+aioli garni;grand aioli|Grand aïoli|181|9|7|13|400
+pissaladiere|Pissaladière|229|6|31|9|150
+socca|Socca|218|8|24|10|120
+petits farcis;tomates farcies;tomate farcie|Tomates farcies|137|8|6|9|200
+daube;daube de boeuf|Daube de bœuf|139|15|4|7|350
+navarin d agneau;navarin|Navarin d'agneau|140|11|6|8|350
+gigot flageolets|Gigot aux flageolets|168|15|9|8|400
+magret pommes sarladaises;pommes sarladaises|Pommes sarladaises|186|3|21|10|200
+confit de canard pommes de terre|Confit de canard et pommes de terre|235|15|10|15|400
+endives au jambon|Endives au jambon|120|7|5|8|350
+gratin de courgettes|Gratin de courgettes|103|5|5|7|300
+gratin de chou fleur|Gratin de chou-fleur|107|5|6|7|300
+parmentier de canard|Parmentier de canard|170|9|11|10|350
+poule au pot|Poule au pot|105|11|4|5|450
+lapin a la moutarde|Lapin à la moutarde|170|18|2|10|250
+rognons;rognons de veau|Rognons de veau|143|17|3|7|200
+tete de veau|Tête de veau|181|15|1|13|250
+tripes|Tripes|109|13|3|5|250
+ris de veau|Ris de veau|201|15|6|13|180
+foie gras|Foie gras|475|10|3|47|40
+escargots;escargot|Escargots au beurre persillé|268|11|2|24|10
+cuisses de grenouille|Cuisses de grenouille|192|17|4|12|180
+pate en croute|Pâté en croûte|319|12|16|23|100
+terrine;pate de campagne;terrine de campagne|Terrine de campagne|306|15|3|26|50
+rillettes|Rillettes|399|16|0.5|37|40
+oeuf mayonnaise;oeufs mayonnaise;oeuf mayo|Œuf mayonnaise|262|10|1.5|24|120
+poireaux vinaigrette|Poireaux vinaigrette|124|1.2|5|11|180
+celeri remoulade|Céleri rémoulade|178|1.2|5|17|120
+salade lyonnaise|Salade lyonnaise|200|9|5|16|250
+salade perigourdine;salade landaise|Salade landaise|217|12|4|17|300
+sole meuniere|Sole meunière|178|18|4|10|200
+saumon grille;pave de saumon|Saumon cuit|205|22|0|13|150
+saumon teriyaki;teriyaki saumon|Saumon teriyaki|207|19|8|11|180
+poulet teriyaki|Poulet teriyaki|166|18|10|6|200
+coquilles saint jacques;saint jacques;noix de saint jacques|Noix de Saint-Jacques poêlées|133|18|4|5|25
+poulpe grille;poulpe|Poulpe grillé|170|25|4|6|150
+fish tacos;tacos de poisson|Tacos de poisson|202|9|19|10|110
+bowl saumon;saumon bowl|Bowl au saumon|162|8|19|6|450
+bowl poulet;chicken bowl|Bowl au poulet|161|10|19|5|450
+salade quinoa;salade de quinoa|Salade de quinoa|135|4.5|18|5|300
+salade de lentilles|Salade de lentilles|134|7|13|6|250
+risotto aux fruits de mer|Risotto aux fruits de mer|153|7|20|5|350
+gratin de fruits de mer|Gratin de fruits de mer|154|10|6|10|250
+parmigiana;aubergines parmigiana|Aubergines à la parmesane|151|6|7|11|350
+pizza truffe;pizza a la truffe|Pizza à la truffe|277|11|29|13|380
+pizza vegetarienne|Pizza végétarienne|224|9|29|8|380
+pizza chevre miel|Pizza chèvre-miel|289|11|32|13|360
+pizza raclette;pizza savoyarde|Pizza savoyarde|282|11|28|14|380
+pizza kebab|Pizza kebab|268|12|28|12|400
+pizza saumon|Pizza au saumon|264|11|28|12|380
+pizza hawaienne;pizza ananas|Pizza hawaïenne|245|11|30|9|380
+ile flottante;iles flottantes|Île flottante|138|4.5|22|3.5|180
+baba au rhum|Baba au rhum|257|4|40|9|130
+mille feuille;millefeuille|Mille-feuille|313|4|36|17|130
+religieuse|Religieuse au chocolat|278|6|32|14|110
+saint honore|Saint-honoré|328|5|32|20|130
+fraisier|Fraisier|267|4|29|15|130
+foret noire|Forêt-noire|288|4|32|16|130
+tarte tropezienne;tropezienne|Tarte tropézienne|365|6|38|21|120
+clafoutis|Clafoutis|182|5|27|6|150
+far breton|Far breton|206|6|32|6|150
+kouign amann|Kouign-amann|436|5|50|24|90
+canele;caneles|Canelé|299|5|54|7|60
+financier;financiers|Financier|441|8|46|25|30
+macaron;macarons|Macaron|444|8|58|20|18
+crepe suzette|Crêpe Suzette|269|5|33|13|150
+cafe gourmand|Café gourmand|342|5|40|18|120
+affogato|Affogato|160|3|19|8|110
+frappuccino;cafe frappe|Café frappé crème|128|2|20|4.5|380
+latte macchiato|Latte macchiato|57|3|4.5|3|300
+flat white|Flat white|62|3|4.5|3.5|180
+chai latte|Chai latte|80|2.5|12|2.5|350
 `.trim().split('\n');
 
 const UNIT={},PORT={};
