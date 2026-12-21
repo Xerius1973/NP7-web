@@ -162,7 +162,9 @@ function paintMenu(){
   let items=[],head='';
   const cur=all.find(r=>r.name===menuChain);
   if(cur){head=cur.name;items=cur.products.filter(p=>!q||window.normalize(p.name+' '+(p.aliases||[]).join(' ')).includes(q)||window.normalize(cur.name).includes(q))}
-  else if(q){all.forEach(r=>r.products.forEach(p=>{if(window.normalize(p.name+' '+(p.aliases||[]).join(' ')).includes(q))items.push(p)}));items=items.slice(0,40);head='Résultats'}
+  else if(q){// une enseigne tapée (« g la dalle ») montre d'abord toute sa carte, puis les plats du même nom ailleurs
+    shown.forEach(r=>items.push(...r.products));
+    all.forEach(r=>{if(!shown.includes(r))r.products.forEach(p=>{if(window.normalize(p.name+' '+(p.aliases||[]).join(' ')).includes(q))items.push(p)})});items=items.slice(0,200);head='Résultats'}
   menuView=items;const hint=$('#menuHint');if(hint)hint.hidden=!!cur;
   if(!all.length){list.innerHTML='<div class="empty">Chargement de la base des restaurants…</div>';return}
   if(!cur&&!q){list.innerHTML='<div class="small">Touche une enseigne pour voir ses plats, ou tape le nom d’un plat (« big mac », « tacos »…).</div>';return}
