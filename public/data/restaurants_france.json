@@ -628,7 +628,8 @@
      "protein": 65,
      "carbs": 75,
      "fat": 65,
-     "source": "estimation"
+     "source": "estimation",
+     "requireRestaurant": true
     },
     {
      "name": "Boxmaster",
@@ -5412,6 +5413,106 @@
      "protein": 15,
      "carbs": 40,
      "fat": 14,
+     "source": "estimation"
+    }
+   ]
+  },
+  {
+   "restaurant": "Master Poulet",
+   "aliases": [
+    "master poulet",
+    "masterpoulet"
+   ],
+   "requireRestaurant": true,
+   "products": [
+    {
+     "name": "Burger poulet croustillant",
+     "aliases": [
+      "burger poulet",
+      "burger"
+     ],
+     "portion": "1 burger",
+     "kcal": 600,
+     "protein": 28,
+     "carbs": 55,
+     "fat": 30,
+     "source": "estimation"
+    },
+    {
+     "name": "Tender (à la pièce)",
+     "aliases": [
+      "tenders",
+      "tender"
+     ],
+     "portion": "1 pièce",
+     "kcal": 110,
+     "protein": 10,
+     "carbs": 6,
+     "fat": 5,
+     "source": "estimation"
+    },
+    {
+     "name": "Wing (à la pièce)",
+     "aliases": [
+      "wings",
+      "wing",
+      "ailes de poulet"
+     ],
+     "portion": "1 pièce",
+     "kcal": 90,
+     "protein": 6,
+     "carbs": 3,
+     "fat": 6,
+     "source": "estimation"
+    },
+    {
+     "name": "Pilon de poulet frit",
+     "aliases": [
+      "pilons",
+      "pilon"
+     ],
+     "portion": "1 pièce",
+     "kcal": 200,
+     "protein": 14,
+     "carbs": 7,
+     "fat": 13,
+     "source": "estimation"
+    },
+    {
+     "name": "Wrap poulet",
+     "aliases": [
+      "wrap",
+      "wrap poulet"
+     ],
+     "portion": "1 wrap",
+     "kcal": 520,
+     "protein": 25,
+     "carbs": 50,
+     "fat": 24,
+     "source": "estimation"
+    },
+    {
+     "name": "Bucket (10 pièces)",
+     "aliases": [
+      "bucket"
+     ],
+     "portion": "10 pièces",
+     "kcal": 1000,
+     "protein": 80,
+     "carbs": 45,
+     "fat": 55,
+     "source": "estimation"
+    },
+    {
+     "name": "Frites",
+     "aliases": [
+      "frites"
+     ],
+     "portion": "1 portion",
+     "kcal": 350,
+     "protein": 4,
+     "carbs": 45,
+     "fat": 17,
      "source": "estimation"
     }
    ]
