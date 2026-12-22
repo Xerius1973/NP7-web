@@ -588,7 +588,10 @@ const SPORT_AI_DB=[
  {key:'dance',name:'Danse',met:5,aliases:['danse']},
  {key:'yoga',name:'Yoga',met:2.5,aliases:['yoga']},
  {key:'jump_rope',name:'Corde à sauter',met:11,aliases:['corde à sauter','corde a sauter','saut à la corde','jump rope']}
-];let S=JSON.parse(localStorage.getItem('NP7V4')||'null')||{p:{w:75,h:175,a:22,sex:'male',act:1.55,goal:'cut',k:2400,pr:160,ca:275,f:80},d:{},wo:[],wh:[],custom:{}};const today=()=>new Date().toISOString().slice(0,10);const foods=()=>S.d[today()]||(S.d[today()]=[]);const save=()=>{localStorage.setItem('NP7V4',JSON.stringify(S));render();if(window.np7CloudSave)window.np7CloudSave(S)};const n=x=>Number(document.getElementById(x).value)||0;const norm=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[’']/g,"'");function view(id){document.querySelectorAll('.view').forEach(x=>x.classList.remove('active'));document.querySelectorAll('.tab').forEach(x=>x.classList.remove('active'));document.getElementById(id).classList.add('active');document.querySelector(`[data-v="${id}"]`)?.classList.add('active')}document.querySelectorAll('.tab').forEach(x=>x.onclick=()=>view(x.dataset.v));
+];
+// Complète des données vides ou partielles : sans profil ni liste de repas, l'app plante à l'ouverture.
+const np7Shape=o=>{o=o&&typeof o==='object'?o:{};const list=x=>Array.isArray(x)?x:[];return{...o,p:{w:75,h:175,a:22,sex:'male',act:1.55,goal:'cut',k:2400,pr:160,ca:275,f:80,...o.p},d:{...o.d},wo:list(o.wo),wh:list(o.wh),custom:{...o.custom}}};
+let S=np7Shape(JSON.parse(localStorage.getItem('NP7V4')||'null'));const today=()=>new Date().toISOString().slice(0,10);const foods=()=>S.d[today()]||(S.d[today()]=[]);const save=()=>{localStorage.setItem('NP7V4',JSON.stringify(S));render();if(window.np7CloudSave)window.np7CloudSave(S)};const n=x=>Number(document.getElementById(x).value)||0;const norm=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[’']/g,"'");function view(id){document.querySelectorAll('.view').forEach(x=>x.classList.remove('active'));document.querySelectorAll('.tab').forEach(x=>x.classList.remove('active'));document.getElementById(id).classList.add('active');document.querySelector(`[data-v="${id}"]`)?.classList.add('active')}document.querySelectorAll('.tab').forEach(x=>x.onclick=()=>view(x.dataset.v));
 function totals(){return foods().reduce((a,x)=>({k:a.k+(Number(x.k??x.kcal)||0),pr:a.pr+(Number(x.pr??x.prot??x.protein)||0),ca:a.ca+(Number(x.ca??x.carbs??x.carbohydrates)||0),f:a.f+(Number(x.f??x.fat)||0)}),{k:0,pr:0,ca:0,f:0})}function sport(){return S.wo.filter(x=>x.date===today()).reduce((a,x)=>a+x.k,0)}function pct(v,t){return Math.min(100,v/t*100)}function esc(s){return String(s).replace(/[&<>]/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[m]))}
 updateFoodSearch();function render(){let t=totals(),p=S.p,sk=sport();[['k',t.k+' kcal'],['p',t.pr.toFixed(1)+' g'],['c',t.ca.toFixed(1)+' g'],['f',t.f.toFixed(1)+' g']].forEach(([i,v])=>document.getElementById(i).textContent=v);[['kl',Math.max(0,p.k-t.k)+' kcal restantes'],['pl',Math.max(0,p.pr-t.pr).toFixed(1)+' g restantes'],['cl',Math.max(0,p.ca-t.ca).toFixed(1)+' g restantes'],['fl',Math.max(0,p.f-t.f).toFixed(1)+' g restantes']].forEach(([i,v])=>document.getElementById(i).textContent=v);[['kb',t.k,p.k],['pb',t.pr,p.pr],['cb',t.ca,p.ca],['fb',t.f,p.f]].forEach(([i,v,z])=>document.getElementById(i).style.width=pct(v,z)+'%');tk.textContent=p.k;sk.textContent=Math.round(sk);nk.textContent=Math.round(t.k-sk);count.textContent=foods().length+' aliment(s)';renderFoods('homeFoods');renderFoods('foods');renderWorks();renderWeights();renderHist();w.value=p.w;h.value=p.h;a.value=p.a;sex.value=p.sex;act.value=p.act;goal.value=p.goal}
 function renderFoods(id){let e=document.getElementById(id),a=foods();e.innerHTML=a.length?a.map((x,i)=>`<div class="food"><div><b>${esc(x.name)}</b><div class="meta">${x.q} g • ${Math.round(x.k)} kcal • P ${x.pr.toFixed(1)} g • G ${x.ca.toFixed(1)} g • L ${x.f.toFixed(1)} g</div></div><button class="icon" onclick="del(${i})">✕</button></div>`).join(''):'<div class="empty">Aucun aliment aujourd’hui.</div>'}function del(i){foods().splice(i,1);save()}function clearDay(){S.d[today()]=[];save()}function manual(){let q=n('fq');if(q<=0)return toast('Indique une quantité');foods().push({name:fn.value||'Aliment',q,k:n('fk')*q/100,pr:n('fp')*q/100,ca:n('fc')*q/100,f:n('ff')*q/100});save();toast('Aliment ajouté')}
@@ -1050,7 +1053,7 @@ window.np7ImportAppleWorkoutsFromHealthKit=function(base64){
    try{
      const {data:row,error}=await client.from('np7_user_data').select('data,updated_at').eq('user_id',u.id).maybeSingle();
      if(error)throw error;
-     const local=JSON.parse(localStorage.getItem('NP7V4')||'null')||{};
+     const local=JSON.parse(localStorage.getItem('NP7V4')||'null');
      const userLocal=JSON.parse(localStorage.getItem('NP7V4_user_'+u.id)||'null');
      const claimed=localStorage.getItem('NP7V4_claimed_user');
      let activeData;
@@ -1063,9 +1066,8 @@ window.np7ImportAppleWorkoutsFromHealthKit=function(base64){
        // Migrate anonymous data only for the first account that claims this browser.
        activeData=local;
        localStorage.setItem('NP7V4_claimed_user',u.id);
-     }else{
-       activeData={p:{w:75,h:175,a:22,sex:'male',act:1.55,goal:'cut',k:2400,pr:160,ca:275,f:80},d:{},wo:[],wh:[],custom:{}};
      }
+     activeData=np7Shape(activeData); // compte neuf : rien sur l'appareil ni en ligne, on part des valeurs par défaut
      localStorage.setItem('NP7V4',JSON.stringify(activeData));
      localStorage.setItem('NP7V4_user_'+u.id,JSON.stringify(activeData));
      localStorage.setItem('NP7V4_claimed_user',u.id);
